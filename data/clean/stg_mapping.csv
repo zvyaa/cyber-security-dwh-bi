@@ -1,0 +1,807 @@
+cve_id,technique_id,technique_name,mapping_type,capability_group,attack_version,mapping_source
+CVE-2023-40044,T1202,Indirect Command Execution,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-40044,T1071.002,File Transfer Protocols,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-36804,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26085,T1005,Data from Local System,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-3043,T1499.004,Application or System Exploitation,primary_impact,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-3043,T1204.002,Malicious File,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26369,T1203,Exploitation for Client Execution,primary_impact,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2014-0546,T1068,Exploitation for Privilege Escalation,primary_impact,Sandbox Bypass or Escape,15.1,CTID KEV mapping 2025-02-13
+CVE-2010-2883,T1059,Command and Scripting Interpreter,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2010-2883,T1027,Obfuscated Files or Information,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-21608,T1203,Exploitation for Client Execution,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26359,T1059,Command and Scripting Interpreter,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0629,T1005,Data from Local System,secondary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0629,T1202,Indirect Command Execution,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24086,T1213,Data from Information Repositories,secondary_impact,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24086,T1027,Obfuscated Files or Information,primary_impact,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-7169,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-7169,T1133,External Remote Services,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-7169,T1059.004,Unix Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-6271,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-6271,T1133,External Remote Services,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-6271,T1059.004,Unix Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21206,T1203,Exploitation for Client Execution,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21206,T1059.007,JavaScript,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-30554,T1059.007,JavaScript,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-30554,T1203,Exploitation for Client Execution,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-37975,T1059.007,JavaScript,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-37975,T1203,Exploitation for Client Execution,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21148,T1059.007,JavaScript,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21148,T1203,Exploitation for Client Execution,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21166,T1059.007,JavaScript,exploitation_technique,Race Condition,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21166,T1203,Exploitation for Client Execution,primary_impact,Race Condition,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-38080,T1204.002,Malicious File,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-47966,T1136.001,Local Account,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-47966,T1068,Exploitation for Privilege Escalation,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-29256,T1005,Data from Local System,secondary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-29256,T1068,Exploitation for Privilege Escalation,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-5274,T1203,Exploitation for Client Execution,primary_impact,Type Confusion,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-0688,T1114,Email Collection,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-0688,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-1472,T1133,External Remote Services,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21972,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21972,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27065,T1505.003,Web Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27065,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26858,T1505.003,Web Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26858,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26857,T1505.003,Web Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26857,T1133,External Remote Services,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26855,T1005,Data from Local System,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26855,T1505.003,Web Shell,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26855,T1090,Proxy,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26855,T1133,External Remote Services,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-34473,T1486,Data Encrypted for Impact,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-34473,T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-34473,T1136,Create Account,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-34473,T1053.005,Scheduled Task,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-34473,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-34523,T1190,Exploit Public-Facing Application,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1573.001,Symmetric Cryptography,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1560.001,Archive via Utility,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1087.002,Domain Account,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1070.004,File Deletion,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1047,Windows Management Instrumentation,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1003.003,NTDS,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1136,Create Account,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1218,System Binary Proxy Execution,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1003,OS Credential Dumping,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1140,Deobfuscate/Decode Files or Information,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1027,Obfuscated Files or Information,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1505.003,Web Shell,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44228,T1486,Data Encrypted for Impact,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44228,T1496,Resource Hijacking,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44228,T1608.001,Upload Malware,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44228,T1505.003,Web Shell,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44228,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-0688,T1505.003,Web Shell,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-0688,T1110,Brute Force,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-1472,T1087.002,Domain Account,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-1472,T1021,Remote Services,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-1472,T1110,Brute Force,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-0787,T1059,Command and Scripting Interpreter,primary_impact,Improper Privilege Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-0787,T1068,Exploitation for Privilege Escalation,exploitation_technique,Improper Privilege Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0604,T1041,Exfiltration Over C2 Channel,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0604,T1608.001,Upload Malware,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0604,T1003,OS Credential Dumping,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0604,T1505.003,Web Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0604,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-18935,T1041,Exfiltration Over C2 Channel,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-18935,T1496,Resource Hijacking,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-18935,T1505.003,Web Shell,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-18935,T1190,Exploit Public-Facing Application,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-11882,T1059,Command and Scripting Interpreter,primary_impact,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-11882,T1566.001,Spearphishing Attachment,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-15505,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-15505,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5902,T1003,OS Credential Dumping,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5902,T1562.001,Disable or Modify Tools,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5902,T1070.004,File Deletion,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5902,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5902,T1133,External Remote Services,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11510,T1083,File and Directory Discovery,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11510,T1552.001,Credentials In Files,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11510,T1059,Command and Scripting Interpreter,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11510,T1133,External Remote Services,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-19781,T1083,File and Directory Discovery,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-19781,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-19781,T1133,External Remote Services,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40539,T1505.003,Web Shell,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-13379,T1190,Exploit Public-Facing Application,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-1388,T1548,Abuse Elevation Control Mechanism,exploitation_technique,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-0313,T1189,Drive-by Compromise,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-31207,T1565,Data Manipulation,primary_impact,Security Feature Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-5119,T1071.001,Web Protocols,secondary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-5119,T1055.001,Dynamic-link Library Injection,secondary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-5119,T1105,Ingress Tool Transfer,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-5119,T1203,Exploitation for Client Execution,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-5119,T1204.001,Malicious Link,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-5119,T1059.007,JavaScript,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-5119,T1566.002,Spearphishing Link,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-31207,T1548.002,Bypass User Account Control,exploitation_technique,Security Feature Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22954,T1505.003,Web Shell,primary_impact,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22960,T1222,File and Directory Permissions Modification,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-5274,T1189,Drive-by Compromise,exploitation_technique,Type Confusion,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22954,T1221,Template Injection,exploitation_technique,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2012-0767,T1114.002,Remote Email Collection,secondary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2012-0767,T1098,Account Manipulation,secondary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2012-0767,T1185,Browser Session Hijacking,primary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2019-1653,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1071.001,Web Protocols,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1105,Ingress Tool Transfer,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1046,Network Service Discovery,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1003.001,LSASS Memory,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1036.005,Match Legitimate Name or Location,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1484.001,Group Policy Modification,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1505.003,Web Shell,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1059.007,JavaScript,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-4437,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-4437,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-42013,T1210,Exploitation of Remote Services,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2021-42013,T1059,Command and Scripting Interpreter,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2021-41773,T1059,Command and Scripting Interpreter,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2021-41773,T1210,Exploitation of Remote Services,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2020-0069,T1068,Exploitation for Privilege Escalation,exploitation_technique,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5735,T1574,Hijack Execution Flow,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5735,T1499,Endpoint Denial of Service,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-1653,T1007,System Service Discovery,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-1653,T1082,System Information Discovery,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-1653,T1005,Data from Local System,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26360,T1190,Exploit Public-Facing Application,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0625,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0632,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2009-3960,T1486,Data Encrypted for Impact,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2009-3960,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2012-0767,T1204.001,Malicious Link,exploitation_technique,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2016-1019,T1486,Data Encrypted for Impact,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-1019,T1105,Ingress Tool Transfer,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-1019,T1189,Drive-by Compromise,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-29256,T1203,Exploitation for Client Execution,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-38080,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-47966,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-11776,T1496,Resource Hijacking,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-11776,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-11776,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-5638,T1005,Data from Local System,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-5638,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-5638,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-17530,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-17530,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-17558,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-17558,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0211,T1068,Exploitation for Privilege Escalation,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-9805,T1059,Command and Scripting Interpreter,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-9805,T1190,Exploit Public-Facing Application,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27104,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27104,T1005,Data from Local System,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27101,T1005,Data from Local System,secondary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27103,T1005,Data from Local System,secondary_impact,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27102,T1005,Data from Local System,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27102,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27103,T1190,Exploit Public-Facing Application,exploitation_technique,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27102,T1190,Exploit Public-Facing Application,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27101,T1059,Command and Scripting Interpreter,primary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27104,T1190,Exploit Public-Facing Application,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-4990,T1059.007,JavaScript,exploitation_technique,Other Pointer Vulnerability,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-4990,T1204.002,Malicious File,exploitation_technique,Other Pointer Vulnerability,15.1,CTID KEV mapping 2025-02-13
+CVE-2007-5659,T1204.002,Malicious File,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-4878,T1041,Exfiltration Over C2 Channel,secondary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-4878,T1219,Remote Access Software,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-4878,T1204.002,Malicious File,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-15961,T1491.002,External Defacement,primary_impact,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-15961,T1190,Exploit Public-Facing Application,exploitation_technique,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-4939,T1190,Exploit Public-Facing Application,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-4939,T1133,External Remote Services,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-4939,T1203,Exploitation for Client Execution,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-28550,T1204.002,Malicious File,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21017,T1204.002,Malicious File,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-33739,T1598.002,Spearphishing Attachment,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-33739,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22205,T1498,Network Denial of Service,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22205,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11634,T1005,Data from Local System,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11634,T1046,Network Service Discovery,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-13608,T1003,OS Credential Dumping,secondary_impact,XML External Entity (XXE),15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11634,T1003,OS Credential Dumping,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11634,T1078,Valid Accounts,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-13608,T1078,Valid Accounts,secondary_impact,XML External Entity (XXE),15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11634,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-13608,T1046,Network Service Discovery,secondary_impact,XML External Entity (XXE),15.1,CTID KEV mapping 2025-02-13
+CVE-2019-13608,T1005,Data from Local System,secondary_impact,XML External Entity (XXE),15.1,CTID KEV mapping 2025-02-13
+CVE-2019-13608,T1059,Command and Scripting Interpreter,primary_impact,XML External Entity (XXE),15.1,CTID KEV mapping 2025-02-13
+CVE-2018-0296,T1202,Indirect Command Execution,exploitation_technique,Denial of Service,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-0296,T1005,Data from Local System,primary_impact,Denial of Service,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-1498,T1133,External Remote Services,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-1498,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-1497,T1133,External Remote Services,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-1497,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-4117,T1105,Ingress Tool Transfer,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-4117,T1204.002,Malicious File,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-0984,T1105,Ingress Tool Transfer,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-0984,T1204.002,Malicious File,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-1010,T1574,Hijack Execution Flow,exploitation_technique,Integer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-34102,T1005,Data from Local System,secondary_impact,XML External Entity (XXE),15.1,CTID KEV mapping 2025-02-13
+CVE-2024-34102,T1059,Command and Scripting Interpreter,primary_impact,XML External Entity (XXE),15.1,CTID KEV mapping 2025-02-13
+CVE-2024-34102,T1190,Exploit Public-Facing Application,exploitation_technique,XML External Entity (XXE),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24086,T1190,Exploit Public-Facing Application,exploitation_technique,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0631,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0631,T1592,Gather Victim Host Information,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38205,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-29298,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-3580,T1217,Browser Information Discovery,secondary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2020-3580,T1059,Command and Scripting Interpreter,primary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2020-3580,T1204.001,Malicious Link,exploitation_technique,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2020-3452,T1005,Data from Local System,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2020-3452,T1202,Indirect Command Execution,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2021-42258,T1486,Data Encrypted for Impact,secondary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-42258,T1059,Command and Scripting Interpreter,primary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-3396,T1202,Indirect Command Execution,secondary_impact,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-3396,T1090,Proxy,primary_impact,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-3396,T1133,External Remote Services,exploitation_technique,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11580,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26084,T1496,Resource Hijacking,secondary_impact,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26084,T1059,Command and Scripting Interpreter,primary_impact,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-3398,T1059,Command and Scripting Interpreter,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2019-3398,T1202,Indirect Command Execution,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2010-2861,T1119,Automated Collection,secondary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2010-2861,T1105,Ingress Tool Transfer,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2010-2861,T1190,Exploit Public-Facing Application,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0629,T1190,Exploit Public-Facing Application,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38203,T1105,Ingress Tool Transfer,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38203,T1190,Exploit Public-Facing Application,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-29300,T1105,Ingress Tool Transfer,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-29300,T1190,Exploit Public-Facing Application,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26359,T1190,Exploit Public-Facing Application,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2009-1862,T1204.002,Malicious File,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-21608,T1204.002,Malicious File,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2009-4324,T1204.002,Malicious File,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2009-4324,T1071.001,Web Protocols,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2008-0655,T1204.002,Malicious File,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2009-3953,T1204.002,Malicious File,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2011-2462,T1204.002,Malicious File,exploitation_technique,Memory Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2010-2883,T1204.002,Malicious File,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-0546,T1497,Virtualization/Sandbox Evasion,primary_impact,Sandbox Bypass or Escape,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-26369,T1204.002,Malicious File,exploitation_technique,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26134,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-30190,T1105,Ingress Tool Transfer,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-30190,T1204.002,Malicious File,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2008-2992,T1204.002,Malicious File,exploitation_technique,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2010-0188,T1105,Ingress Tool Transfer,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2010-0188,T1189,Drive-by Compromise,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0640,T1566.001,Spearphishing Attachment,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0641,T1048,Exfiltration Over Alternative Protocol,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0641,T1105,Ingress Tool Transfer,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-0641,T1204.002,Malicious File,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2013-3346,T1059.007,JavaScript,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-0496,T1204.002,Malicious File,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2016-7855,T1189,Drive-by Compromise,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-11292,T1005,Data from Local System,secondary_impact,Type Confusion,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-11292,T1105,Ingress Tool Transfer,primary_impact,Type Confusion,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-11292,T1566.001,Spearphishing Attachment,exploitation_technique,Type Confusion,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-11292,T1204.002,Malicious File,exploitation_technique,Type Confusion,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-15982,T1105,Ingress Tool Transfer,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-15982,T1204.002,Malicious File,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2010-1297,T1105,Ingress Tool Transfer,primary_impact,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2010-1297,T1204.002,Malicious File,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2010-1297,T1189,Drive-by Compromise,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2012-5054,T1189,Drive-by Compromise,exploitation_technique,Integer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2014-8439,T1189,Drive-by Compromise,exploitation_technique,Pointer Dereference,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-8651,T1486,Data Encrypted for Impact,secondary_impact,Integer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-8651,T1105,Ingress Tool Transfer,primary_impact,Integer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-8651,T1189,Drive-by Compromise,exploitation_technique,Integer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-0310,T1189,Drive-by Compromise,exploitation_technique,Security Feature Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-3113,T1622,Debugger Evasion,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-3113,T1497,Virtualization/Sandbox Evasion,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-3113,T1071.001,Web Protocols,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-3113,T1204.002,Malicious File,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2012-2034,T1189,Drive-by Compromise,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2011-0611,T1105,Ingress Tool Transfer,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2011-0611,T1204.002,Malicious File,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2012-1535,T1105,Ingress Tool Transfer,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2012-1535,T1204.002,Malicious File,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-3043,T1189,Drive-by Compromise,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2015-7645,T1204.002,Malicious File,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-12812,T1556,Modify Authentication Process,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-12812,T1556,Modify Authentication Process,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-5591,T1005,Data from Local System,secondary_impact,Default Configuration,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-5591,T1557,Adversary-in-the-Middle,primary_impact,Default Configuration,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-5591,T1133,External Remote Services,exploitation_technique,Default Configuration,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35464,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35464,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22986,T1485,Data Destruction,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22986,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22986,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5902,T1552,Unsecured Credentials,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5902,T1005,Data from Local System,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-5902,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8657,T1106,Native API,exploitation_technique,Hard-coded Credentials,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-6789,T1059,Command and Scripting Interpreter,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-6789,T1190,Exploit Public-Facing Application,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22205,T1498,Network Denial of Service,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22205,T1496,Resource Hijacking,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22205,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-7600,T1485,Data Destruction,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-7600,T1496,Resource Hijacking,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-7600,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2018-7600,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8515,T1496,Resource Hijacking,secondary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8515,T1059,Command and Scripting Interpreter,primary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8515,T1133,External Remote Services,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-9822,T1496,Resource Hijacking,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-9822,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-9822,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-25506,T1584.005,Botnet,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-25506,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-25506,T1133,External Remote Services,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-29557,T1584.005,Botnet,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-29557,T1059,Command and Scripting Interpreter,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-29557,T1190,Exploit Public-Facing Application,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11634,T1486,Data Encrypted for Impact,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-11634,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8193,T1556,Modify Authentication Process,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8193,T1005,Data from Local System,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8195,T1056,Input Capture,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8195,T1082,System Information Discovery,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8195,T1005,Data from Local System,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8196,T1056,Input Capture,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8196,T1082,System Information Discovery,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-8196,T1005,Data from Local System,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-26169,T1059,Command and Scripting Interpreter,primary_impact,Improper Privilege Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-26169,T1112,Modify Registry,exploitation_technique,Improper Privilege Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-38112,T1189,Drive-by Compromise,exploitation_technique,Spoofing Vulnerability,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-38112,T1204.001,Malicious Link,exploitation_technique,Spoofing Vulnerability,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-3129,T1190,Exploit Public-Facing Application,exploitation_technique,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-3129,T1059,Command and Scripting Interpreter,primary_impact,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44529,T1195.002,Compromise Software Supply Chain,primary_impact,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44529,T1190,Exploit Public-Facing Application,exploitation_technique,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40655,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-36380,T1059.004,Unix Shell,primary_impact,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-36380,T1190,Exploit Public-Facing Application,exploitation_technique,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-26169,T1203,Exploitation for Client Execution,exploitation_technique,Improper Privilege Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-30051,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-29492,T1190,Exploit Public-Facing Application,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-26085,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26138,T1552.001,Credentials In Files,exploitation_technique,Hard-coded Credentials,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-36804,T1190,Exploit Public-Facing Application,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22527,T1496,Resource Hijacking,primary_impact,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22527,T1221,Template Injection,exploitation_technique,Other Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22518,T1105,Ingress Tool Transfer,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22518,T1033,System Owner/User Discovery,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22518,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27059,T1203,Exploitation for Client Execution,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-21715,T1204.002,Malicious File,exploitation_technique,Security Feature Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-23397,T1078,Valid Accounts,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-23397,T1550.002,Pass the Hash,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-23397,T1203,Exploitation for Client Execution,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27350,T1105,Ingress Tool Transfer,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27350,T1059,Command and Scripting Interpreter,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27350,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-37415,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1573.001,Symmetric Cryptography,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1560.001,Archive via Utility,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1087.002,Domain Account,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1070.004,File Deletion,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1047,Windows Management Instrumentation,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1003.003,NTDS,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1136,Create Account,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1218,System Binary Proxy Execution,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1003,OS Credential Dumping,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1140,Deobfuscate/Decode Files or Information,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1027,Obfuscated Files or Information,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1505.003,Web Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44077,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44515,T1003,OS Credential Dumping,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44515,T1069,Permission Groups Discovery,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44515,T1087,Account Discovery,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44515,T1105,Ingress Tool Transfer,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44515,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-28810,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-35405,T1059,Command and Scripting Interpreter,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4358,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-40044,T1059,Command and Scripting Interpreter,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34362,T1531,Account Access Removal,secondary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34362,T1136,Create Account,secondary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34362,T1005,Data from Local System,secondary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34362,T1082,System Information Discovery,secondary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34362,T1105,Ingress Tool Transfer,secondary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34362,T1059,Command and Scripting Interpreter,primary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34362,T1190,Exploit Public-Facing Application,exploitation_technique,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44168,T1601,Modify System Image,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-44168,T1078.003,Local Accounts,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-40684,T1098.004,SSH Authorized Keys,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-40684,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41328,T1049,System Network Connections Discovery,secondary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41328,T1565.001,Stored Data Manipulation,secondary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41328,T1037,Boot or Logon Initialization Scripts,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41328,T1574,Hijack Execution Flow,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-42475,T1071.001,Web Protocols,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-42475,T1622,Debugger Evasion,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-42475,T1574,Hijack Execution Flow,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-42475,T1190,Exploit Public-Facing Application,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-48788,T1105,Ingress Tool Transfer,secondary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-48788,T1059,Command and Scripting Interpreter,primary_impact,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-48788,T1190,Exploit Public-Facing Application,exploitation_technique,SQL Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-21762,T1574,Hijack Execution Flow,exploitation_technique,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2024-21762,T1190,Exploit Public-Facing Application,exploitation_technique,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27997,T1136,Create Account,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27997,T1574,Hijack Execution Flow,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27997,T1190,Exploit Public-Facing Application,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-6548,T1055,Process Injection,exploitation_technique,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-3519,T1087.002,Domain Account,secondary_impact,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-3519,T1105,Ingress Tool Transfer,primary_impact,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-3519,T1574,Hijack Execution Flow,exploitation_technique,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-3519,T1190,Exploit Public-Facing Application,exploitation_technique,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-6549,T1499,Endpoint Denial of Service,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-6549,T1574,Hijack Execution Flow,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-4966,T1134.001,Token Impersonation/Theft,secondary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-4966,T1005,Data from Local System,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-4966,T1574,Hijack Execution Flow,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-6742,T1542.005,TFTP Boot,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-6742,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-6742,T1574,Hijack Execution Flow,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-4034,T1068,Exploitation for Privilege Escalation,exploitation_technique,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22986,T1090,Proxy,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27860,T1505.003,Web Shell,primary_impact,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-2868,T1041,Exfiltration Over C2 Channel,secondary_impact,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-2868,T1105,Ingress Tool Transfer,secondary_impact,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-2868,T1059,Command and Scripting Interpreter,primary_impact,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2017-6742,T1048,Exfiltration Over Alternative Protocol,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22986,T1133,External Remote Services,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-27860,T1190,Exploit Public-Facing Application,exploitation_technique,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-2868,T1566.001,Spearphishing Attachment,exploitation_technique,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-45046,T1486,Data Encrypted for Impact,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-1472,T1087.002,Domain Account,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-1472,T1486,Data Encrypted for Impact,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-1472,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0708,T1498,Network Denial of Service,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0708,T1059.004,Unix Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-42237,T1059,Command and Scripting Interpreter,primary_impact,Command Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-45046,T1059,Command and Scripting Interpreter,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2020-1472,T1133,External Remote Services,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2019-0708,T1133,External Remote Services,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-20399,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-20399,T1078,Valid Accounts,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20109,T1499,Endpoint Denial of Service,primary_impact,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20109,T1059,Command and Scripting Interpreter,primary_impact,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20109,T1078,Valid Accounts,exploitation_technique,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20269,T1078,Valid Accounts,primary_impact,Improper Privilege Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20269,T1133,External Remote Services,exploitation_technique,Improper Privilege Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-20359,T1059,Command and Scripting Interpreter,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-20359,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-20353,T1608.001,Upload Malware,secondary_impact,Denial of Service,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-20353,T1653,Power Settings,primary_impact,Denial of Service,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-20353,T1190,Exploit Public-Facing Application,exploitation_technique,Denial of Service,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20699,T1059.004,Unix Shell,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20699,T1133,External Remote Services,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20700,T1059.004,Unix Shell,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20700,T1190,Exploit Public-Facing Application,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20701,T1203,Exploitation for Client Execution,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20701,T1078,Valid Accounts,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20708,T1068,Exploitation for Privilege Escalation,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20708,T1190,Exploit Public-Facing Application,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22005,T1059,Command and Scripting Interpreter,primary_impact,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22005,T1190,Exploit Public-Facing Application,exploitation_technique,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22017,T1090.001,Internal Proxy,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22017,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20821,T1190,Exploit Public-Facing Application,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-20703,T1203,Exploitation for Client Execution,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21973,T1046,Network Service Discovery,primary_impact,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21973,T1190,Exploit Public-Facing Application,exploitation_technique,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34048,T1588.001,Malware,secondary_impact,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-34048,T1203,Exploitation for Client Execution,primary_impact,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22948,T1068,Exploitation for Privilege Escalation,secondary_impact,Default Configuration,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22948,T1212,Exploitation for Credential Access,primary_impact,Default Configuration,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22948,T1078,Valid Accounts,exploitation_technique,Default Configuration,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-37085,T1608.001,Upload Malware,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-37085,T1068,Exploitation for Privilege Escalation,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-37085,T1078,Valid Accounts,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22900,T1068,Exploitation for Privilege Escalation,primary_impact,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22900,T1059,Command and Scripting Interpreter,exploitation_technique,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22899,T1059.003,Windows Command Shell,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22899,T1078,Valid Accounts,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22894,T1059,Command and Scripting Interpreter,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22894,T1078,Valid Accounts,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22893,T1003,OS Credential Dumping,secondary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22893,T1059,Command and Scripting Interpreter,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22893,T1190,Exploit Public-Facing Application,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-46805,T1555,Credentials from Password Stores,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-46805,T1505.003,Web Shell,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-46805,T1078,Valid Accounts,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-46805,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-21887,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-21887,T1190,Exploit Public-Facing Application,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36851,T1059,Command and Scripting Interpreter,primary_impact,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36851,T1190,Exploit Public-Facing Application,exploitation_technique,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36847,T1059,Command and Scripting Interpreter,primary_impact,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36847,T1190,Exploit Public-Facing Application,exploitation_technique,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36846,T1059,Command and Scripting Interpreter,primary_impact,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36846,T1190,Exploit Public-Facing Application,exploitation_technique,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36845,T1059,Command and Scripting Interpreter,primary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36845,T1190,Exploit Public-Facing Application,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-21893,T1555,Credentials from Password Stores,secondary_impact,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2024-21893,T1505.003,Web Shell,secondary_impact,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2024-21893,T1078,Valid Accounts,primary_impact,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2024-21893,T1190,Exploit Public-Facing Application,exploitation_technique,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-35078,T1136,Create Account,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-35078,T1213,Data from Information Repositories,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-35078,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-35081,T1059,Command and Scripting Interpreter,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-35081,T1190,Exploit Public-Facing Application,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-0669,T1486,Data Encrypted for Impact,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-0669,T1210,Exploitation of Remote Services,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-0669,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-44487,T1499,Endpoint Denial of Service,primary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-44487,T1190,Exploit Public-Facing Application,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36844,T1190,Exploit Public-Facing Application,primary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36844,T1203,Exploitation for Client Execution,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-49103,T1552,Unsecured Credentials,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-49103,T1005,Data from Local System,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-49103,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20198,T1136,Create Account,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20198,T1190,Exploit Public-Facing Application,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22515,T1078,Valid Accounts,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22515,T1059,Command and Scripting Interpreter,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22515,T1059.007,JavaScript,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22515,T1136,Create Account,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22515,T1190,Exploit Public-Facing Application,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20273,T1059,Command and Scripting Interpreter,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20273,T1068,Exploitation for Privilege Escalation,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20273,T1078,Valid Accounts,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-42793,T1059.003,Windows Command Shell,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-42793,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4577,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4577,T1190,Exploit Public-Facing Application,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4671,T1059,Command and Scripting Interpreter,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4671,T1189,Drive-by Compromise,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4761,T1059,Command and Scripting Interpreter,exploitation_technique,Out-of-Bounds (Read and Write),15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4879,T1190,Exploit Public-Facing Application,primary_impact,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4879,T1059,Command and Scripting Interpreter,exploitation_technique,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4947,T1059,Command and Scripting Interpreter,primary_impact,Type Confusion,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4947,T1189,Drive-by Compromise,exploitation_technique,Type Confusion,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4978,T1005,Data from Local System,secondary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4978,T1071.001,Web Protocols,secondary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4978,T1105,Ingress Tool Transfer,primary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-4978,T1195.002,Compromise Software Supply Chain,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-5217,T1059,Command and Scripting Interpreter,exploitation_technique,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-29303,T1496,Resource Hijacking,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-29303,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-1389,T1041,Exfiltration Over C2 Channel,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-1389,T1070,Indicator Removal,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-1389,T1498,Network Denial of Service,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-1389,T1496,Resource Hijacking,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-1389,T1106,Native API,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27532,T1486,Data Encrypted for Impact,secondary_impact,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27532,T1087,Account Discovery,secondary_impact,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27532,T1555,Credentials from Password Stores,secondary_impact,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27532,T1087.001,Local Account,secondary_impact,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27532,T1059.003,Windows Command Shell,primary_impact,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27532,T1133,External Remote Services,exploitation_technique,Missing Authentication,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-32315,T1496,Resource Hijacking,secondary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-32315,T1087.002,Domain Account,secondary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-32315,T1505.003,Web Shell,primary_impact,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-32315,T1202,Indirect Command Execution,exploitation_technique,Directory Traversal (Relative and Absolute),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38831,T1041,Exfiltration Over C2 Channel,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38831,T1112,Modify Registry,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38831,T1053,Scheduled Task/Job,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38831,T1486,Data Encrypted for Impact,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38831,T1005,Data from Local System,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38831,T1105,Ingress Tool Transfer,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-29303,T1505,Server Software Component,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38831,T1059.004,Unix Shell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38831,T1204,User Execution,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-23692,T1005,Data from Local System,secondary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-23692,T1496,Resource Hijacking,secondary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-23692,T1105,Ingress Tool Transfer,secondary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-23692,T1082,System Information Discovery,primary_impact,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-49897,T1498,Network Denial of Service,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-49897,T1496,Resource Hijacking,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-49897,T1203,Exploitation for Client Execution,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-47565,T1498,Network Denial of Service,secondary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-47565,T1496,Resource Hijacking,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-23692,T1221,Template Injection,exploitation_technique,Other,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-47565,T1203,Exploitation for Client Execution,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-24919,T1003.003,NTDS,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-24919,T1003.008,/etc/passwd and /etc/shadow,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-24919,T1059.004,Unix Shell,secondary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-24919,T1005,Data from Local System,primary_impact,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-24919,T1202,Indirect Command Execution,exploitation_technique,Improper Access Control,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-33246,T1608.001,Upload Malware,secondary_impact,Command Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-33246,T1059,Command and Scripting Interpreter,primary_impact,Command Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-33246,T1190,Exploit Public-Facing Application,exploitation_technique,Command Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-46604,T1053.005,Scheduled Task,secondary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-46604,T1059.004,Unix Shell,primary_impact,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-46604,T1190,Exploit Public-Facing Application,exploitation_technique,Deserialization of Untrusted Data,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27524,T1078,Valid Accounts,primary_impact,Resource Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-27524,T1190,Exploit Public-Facing Application,exploitation_technique,Resource Management,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-0028,T1498,Network Denial of Service,primary_impact,Denial of Service,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-0028,T1190,Exploit Public-Facing Application,exploitation_technique,Denial of Service,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28252,T1486,Data Encrypted for Impact,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28252,T1021,Remote Services,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28252,T1003,OS Credential Dumping,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28252,T1136,Create Account,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28252,T1059,Command and Scripting Interpreter,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28252,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28252,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-21674,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-21674,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28229,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-28229,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26904,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26904,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21919,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21919,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21999,T1136.001,Local Account,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21999,T1211,Exploitation for Defense Evasion,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21999,T1059,Command and Scripting Interpreter,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21999,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21999,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22718,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22718,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41073,T1574,Hijack Execution Flow,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41073,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41073,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-37969,T1059,Command and Scripting Interpreter,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-37969,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-37969,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41033,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41033,T1566.001,Spearphishing Attachment,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41125,T1059,Command and Scripting Interpreter,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41125,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41125,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22047,T1059,Command and Scripting Interpreter,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22047,T1547.001,Registry Run Keys / Startup Folder,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22047,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22047,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24521,T1059,Command and Scripting Interpreter,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24521,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24521,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-36934,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-36934,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40449,T1573.001,Symmetric Cryptography,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40449,T1071.001,Web Protocols,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40449,T1016,System Network Configuration Discovery,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40449,T1082,System Information Discovery,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40449,T1059.003,Windows Command Shell,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40449,T1027,Obfuscated Files or Information,secondary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40449,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-40449,T1566,Phishing,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-41379,T1068,Exploitation for Privilege Escalation,primary_impact,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-41379,T1078,Valid Accounts,exploitation_technique,Privilege Escalation,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-27198,T1059,Command and Scripting Interpreter,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2024-27198,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-23131,T1078,Valid Accounts,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-23131,T1059,Command and Scripting Interpreter,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-23131,T1548,Abuse Elevation Control Mechanism,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-23131,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-1040,T1040,Network Sniffing,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-1040,T1574,Hijack Execution Flow,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-1040,T1078,Valid Accounts,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-1040,T1557,Adversary-in-the-Middle,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-1040,T1059,Command and Scripting Interpreter,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-1040,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-5631,T1041,Exfiltration Over C2 Channel,secondary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-5631,T1059.007,JavaScript,primary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-5631,T1204.001,Malicious Link,exploitation_technique,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-43770,T1082,System Information Discovery,secondary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-43770,T1059,Command and Scripting Interpreter,primary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-43770,T1189,Drive-by Compromise,exploitation_technique,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24682,T1185,Browser Session Hijacking,secondary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24682,T1059.007,JavaScript,primary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-24682,T1204.001,Malicious Link,exploitation_technique,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-39197,T1059,Command and Scripting Interpreter,primary_impact,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-39197,T1190,Exploit Public-Facing Application,exploitation_technique,Cross-site Scripting (XSS),15.1,CTID KEV mapping 2025-02-13
+CVE-2023-41179,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-41179,T1078,Valid Accounts,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-7101,T1105,Ingress Tool Transfer,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-7101,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-7101,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1530,Data from Cloud Storage,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1021.001,Remote Desktop Protocol,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1482,Domain Trust Discovery,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1083,File and Directory Discovery,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1562.001,Disable or Modify Tools,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1070.004,File Deletion,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1078,Valid Accounts,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1505.003,Web Shell,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-22952,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-35914,T1059,Command and Scripting Interpreter,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-35914,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22965,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22965,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-42948,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-42948,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-39144,T1203,Exploitation for Client Execution,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-39144,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35394,T1499,Endpoint Denial of Service,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35394,T1496,Resource Hijacking,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35394,T1569.002,Service Execution,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35394,T1071.001,Web Protocols,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35394,T1105,Ingress Tool Transfer,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35394,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-35394,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22204,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-22204,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26500,T1048,Exfiltration Over Alternative Protocol,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26500,T1036,Masquerading,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26500,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26500,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26500,T1078,Valid Accounts,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26501,T1036,Masquerading,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26501,T1048,Exfiltration Over Alternative Protocol,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26501,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26501,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-45382,T1499.002,Service Exhaustion Flood,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-45382,T1071,Application Layer Protocol,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-45382,T1543,Create or Modify System Process,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-45382,T1070,Indicator Removal,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-45382,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-45382,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26258,T1499.002,Service Exhaustion Flood,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26258,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-26258,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-34713,T1204.002,Malicious File,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-34713,T1059,Command and Scripting Interpreter,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-34713,T1566,Phishing,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36884,T1005,Data from Local System,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36884,T1489,Service Stop,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36884,T1490,Inhibit System Recovery,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36884,T1486,Data Encrypted for Impact,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36884,T1070.001,Clear Windows Event Logs,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36884,T1553.005,Mark-of-the-Web Bypass,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36884,T1204.002,Malicious File,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-36884,T1566,Phishing,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41128,T1070,Indicator Removal,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41128,T1203,Exploitation for Client Execution,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41128,T1566,Phishing,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-42321,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-42321,T1078,Valid Accounts,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41082,T1567,Exfiltration Over Web Service,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41082,T1482,Domain Trust Discovery,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41082,T1087,Account Discovery,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41082,T1505.003,Web Shell,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41082,T1059.001,PowerShell,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41082,T1059.001,PowerShell,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-41082,T1078,Valid Accounts,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20867,T1105,Ingress Tool Transfer,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20867,T1059,Command and Scripting Interpreter,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20867,T1078,Valid Accounts,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22963,T1505.003,Web Shell,secondary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22963,T1059.007,JavaScript,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22963,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20887,T1059,Command and Scripting Interpreter,primary_impact,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-20887,T1190,Exploit Public-Facing Application,exploitation_technique,Command Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1496,Resource Hijacking,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1571,Non-Standard Port,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1105,Ingress Tool Transfer,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1071.001,Web Protocols,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1018,Remote System Discovery,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1046,Network Service Discovery,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1557.001,LLMNR/NBT-NS Poisoning and SMB Relay,secondary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1059,Command and Scripting Interpreter,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-38035,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22947,T1486,Data Encrypted for Impact,secondary_impact,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22947,T1059,Command and Scripting Interpreter,primary_impact,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-22947,T1190,Exploit Public-Facing Application,exploitation_technique,Code Injection,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-5217,T1574,Hijack Execution Flow,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-5217,T1204.001,Malicious Link,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-3038,T1574,Hijack Execution Flow,primary_impact,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-3038,T1204.001,Malicious Link,exploitation_technique,Use After Free,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-7024,T1574,Hijack Execution Flow,primary_impact,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-7024,T1189,Drive-by Compromise,exploitation_technique,Buffer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-29464,T1496,Resource Hijacking,secondary_impact,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-29464,T1202,Indirect Command Execution,primary_impact,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-29464,T1190,Exploit Public-Facing Application,exploitation_technique,Unrestricted File Upload,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-39226,T1485,Data Destruction,primary_impact,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-39226,T1190,Exploit Public-Facing Application,exploitation_technique,Authentication Bypass,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-31166,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-31166,T1190,Exploit Public-Facing Application,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21971,T1059,Command and Scripting Interpreter,primary_impact,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2022-21971,T1204.001,Malicious Link,exploitation_technique,Code Execution,15.1,CTID KEV mapping 2025-02-13
+CVE-2021-21975,T1190,Exploit Public-Facing Application,exploitation_technique,Server-Side Request Forgery (SSRF),15.1,CTID KEV mapping 2025-02-13
+CVE-2022-3075,T1204.001,Malicious Link,exploitation_technique,Input Validation,15.1,CTID KEV mapping 2025-02-13
+CVE-2023-2136,T1204.001,Malicious Link,exploitation_technique,Integer Overflow,15.1,CTID KEV mapping 2025-02-13
+CVE-2012-0754,T1204.002,Malicious File,exploitation_technique,Memory Corruption,15.1,CTID KEV mapping 2025-02-13
+CVE-2012-0754,T1105,Ingress Tool Transfer,primary_impact,Memory Corruption,15.1,CTID KEV mapping 2025-02-13

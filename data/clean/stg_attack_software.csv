@@ -1,0 +1,678 @@
+software_id,software_name,software_type,platforms,url,source_version
+S0066,3PARA RAT,malware,Windows,https://attack.mitre.org/software/S0066,15.1
+S0065,4H RAT,malware,Windows,https://attack.mitre.org/software/S0065,15.1
+S0677,AADInternals,tool,"Azure AD, Office 365, Windows",https://attack.mitre.org/software/S0677,15.1
+S0469,ABK,malware,Windows,https://attack.mitre.org/software/S0469,15.1
+S0045,ADVSTORESHELL,malware,Windows,https://attack.mitre.org/software/S0045,15.1
+S1074,ANDROMEDA,malware,Windows,https://attack.mitre.org/software/S1074,15.1
+S0073,ASPXSpy,malware,Windows,https://attack.mitre.org/software/S0073,15.1
+S1125,AcidRain,malware,"Linux, Network",https://attack.mitre.org/software/S1125,15.1
+S1028,Action RAT,malware,Windows,https://attack.mitre.org/software/S1028,15.1
+S0552,AdFind,tool,Windows,https://attack.mitre.org/software/S0552,15.1
+S0331,Agent Tesla,malware,Windows,https://attack.mitre.org/software/S0331,15.1
+S0092,Agent.btz,malware,Windows,https://attack.mitre.org/software/S0092,15.1
+S1129,Akira,malware,Windows,https://attack.mitre.org/software/S1129,15.1
+S1025,Amadey,malware,Windows,https://attack.mitre.org/software/S1025,15.1
+S0504,Anchor,malware,"Linux, Windows",https://attack.mitre.org/software/S0504,15.1
+S0584,AppleJeus,malware,"Windows, macOS",https://attack.mitre.org/software/S0584,15.1
+S0622,AppleSeed,malware,"Android, Windows",https://attack.mitre.org/software/S0622,15.1
+S0456,Aria-body,malware,Windows,https://attack.mitre.org/software/S0456,15.1
+S0099,Arp,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0099,15.1
+S0373,Astaroth,malware,Windows,https://attack.mitre.org/software/S0373,15.1
+S1087,AsyncRAT,tool,Windows,https://attack.mitre.org/software/S1087,15.1
+S0438,Attor,malware,Windows,https://attack.mitre.org/software/S0438,15.1
+S1029,AuTo Stealer,malware,Windows,https://attack.mitre.org/software/S1029,15.1
+S0347,AuditCred,malware,Windows,https://attack.mitre.org/software/S0347,15.1
+S0129,AutoIt backdoor,malware,Windows,https://attack.mitre.org/software/S0129,15.1
+S0640,Avaddon,malware,Windows,https://attack.mitre.org/software/S0640,15.1
+S0473,Avenger,malware,Windows,https://attack.mitre.org/software/S0473,15.1
+S1053,AvosLocker,malware,"Linux, Windows",https://attack.mitre.org/software/S1053,15.1
+S0344,Azorult,malware,Windows,https://attack.mitre.org/software/S0344,15.1
+S0031,BACKSPACE,malware,Windows,https://attack.mitre.org/software/S0031,15.1
+S0245,BADCALL,malware,Windows,https://attack.mitre.org/software/S0245,15.1
+S0642,BADFLICK,malware,Windows,https://attack.mitre.org/software/S0642,15.1
+S1081,BADHATCH,malware,Windows,https://attack.mitre.org/software/S1081,15.1
+S0128,BADNEWS,malware,Windows,https://attack.mitre.org/software/S0128,15.1
+S0470,BBK,malware,Windows,https://attack.mitre.org/software/S0470,15.1
+S0127,BBSRAT,malware,Windows,https://attack.mitre.org/software/S0127,15.1
+S0017,BISCUIT,malware,Windows,https://attack.mitre.org/software/S0017,15.1
+S0190,BITSAdmin,tool,Windows,https://attack.mitre.org/software/S0190,15.1
+S0069,BLACKCOFFEE,malware,Windows,https://attack.mitre.org/software/S0069,15.1
+S0520,BLINDINGCAN,malware,Windows,https://attack.mitre.org/software/S0520,15.1
+S0657,BLUELIGHT,malware,Windows,https://attack.mitre.org/software/S0657,15.1
+S0360,BONDUPDATER,malware,Windows,https://attack.mitre.org/software/S0360,15.1
+S0415,BOOSTWRITE,malware,Windows,https://attack.mitre.org/software/S0415,15.1
+S0114,BOOTRASH,malware,Windows,https://attack.mitre.org/software/S0114,15.1
+S0014,BS2005,malware,Windows,https://attack.mitre.org/software/S0014,15.1
+S0043,BUBBLEWRAP,malware,Windows,https://attack.mitre.org/software/S0043,15.1
+S1118,BUSHWALK,malware,Network,https://attack.mitre.org/software/S1118,15.1
+S0638,Babuk,malware,"Linux, Windows",https://attack.mitre.org/software/S0638,15.1
+S0414,BabyShark,malware,Windows,https://attack.mitre.org/software/S0414,15.1
+S0475,BackConfig,malware,Windows,https://attack.mitre.org/software/S0475,15.1
+S0093,Backdoor.Oldrea,malware,Windows,https://attack.mitre.org/software/S0093,15.1
+S0606,Bad Rabbit,malware,Windows,https://attack.mitre.org/software/S0606,15.1
+S0337,BadPatch,malware,Windows,https://attack.mitre.org/software/S0337,15.1
+S0234,Bandook,malware,Windows,https://attack.mitre.org/software/S0234,15.1
+S0239,Bankshot,malware,Windows,https://attack.mitre.org/software/S0239,15.1
+S0534,Bazar,malware,Windows,https://attack.mitre.org/software/S0534,15.1
+S0574,BendyBear,malware,Windows,https://attack.mitre.org/software/S0574,15.1
+S0268,Bisonal,malware,Windows,https://attack.mitre.org/software/S0268,15.1
+S0570,BitPaymer,malware,Windows,https://attack.mitre.org/software/S0570,15.1
+S1070,Black Basta,malware,Windows,https://attack.mitre.org/software/S1070,15.1
+S1068,BlackCat,malware,"Linux, Windows",https://attack.mitre.org/software/S1068,15.1
+S0089,BlackEnergy,malware,Windows,https://attack.mitre.org/software/S0089,15.1
+S0564,BlackMould,malware,Windows,https://attack.mitre.org/software/S0564,15.1
+S0521,BloodHound,tool,Windows,https://attack.mitre.org/software/S0521,15.1
+S0486,Bonadan,malware,Linux,https://attack.mitre.org/software/S0486,15.1
+S0635,BoomBox,malware,Windows,https://attack.mitre.org/software/S0635,15.1
+S0651,BoxCaon,malware,Windows,https://attack.mitre.org/software/S0651,15.1
+S0252,Brave Prince,malware,Windows,https://attack.mitre.org/software/S0252,15.1
+S0204,Briba,malware,Windows,https://attack.mitre.org/software/S0204,15.1
+S1063,Brute Ratel C4,tool,Windows,https://attack.mitre.org/software/S1063,15.1
+S1039,Bumblebee,malware,Windows,https://attack.mitre.org/software/S1039,15.1
+S0482,Bundlore,malware,macOS,https://attack.mitre.org/software/S0482,15.1
+S0025,CALENDAR,malware,Windows,https://attack.mitre.org/software/S0025,15.1
+S0465,CARROTBALL,tool,Windows,https://attack.mitre.org/software/S0465,15.1
+S0462,CARROTBAT,malware,Windows,https://attack.mitre.org/software/S0462,15.1
+S0222,CCBkdr,malware,Windows,https://attack.mitre.org/software/S0222,15.1
+S0023,CHOPSTICK,malware,"Linux, Windows",https://attack.mitre.org/software/S0023,15.1
+S1105,COATHANGER,malware,"Linux, Network",https://attack.mitre.org/software/S1105,15.1
+S0212,CORALDECK,malware,Windows,https://attack.mitre.org/software/S0212,15.1
+S0137,CORESHELL,malware,Windows,https://attack.mitre.org/software/S0137,15.1
+S0527,CSPY Downloader,tool,Windows,https://attack.mitre.org/software/S0527,15.1
+S0119,Cachedump,tool,Windows,https://attack.mitre.org/software/S0119,15.1
+S0693,CaddyWiper,malware,Windows,https://attack.mitre.org/software/S0693,15.1
+S0454,Cadelspy,malware,Windows,https://attack.mitre.org/software/S0454,15.1
+S0274,Calisto,malware,macOS,https://attack.mitre.org/software/S0274,15.1
+S0077,CallMe,malware,macOS,https://attack.mitre.org/software/S0077,15.1
+S0351,Cannon,malware,Windows,https://attack.mitre.org/software/S0351,15.1
+S0030,Carbanak,malware,Windows,https://attack.mitre.org/software/S0030,15.1
+S0484,Carberp,malware,Windows,https://attack.mitre.org/software/S0484,15.1
+S0335,Carbon,malware,Windows,https://attack.mitre.org/software/S0335,15.1
+S0348,Cardinal RAT,malware,Windows,https://attack.mitre.org/software/S0348,15.1
+S0261,Catchamas,malware,Windows,https://attack.mitre.org/software/S0261,15.1
+S0572,Caterpillar WebShell,malware,Windows,https://attack.mitre.org/software/S0572,15.1
+S0144,ChChes,malware,Windows,https://attack.mitre.org/software/S0144,15.1
+S0631,Chaes,malware,Windows,https://attack.mitre.org/software/S0631,15.1
+S0220,Chaos,malware,Linux,https://attack.mitre.org/software/S0220,15.1
+S0674,CharmPower,malware,Windows,https://attack.mitre.org/software/S0674,15.1
+S1096,Cheerscrypt,malware,Windows,https://attack.mitre.org/software/S1096,15.1
+S0107,Cherry Picker,malware,Windows,https://attack.mitre.org/software/S0107,15.1
+S0020,China Chopper,malware,Windows,https://attack.mitre.org/software/S0020,15.1
+S1041,Chinoxy,malware,Windows,https://attack.mitre.org/software/S1041,15.1
+S0667,Chrommme,malware,Windows,https://attack.mitre.org/software/S0667,15.1
+S0660,Clambling,malware,Windows,https://attack.mitre.org/software/S0660,15.1
+S0611,Clop,malware,Windows,https://attack.mitre.org/software/S0611,15.1
+S0054,CloudDuke,malware,Windows,https://attack.mitre.org/software/S0054,15.1
+S0154,Cobalt Strike,malware,"Linux, Windows, macOS",https://attack.mitre.org/software/S0154,15.1
+S0338,Cobian RAT,malware,Windows,https://attack.mitre.org/software/S0338,15.1
+S0369,CoinTicker,malware,macOS,https://attack.mitre.org/software/S0369,15.1
+S0126,ComRAT,malware,Windows,https://attack.mitre.org/software/S0126,15.1
+S0244,Comnie,malware,Windows,https://attack.mitre.org/software/S0244,15.1
+S0608,Conficker,malware,Windows,https://attack.mitre.org/software/S0608,15.1
+S0591,ConnectWise,tool,Windows,https://attack.mitre.org/software/S0591,15.1
+S0575,Conti,malware,Windows,https://attack.mitre.org/software/S0575,15.1
+S0492,CookieMiner,malware,macOS,https://attack.mitre.org/software/S0492,15.1
+S0050,CosmicDuke,malware,Windows,https://attack.mitre.org/software/S0050,15.1
+S0614,CostaBricks,malware,Windows,https://attack.mitre.org/software/S0614,15.1
+S0046,CozyCar,malware,Windows,https://attack.mitre.org/software/S0046,15.1
+S0488,CrackMapExec,tool,Windows,https://attack.mitre.org/software/S0488,15.1
+S1023,CreepyDrive,malware,"Office 365, Windows",https://attack.mitre.org/software/S1023,15.1
+S1024,CreepySnail,malware,Windows,https://attack.mitre.org/software/S1024,15.1
+S0115,Crimson,malware,Windows,https://attack.mitre.org/software/S0115,15.1
+S0235,CrossRAT,malware,"Linux, Windows, macOS",https://attack.mitre.org/software/S0235,15.1
+S0538,Crutch,malware,Windows,https://attack.mitre.org/software/S0538,15.1
+S0498,Cryptoistic,malware,macOS,https://attack.mitre.org/software/S0498,15.1
+S0625,Cuba,malware,Windows,https://attack.mitre.org/software/S0625,15.1
+S0687,Cyclops Blink,malware,Network,https://attack.mitre.org/software/S0687,15.1
+S1033,DCSrv,malware,Windows,https://attack.mitre.org/software/S1033,15.1
+S0255,DDKONG,malware,,https://attack.mitre.org/software/S0255,15.1
+S1052,DEADEYE,malware,Windows,https://attack.mitre.org/software/S1052,15.1
+S0616,DEATHRANSOM,malware,Windows,https://attack.mitre.org/software/S0616,15.1
+S0213,DOGCALL,malware,Windows,https://attack.mitre.org/software/S0213,15.1
+S0694,DRATzarus,malware,Windows,https://attack.mitre.org/software/S0694,15.1
+S0497,Dacls,malware,"Linux, Windows, macOS",https://attack.mitre.org/software/S0497,15.1
+S1014,DanBot,malware,Windows,https://attack.mitre.org/software/S1014,15.1
+S0334,DarkComet,malware,Windows,https://attack.mitre.org/software/S0334,15.1
+S1111,DarkGate,malware,Windows,https://attack.mitre.org/software/S1111,15.1
+S1066,DarkTortilla,malware,Windows,https://attack.mitre.org/software/S1066,15.1
+S0673,DarkWatchman,malware,Windows,https://attack.mitre.org/software/S0673,15.1
+S0187,Daserf,malware,Windows,https://attack.mitre.org/software/S0187,15.1
+S0243,DealersChoice,malware,Windows,https://attack.mitre.org/software/S0243,15.1
+S0354,Denis,malware,Windows,https://attack.mitre.org/software/S0354,15.1
+S0021,Derusbi,malware,"Linux, Windows",https://attack.mitre.org/software/S0021,15.1
+S0659,Diavol,malware,Windows,https://attack.mitre.org/software/S0659,15.1
+S0200,Dipsind,malware,Windows,https://attack.mitre.org/software/S0200,15.1
+S1088,Disco,malware,Windows,https://attack.mitre.org/software/S1088,15.1
+S1021,DnsSystem,malware,Windows,https://attack.mitre.org/software/S1021,15.1
+S0281,Dok,malware,macOS,https://attack.mitre.org/software/S0281,15.1
+S0600,Doki,malware,"Containers, Linux",https://attack.mitre.org/software/S0600,15.1
+S0695,Donut,tool,Windows,https://attack.mitre.org/software/S0695,15.1
+S0186,DownPaper,malware,Windows,https://attack.mitre.org/software/S0186,15.1
+S0134,Downdelph,malware,Windows,https://attack.mitre.org/software/S0134,15.1
+S0384,Dridex,malware,Windows,https://attack.mitre.org/software/S0384,15.1
+S0547,DropBook,malware,Windows,https://attack.mitre.org/software/S0547,15.1
+S0502,Drovorub,malware,Linux,https://attack.mitre.org/software/S0502,15.1
+S0567,Dtrack,malware,Windows,https://attack.mitre.org/software/S0567,15.1
+S0038,Duqu,malware,Windows,https://attack.mitre.org/software/S0038,15.1
+S0062,DustySky,malware,Windows,https://attack.mitre.org/software/S0062,15.1
+S0024,Dyre,malware,Windows,https://attack.mitre.org/software/S0024,15.1
+S0593,ECCENTRICBANDWAGON,malware,Windows,https://attack.mitre.org/software/S0593,15.1
+S0605,EKANS,malware,Windows,https://attack.mitre.org/software/S0605,15.1
+S0064,ELMER,malware,Windows,https://attack.mitre.org/software/S0064,15.1
+S0568,EVILNUM,malware,Windows,https://attack.mitre.org/software/S0568,15.1
+S0377,Ebury,malware,Linux,https://attack.mitre.org/software/S0377,15.1
+S0624,Ecipekac,malware,Windows,https://attack.mitre.org/software/S0624,15.1
+S0554,Egregor,malware,Windows,https://attack.mitre.org/software/S0554,15.1
+S0081,Elise,malware,Windows,https://attack.mitre.org/software/S0081,15.1
+S0082,Emissary,malware,Windows,https://attack.mitre.org/software/S0082,15.1
+S0367,Emotet,malware,Windows,https://attack.mitre.org/software/S0367,15.1
+S0363,Empire,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0363,15.1
+S0634,EnvyScout,malware,Windows,https://attack.mitre.org/software/S0634,15.1
+S0091,Epic,malware,Windows,https://attack.mitre.org/software/S0091,15.1
+S0396,EvilBunny,malware,Windows,https://attack.mitre.org/software/S0396,15.1
+S0152,EvilGrab,malware,Windows,https://attack.mitre.org/software/S0152,15.1
+S0401,Exaramel for Linux,malware,Linux,https://attack.mitre.org/software/S0401,15.1
+S0343,Exaramel for Windows,malware,Windows,https://attack.mitre.org/software/S0343,15.1
+S0361,Expand,tool,Windows,https://attack.mitre.org/software/S0361,15.1
+S0569,Explosive,malware,Windows,https://attack.mitre.org/software/S0569,15.1
+S0181,FALLCHILL,malware,Windows,https://attack.mitre.org/software/S0181,15.1
+S0267,FELIXROOT,malware,Windows,https://attack.mitre.org/software/S0267,15.1
+S0618,FIVEHANDS,malware,Windows,https://attack.mitre.org/software/S0618,15.1
+S0036,FLASHFLOOD,malware,Windows,https://attack.mitre.org/software/S0036,15.1
+S0173,FLIPSIDE,malware,Windows,https://attack.mitre.org/software/S0173,15.1
+S1120,FRAMESTING,malware,Network,https://attack.mitre.org/software/S1120,15.1
+S0628,FYAnti,malware,Windows,https://attack.mitre.org/software/S0628,15.1
+S0076,FakeM,malware,Windows,https://attack.mitre.org/software/S0076,15.1
+S0512,FatDuke,malware,Windows,https://attack.mitre.org/software/S0512,15.1
+S0171,Felismus,malware,Windows,https://attack.mitre.org/software/S0171,15.1
+S0679,Ferocious,malware,Windows,https://attack.mitre.org/software/S0679,15.1
+S0120,Fgdump,tool,Windows,https://attack.mitre.org/software/S0120,15.1
+S0182,FinFisher,malware,"Android, Windows",https://attack.mitre.org/software/S0182,15.1
+S0355,Final1stspy,malware,Windows,https://attack.mitre.org/software/S0355,15.1
+S0696,Flagpro,malware,Windows,https://attack.mitre.org/software/S0696,15.1
+S0143,Flame,malware,Windows,https://attack.mitre.org/software/S0143,15.1
+S0381,FlawedAmmyy,malware,Windows,https://attack.mitre.org/software/S0381,15.1
+S0383,FlawedGrace,malware,Windows,https://attack.mitre.org/software/S0383,15.1
+S0661,FoggyWeb,malware,Windows,https://attack.mitre.org/software/S0661,15.1
+S0193,Forfiles,tool,,https://attack.mitre.org/software/S0193,15.1
+S0503,FrameworkPOS,malware,,https://attack.mitre.org/software/S0503,15.1
+S0277,FruitFly,malware,macOS,https://attack.mitre.org/software/S0277,15.1
+S1044,FunnyDream,malware,Windows,https://attack.mitre.org/software/S1044,15.1
+S0410,Fysbis,malware,Linux,https://attack.mitre.org/software/S0410,15.1
+S1117,GLASSTOKEN,malware,Network,https://attack.mitre.org/software/S1117,15.1
+S0026,GLOOXMAIL,malware,Windows,https://attack.mitre.org/software/S0026,15.1
+S0417,GRIFFON,malware,Windows,https://attack.mitre.org/software/S0417,15.1
+S0168,Gazer,malware,Windows,https://attack.mitre.org/software/S0168,15.1
+S0666,Gelsemium,malware,Windows,https://attack.mitre.org/software/S0666,15.1
+S0049,GeminiDuke,malware,Windows,https://attack.mitre.org/software/S0049,15.1
+S0460,Get2,malware,Windows,https://attack.mitre.org/software/S0460,15.1
+S0249,Gold Dragon,malware,Windows,https://attack.mitre.org/software/S0249,15.1
+S0597,GoldFinder,malware,Windows,https://attack.mitre.org/software/S0597,15.1
+S0588,GoldMax,malware,"Linux, Windows",https://attack.mitre.org/software/S0588,15.1
+S0493,GoldenSpy,malware,Windows,https://attack.mitre.org/software/S0493,15.1
+S0477,Goopy,malware,Windows,https://attack.mitre.org/software/S0477,15.1
+S0531,Grandoreiro,malware,Windows,https://attack.mitre.org/software/S0531,15.1
+S0237,GravityRAT,malware,Windows,https://attack.mitre.org/software/S0237,15.1
+S0690,Green Lambert,malware,"Linux, Windows, iOS, macOS",https://attack.mitre.org/software/S0690,15.1
+S0342,GreyEnergy,malware,Windows,https://attack.mitre.org/software/S0342,15.1
+S0632,GrimAgent,malware,Windows,https://attack.mitre.org/software/S0632,15.1
+S0561,GuLoader,malware,Windows,https://attack.mitre.org/software/S0561,15.1
+S0132,H1N1,malware,Windows,https://attack.mitre.org/software/S0132,15.1
+S0151,HALFBAKED,malware,,https://attack.mitre.org/software/S0151,15.1
+S0037,HAMMERTOSS,malware,Windows,https://attack.mitre.org/software/S0037,15.1
+S0214,HAPPYWORK,malware,,https://attack.mitre.org/software/S0214,15.1
+S0246,HARDRAIN,malware,Windows,https://attack.mitre.org/software/S0246,15.1
+S0391,HAWKBALL,malware,Windows,https://attack.mitre.org/software/S0391,15.1
+S0061,HDoor,malware,Windows,https://attack.mitre.org/software/S0061,15.1
+S0617,HELLOKITTY,malware,Windows,https://attack.mitre.org/software/S0617,15.1
+S0135,HIDEDRV,malware,Windows,https://attack.mitre.org/software/S0135,15.1
+S0232,HOMEFRY,malware,Windows,https://attack.mitre.org/software/S0232,15.1
+S0376,HOPLIGHT,malware,Windows,https://attack.mitre.org/software/S0376,15.1
+S0040,HTRAN,tool,"Linux, Windows",https://attack.mitre.org/software/S0040,15.1
+S0070,HTTPBrowser,malware,Windows,https://attack.mitre.org/software/S0070,15.1
+S1097,HUI Loader,malware,Windows,https://attack.mitre.org/software/S1097,15.1
+S0047,Hacking Team UEFI Rootkit,malware,,https://attack.mitre.org/software/S0047,15.1
+S0499,Hancitor,malware,Windows,https://attack.mitre.org/software/S0499,15.1
+S0224,Havij,tool,,https://attack.mitre.org/software/S0224,15.1
+S0170,Helminth,malware,Windows,https://attack.mitre.org/software/S0170,15.1
+S0697,HermeticWiper,malware,Windows,https://attack.mitre.org/software/S0697,15.1
+S0698,HermeticWizard,malware,Windows,https://attack.mitre.org/software/S0698,15.1
+S1027,Heyoka Backdoor,malware,Windows,https://attack.mitre.org/software/S1027,15.1
+S0087,Hi-Zor,malware,Windows,https://attack.mitre.org/software/S0087,15.1
+S0394,HiddenWasp,malware,Linux,https://attack.mitre.org/software/S0394,15.1
+S0009,Hikit,malware,Windows,https://attack.mitre.org/software/S0009,15.1
+S0601,Hildegard,malware,"Containers, IaaS, Linux",https://attack.mitre.org/software/S0601,15.1
+S0431,HotCroissant,malware,Windows,https://attack.mitre.org/software/S0431,15.1
+S0203,Hydraq,malware,Windows,https://attack.mitre.org/software/S0203,15.1
+S0398,HyperBro,malware,Windows,https://attack.mitre.org/software/S0398,15.1
+S0537,HyperStack,malware,Windows,https://attack.mitre.org/software/S0537,15.1
+S0189,ISMInjector,malware,Windows,https://attack.mitre.org/software/S0189,15.1
+S1022,IceApple,malware,Windows,https://attack.mitre.org/software/S1022,15.1
+S0483,IcedID,malware,Windows,https://attack.mitre.org/software/S0483,15.1
+S0434,Imminent Monitor,tool,Windows,https://attack.mitre.org/software/S0434,15.1
+S0357,Impacket,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0357,15.1
+S0604,Industroyer,malware,Windows,https://attack.mitre.org/software/S0604,15.1
+S1072,Industroyer2,malware,"Engineering Workstation, Field Controller/RTU/PLC/IED",https://attack.mitre.org/software/S1072,15.1
+S0259,InnaputRAT,malware,Windows,https://attack.mitre.org/software/S0259,15.1
+S0260,InvisiMole,malware,Windows,https://attack.mitre.org/software/S0260,15.1
+S0231,Invoke-PSImage,tool,,https://attack.mitre.org/software/S0231,15.1
+S0581,IronNetInjector,tool,Windows,https://attack.mitre.org/software/S0581,15.1
+S0015,Ixeshe,malware,Windows,https://attack.mitre.org/software/S0015,15.1
+S0389,JCry,malware,,https://attack.mitre.org/software/S0389,15.1
+S0044,JHUHUGIT,malware,Windows,https://attack.mitre.org/software/S0044,15.1
+S0201,JPIN,malware,Windows,https://attack.mitre.org/software/S0201,15.1
+S0648,JSS Loader,malware,Windows,https://attack.mitre.org/software/S0648,15.1
+S0163,Janicab,malware,macOS,https://attack.mitre.org/software/S0163,15.1
+S0528,Javali,malware,Windows,https://attack.mitre.org/software/S0528,15.1
+S0215,KARAE,malware,Windows,https://attack.mitre.org/software/S0215,15.1
+S0271,KEYMARBLE,malware,Windows,https://attack.mitre.org/software/S0271,15.1
+S1051,KEYPLUG,malware,"Linux, Windows",https://attack.mitre.org/software/S1051,15.1
+S0526,KGH_SPY,malware,Windows,https://attack.mitre.org/software/S0526,15.1
+S0669,KOCTOPUS,malware,Windows,https://attack.mitre.org/software/S0669,15.1
+S0156,KOMPROGO,malware,Windows,https://attack.mitre.org/software/S0156,15.1
+S0356,KONNI,malware,Windows,https://attack.mitre.org/software/S0356,15.1
+S1075,KOPILUWAK,malware,Windows,https://attack.mitre.org/software/S1075,15.1
+S0088,Kasidet,malware,Windows,https://attack.mitre.org/software/S0088,15.1
+S0265,Kazuar,malware,"Windows, macOS",https://attack.mitre.org/software/S0265,15.1
+S0585,Kerrdown,malware,Windows,https://attack.mitre.org/software/S0585,15.1
+S0487,Kessel,malware,Linux,https://attack.mitre.org/software/S0487,15.1
+S1020,Kevin,malware,Windows,https://attack.mitre.org/software/S1020,15.1
+S0387,KeyBoy,malware,Windows,https://attack.mitre.org/software/S0387,15.1
+S0276,Keydnap,malware,macOS,https://attack.mitre.org/software/S0276,15.1
+S0607,KillDisk,malware,"Linux, Windows",https://attack.mitre.org/software/S0607,15.1
+S0599,Kinsing,malware,"Containers, Linux",https://attack.mitre.org/software/S0599,15.1
+S0437,Kivars,malware,Windows,https://attack.mitre.org/software/S0437,15.1
+S0250,Koadic,tool,Windows,https://attack.mitre.org/software/S0250,15.1
+S0641,Kobalos,malware,Linux,https://attack.mitre.org/software/S0641,15.1
+S0162,Komplex,malware,macOS,https://attack.mitre.org/software/S0162,15.1
+S0236,Kwampirs,malware,Windows,https://attack.mitre.org/software/S0236,15.1
+S1119,LIGHTWIRE,malware,Network,https://attack.mitre.org/software/S1119,15.1
+S1121,LITTLELAMB.WOOLTEA,malware,Network,https://attack.mitre.org/software/S1121,15.1
+S0042,LOWBALL,malware,Windows,https://attack.mitre.org/software/S0042,15.1
+S0349,LaZagne,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0349,15.1
+S0395,LightNeuron,malware,"Linux, Windows",https://attack.mitre.org/software/S0395,15.1
+S0211,Linfo,malware,Windows,https://attack.mitre.org/software/S0211,15.1
+S0362,Linux Rabbit,malware,Linux,https://attack.mitre.org/software/S0362,15.1
+S0513,LiteDuke,malware,Windows,https://attack.mitre.org/software/S0513,15.1
+S0680,LitePower,malware,Windows,https://attack.mitre.org/software/S0680,15.1
+S0681,Lizar,malware,Windows,https://attack.mitre.org/software/S0681,15.1
+S1101,LoFiSe,malware,Windows,https://attack.mitre.org/software/S1101,15.1
+S0397,LoJax,malware,Windows,https://attack.mitre.org/software/S0397,15.1
+S0372,LockerGoga,malware,Windows,https://attack.mitre.org/software/S0372,15.1
+S0447,Lokibot,malware,Windows,https://attack.mitre.org/software/S0447,15.1
+S0582,LookBack,malware,Windows,https://attack.mitre.org/software/S0582,15.1
+S0451,LoudMiner,malware,"Windows, macOS",https://attack.mitre.org/software/S0451,15.1
+S0121,Lslsass,tool,Windows,https://attack.mitre.org/software/S0121,15.1
+S0532,Lucifer,malware,Windows,https://attack.mitre.org/software/S0532,15.1
+S0010,Lurid,malware,Windows,https://attack.mitre.org/software/S0010,15.1
+S0500,MCMD,tool,Windows,https://attack.mitre.org/software/S0500,15.1
+S0443,MESSAGETAP,malware,Linux,https://attack.mitre.org/software/S0443,15.1
+S0233,MURKYTOP,malware,Windows,https://attack.mitre.org/software/S0233,15.1
+S1016,MacMa,malware,macOS,https://attack.mitre.org/software/S1016,15.1
+S0282,MacSpy,malware,macOS,https://attack.mitre.org/software/S0282,15.1
+S0409,Machete,malware,Windows,https://attack.mitre.org/software/S0409,15.1
+S1060,Mafalda,malware,Windows,https://attack.mitre.org/software/S1060,15.1
+S0413,MailSniper,tool,"Azure AD, Office 365, Windows",https://attack.mitre.org/software/S0413,15.1
+S0652,MarkiRAT,malware,Windows,https://attack.mitre.org/software/S0652,15.1
+S0167,Matryoshka,malware,Windows,https://attack.mitre.org/software/S0167,15.1
+S0449,Maze,malware,Windows,https://attack.mitre.org/software/S0449,15.1
+S0459,MechaFlounder,malware,Windows,https://attack.mitre.org/software/S0459,15.1
+S0576,MegaCortex,malware,Windows,https://attack.mitre.org/software/S0576,15.1
+S0530,Melcoz,malware,Windows,https://attack.mitre.org/software/S0530,15.1
+S0455,Metamorfo,malware,Windows,https://attack.mitre.org/software/S0455,15.1
+S0688,Meteor,malware,Windows,https://attack.mitre.org/software/S0688,15.1
+S0339,Micropsia,malware,Windows,https://attack.mitre.org/software/S0339,15.1
+S1015,Milan,malware,Windows,https://attack.mitre.org/software/S1015,15.1
+S0179,MimiPenguin,tool,Linux,https://attack.mitre.org/software/S0179,15.1
+S0002,Mimikatz,tool,Windows,https://attack.mitre.org/software/S0002,15.1
+S0133,Miner-C,malware,,https://attack.mitre.org/software/S0133,15.1
+S0051,MiniDuke,malware,Windows,https://attack.mitre.org/software/S0051,15.1
+S0280,MirageFox,malware,Windows,https://attack.mitre.org/software/S0280,15.1
+S0084,Mis-Type,malware,Windows,https://attack.mitre.org/software/S0084,15.1
+S0083,Misdat,malware,Windows,https://attack.mitre.org/software/S0083,15.1
+S1122,Mispadu,malware,Windows,https://attack.mitre.org/software/S1122,15.1
+S0080,Mivast,malware,Windows,https://attack.mitre.org/software/S0080,15.1
+S0079,MobileOrder,malware,,https://attack.mitre.org/software/S0079,15.1
+S0553,MoleNet,malware,Windows,https://attack.mitre.org/software/S0553,15.1
+S1026,Mongall,malware,Windows,https://attack.mitre.org/software/S1026,15.1
+S0149,MoonWind,malware,Windows,https://attack.mitre.org/software/S0149,15.1
+S0284,More_eggs,malware,Windows,https://attack.mitre.org/software/S0284,15.1
+S1047,Mori,malware,Windows,https://attack.mitre.org/software/S1047,15.1
+S0256,Mosquito,malware,Windows,https://attack.mitre.org/software/S0256,15.1
+S0699,Mythic,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0699,15.1
+S0590,NBTscan,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0590,15.1
+S0272,NDiskMonitor,malware,Windows,https://attack.mitre.org/software/S0272,15.1
+S0034,NETEAGLE,malware,Windows,https://attack.mitre.org/software/S0034,15.1
+S0198,NETWIRE,malware,"Linux, Windows, macOS",https://attack.mitre.org/software/S0198,15.1
+S1106,NGLite,malware,Windows,https://attack.mitre.org/software/S1106,15.1
+S1107,NKAbuse,malware,"Linux, Windows, macOS",https://attack.mitre.org/software/S1107,15.1
+S0353,NOKKI,malware,Windows,https://attack.mitre.org/software/S0353,15.1
+S0205,Naid,malware,Windows,https://attack.mitre.org/software/S0205,15.1
+S0228,NanHaiShu,malware,Windows,https://attack.mitre.org/software/S0228,15.1
+S0336,NanoCore,malware,Windows,https://attack.mitre.org/software/S0336,15.1
+S0637,NativeZone,malware,Windows,https://attack.mitre.org/software/S0637,15.1
+S0247,NavRAT,malware,Windows,https://attack.mitre.org/software/S0247,15.1
+S0630,Nebulae,malware,Windows,https://attack.mitre.org/software/S0630,15.1
+S0691,Neoichor,malware,Windows,https://attack.mitre.org/software/S0691,15.1
+S0210,Nerex,malware,Windows,https://attack.mitre.org/software/S0210,15.1
+S0039,Net,tool,Windows,https://attack.mitre.org/software/S0039,15.1
+S0056,Net Crawler,malware,Windows,https://attack.mitre.org/software/S0056,15.1
+S0033,NetTraveler,malware,Windows,https://attack.mitre.org/software/S0033,15.1
+S0457,Netwalker,malware,Windows,https://attack.mitre.org/software/S0457,15.1
+S0118,Nidiran,malware,Windows,https://attack.mitre.org/software/S0118,15.1
+S1090,NightClub,malware,Windows,https://attack.mitre.org/software/S1090,15.1
+S1100,Ninja,malware,Windows,https://attack.mitre.org/software/S1100,15.1
+S0359,Nltest,tool,Windows,https://attack.mitre.org/software/S0359,15.1
+S0368,NotPetya,malware,Windows,https://attack.mitre.org/software/S0368,15.1
+S0138,OLDBAIT,malware,Windows,https://attack.mitre.org/software/S0138,15.1
+S0165,OSInfo,malware,Windows,https://attack.mitre.org/software/S0165,15.1
+S0402,OSX/Shlayer,malware,macOS,https://attack.mitre.org/software/S0402,15.1
+S0352,OSX_OCEANLOTUS.D,malware,macOS,https://attack.mitre.org/software/S0352,15.1
+S0644,ObliqueRAT,malware,Windows,https://attack.mitre.org/software/S0644,15.1
+S0346,OceanSalt,malware,Windows,https://attack.mitre.org/software/S0346,15.1
+S0340,Octopus,malware,Windows,https://attack.mitre.org/software/S0340,15.1
+S0439,Okrum,malware,Windows,https://attack.mitre.org/software/S0439,15.1
+S0365,Olympic Destroyer,malware,Windows,https://attack.mitre.org/software/S0365,15.1
+S0052,OnionDuke,malware,Windows,https://attack.mitre.org/software/S0052,15.1
+S0264,OopsIE,malware,Windows,https://attack.mitre.org/software/S0264,15.1
+S0229,Orz,malware,Windows,https://attack.mitre.org/software/S0229,15.1
+S0594,Out1,tool,Windows,https://attack.mitre.org/software/S0594,15.1
+S1017,OutSteel,malware,Windows,https://attack.mitre.org/software/S1017,15.1
+S0072,OwaAuth,malware,Windows,https://attack.mitre.org/software/S0072,15.1
+S0598,P.A.S. Webshell,malware,"Linux, Windows",https://attack.mitre.org/software/S0598,15.1
+S0016,P2P ZeuS,malware,Windows,https://attack.mitre.org/software/S0016,15.1
+S0626,P8RAT,malware,Windows,https://attack.mitre.org/software/S0626,15.1
+S1109,PACEMAKER,malware,"Linux, Network",https://attack.mitre.org/software/S1109,15.1
+S0158,PHOREAL,malware,Windows,https://attack.mitre.org/software/S0158,15.1
+S1123,PITSTOP,malware,Network,https://attack.mitre.org/software/S1123,15.1
+S0254,PLAINTEE,malware,Windows,https://attack.mitre.org/software/S0254,15.1
+S0435,PLEAD,malware,Windows,https://attack.mitre.org/software/S0435,15.1
+S0216,POORAIM,malware,Windows,https://attack.mitre.org/software/S0216,15.1
+S0150,POSHSPY,malware,Windows,https://attack.mitre.org/software/S0150,15.1
+S0145,POWERSOURCE,malware,Windows,https://attack.mitre.org/software/S0145,15.1
+S0223,POWERSTATS,malware,Windows,https://attack.mitre.org/software/S0223,15.1
+S0371,POWERTON,malware,Windows,https://attack.mitre.org/software/S0371,15.1
+S0184,POWRUNER,malware,Windows,https://attack.mitre.org/software/S0184,15.1
+S0613,PS1,malware,Windows,https://attack.mitre.org/software/S0613,15.1
+S1108,PULSECHECK,malware,"Linux, Network",https://attack.mitre.org/software/S1108,15.1
+S0196,PUNCHBUGGY,malware,Windows,https://attack.mitre.org/software/S0196,15.1
+S0197,PUNCHTRACK,malware,Windows,https://attack.mitre.org/software/S0197,15.1
+S1091,Pacu,tool,IaaS,https://attack.mitre.org/software/S1091,15.1
+S0664,Pandora,malware,Windows,https://attack.mitre.org/software/S0664,15.1
+S0208,Pasam,malware,Windows,https://attack.mitre.org/software/S0208,15.1
+S0122,Pass-The-Hash Toolkit,tool,,https://attack.mitre.org/software/S0122,15.1
+S0556,Pay2Key,malware,Windows,https://attack.mitre.org/software/S0556,15.1
+S1050,PcShare,tool,Windows,https://attack.mitre.org/software/S1050,15.1
+S1102,Pcexter,malware,Windows,https://attack.mitre.org/software/S1102,15.1
+S0683,Peirates,tool,Containers,https://attack.mitre.org/software/S0683,15.1
+S0587,Penquin,malware,Linux,https://attack.mitre.org/software/S0587,15.1
+S0643,Peppy,malware,Windows,https://attack.mitre.org/software/S0643,15.1
+S0517,Pillowmint,malware,Windows,https://attack.mitre.org/software/S0517,15.1
+S0048,PinchDuke,malware,Windows,https://attack.mitre.org/software/S0048,15.1
+S0097,Ping,tool,,https://attack.mitre.org/software/S0097,15.1
+S1031,PingPull,malware,Windows,https://attack.mitre.org/software/S1031,15.1
+S0501,PipeMon,malware,Windows,https://attack.mitre.org/software/S0501,15.1
+S0124,Pisloader,malware,Windows,https://attack.mitre.org/software/S0124,15.1
+S0013,PlugX,malware,Windows,https://attack.mitre.org/software/S0013,15.1
+S0428,PoetRAT,malware,Windows,https://attack.mitre.org/software/S0428,15.1
+S0012,PoisonIvy,malware,Windows,https://attack.mitre.org/software/S0012,15.1
+S0518,PolyglotDuke,malware,Windows,https://attack.mitre.org/software/S0518,15.1
+S0453,Pony,malware,Windows,https://attack.mitre.org/software/S0453,15.1
+S0378,PoshC2,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0378,15.1
+S1046,PowGoop,malware,Windows,https://attack.mitre.org/software/S1046,15.1
+S0177,Power Loader,malware,,https://attack.mitre.org/software/S0177,15.1
+S0139,PowerDuke,malware,Windows,https://attack.mitre.org/software/S0139,15.1
+S1012,PowerLess,malware,Windows,https://attack.mitre.org/software/S1012,15.1
+S0685,PowerPunch,malware,Windows,https://attack.mitre.org/software/S0685,15.1
+S0441,PowerShower,malware,Windows,https://attack.mitre.org/software/S0441,15.1
+S0194,PowerSploit,tool,Windows,https://attack.mitre.org/software/S0194,15.1
+S0393,PowerStallion,malware,Windows,https://attack.mitre.org/software/S0393,15.1
+S1058,Prestige,malware,Windows,https://attack.mitre.org/software/S1058,15.1
+S0113,Prikormka,malware,Windows,https://attack.mitre.org/software/S0113,15.1
+S0654,ProLock,malware,Windows,https://attack.mitre.org/software/S0654,15.1
+S0279,Proton,malware,macOS,https://attack.mitre.org/software/S0279,15.1
+S0238,Proxysvc,malware,Windows,https://attack.mitre.org/software/S0238,15.1
+S0029,PsExec,tool,Windows,https://attack.mitre.org/software/S0029,15.1
+S0078,Psylo,malware,Windows,https://attack.mitre.org/software/S0078,15.1
+S0147,Pteranodon,malware,Windows,https://attack.mitre.org/software/S0147,15.1
+S0192,Pupy,tool,"Android, Linux, Windows, macOS",https://attack.mitre.org/software/S0192,15.1
+S1032,PyDCrypt,malware,Windows,https://attack.mitre.org/software/S1032,15.1
+S0583,Pysa,malware,Windows,https://attack.mitre.org/software/S0583,15.1
+S0269,QUADAGENT,malware,Windows,https://attack.mitre.org/software/S0269,15.1
+S1076,QUIETCANARY,malware,Windows,https://attack.mitre.org/software/S1076,15.1
+S1084,QUIETEXIT,malware,Network,https://attack.mitre.org/software/S1084,15.1
+S0650,QakBot,malware,Windows,https://attack.mitre.org/software/S0650,15.1
+S0262,QuasarRAT,tool,Windows,https://attack.mitre.org/software/S0262,15.1
+S0686,QuietSieve,malware,Windows,https://attack.mitre.org/software/S0686,15.1
+S1113,RAPIDPULSE,malware,"Linux, Network",https://attack.mitre.org/software/S1113,15.1
+S0055,RARSTONE,malware,Windows,https://attack.mitre.org/software/S0055,15.1
+S0241,RATANKBA,malware,Windows,https://attack.mitre.org/software/S0241,15.1
+S0662,RCSession,malware,Windows,https://attack.mitre.org/software/S0662,15.1
+S0495,RDAT,malware,Windows,https://attack.mitre.org/software/S0495,15.1
+S0416,RDFSNIFFER,malware,Windows,https://attack.mitre.org/software/S0416,15.1
+S0496,REvil,malware,Windows,https://attack.mitre.org/software/S0496,15.1
+S0258,RGDoor,malware,Windows,https://attack.mitre.org/software/S0258,15.1
+S0003,RIPTIDE,malware,Windows,https://attack.mitre.org/software/S0003,15.1
+S0684,ROADTools,tool,,https://attack.mitre.org/software/S0684,15.1
+S0112,ROCKBOOT,malware,Windows,https://attack.mitre.org/software/S0112,15.1
+S0240,ROKRAT,malware,Windows,https://attack.mitre.org/software/S0240,15.1
+S0148,RTM,malware,Windows,https://attack.mitre.org/software/S0148,15.1
+S0481,Ragnar Locker,malware,Windows,https://attack.mitre.org/software/S0481,15.1
+S0565,Raindrop,malware,Windows,https://attack.mitre.org/software/S0565,15.1
+S0629,RainyDay,malware,Windows,https://attack.mitre.org/software/S0629,15.1
+S0458,Ramsay,malware,Windows,https://attack.mitre.org/software/S0458,15.1
+S0364,RawDisk,tool,Windows,https://attack.mitre.org/software/S0364,15.1
+S0169,RawPOS,malware,Windows,https://attack.mitre.org/software/S0169,15.1
+S1040,Rclone,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S1040,15.1
+S0172,Reaver,malware,Windows,https://attack.mitre.org/software/S0172,15.1
+S0153,RedLeaves,malware,Windows,https://attack.mitre.org/software/S0153,15.1
+S0075,Reg,tool,Windows,https://attack.mitre.org/software/S0075,15.1
+S0511,RegDuke,malware,Windows,https://attack.mitre.org/software/S0511,15.1
+S0019,Regin,malware,Windows,https://attack.mitre.org/software/S0019,15.1
+S0332,Remcos,tool,Windows,https://attack.mitre.org/software/S0332,15.1
+S0375,Remexi,malware,Windows,https://attack.mitre.org/software/S0375,15.1
+S0166,RemoteCMD,malware,Windows,https://attack.mitre.org/software/S0166,15.1
+S0592,RemoteUtilities,tool,Windows,https://attack.mitre.org/software/S0592,15.1
+S0125,Remsec,malware,Windows,https://attack.mitre.org/software/S0125,15.1
+S0174,Responder,tool,,https://attack.mitre.org/software/S0174,15.1
+S0379,Revenge RAT,malware,Windows,https://attack.mitre.org/software/S0379,15.1
+S0433,Rifdoor,malware,Windows,https://attack.mitre.org/software/S0433,15.1
+S0448,Rising Sun,malware,Windows,https://attack.mitre.org/software/S0448,15.1
+S0400,RobbinHood,malware,Windows,https://attack.mitre.org/software/S0400,15.1
+S0270,RogueRobin,malware,Windows,https://attack.mitre.org/software/S0270,15.1
+S1078,RotaJakiro,malware,Linux,https://attack.mitre.org/software/S1078,15.1
+S0090,Rover,malware,Windows,https://attack.mitre.org/software/S0090,15.1
+S1073,Royal,malware,Windows,https://attack.mitre.org/software/S1073,15.1
+S1071,Rubeus,tool,Windows,https://attack.mitre.org/software/S1071,15.1
+S0358,Ruler,tool,"Office 365, Windows",https://attack.mitre.org/software/S0358,15.1
+S0253,RunningRAT,malware,Windows,https://attack.mitre.org/software/S0253,15.1
+S0446,Ryuk,malware,Windows,https://attack.mitre.org/software/S0446,15.1
+S0085,S-Type,malware,Windows,https://attack.mitre.org/software/S0085,15.1
+S0461,SDBbot,malware,Windows,https://attack.mitre.org/software/S0461,15.1
+S0195,SDelete,tool,Windows,https://attack.mitre.org/software/S0195,15.1
+S0185,SEASHARPEE,malware,Windows,https://attack.mitre.org/software/S0185,15.1
+S0450,SHARPSTATS,malware,Windows,https://attack.mitre.org/software/S0450,15.1
+S0028,SHIPSHAPE,malware,,https://attack.mitre.org/software/S0028,15.1
+S0063,SHOTPUT,malware,Windows,https://attack.mitre.org/software/S0063,15.1
+S0217,SHUTTERSPEED,malware,,https://attack.mitre.org/software/S0217,15.1
+S0692,SILENTTRINITY,tool,Windows,https://attack.mitre.org/software/S0692,15.1
+S1110,SLIGHTPULSE,malware,"Linux, Network",https://attack.mitre.org/software/S1110,15.1
+S0533,SLOTHFULMEDIA,malware,Windows,https://attack.mitre.org/software/S0533,15.1
+S0218,SLOWDRIFT,malware,Windows,https://attack.mitre.org/software/S0218,15.1
+S1104,SLOWPULSE,malware,Network,https://attack.mitre.org/software/S1104,15.1
+S0649,SMOKEDHAM,malware,Windows,https://attack.mitre.org/software/S0649,15.1
+S0159,SNUGRIDE,malware,Windows,https://attack.mitre.org/software/S0159,15.1
+S0157,SOUNDBITE,malware,Windows,https://attack.mitre.org/software/S0157,15.1
+S0035,SPACESHIP,malware,Windows,https://attack.mitre.org/software/S0035,15.1
+S0390,SQLRat,malware,,https://attack.mitre.org/software/S0390,15.1
+S1037,STARWHALE,malware,Windows,https://attack.mitre.org/software/S1037,15.1
+S1112,STEADYPULSE,malware,Network,https://attack.mitre.org/software/S1112,15.1
+S1042,SUGARDUMP,malware,Windows,https://attack.mitre.org/software/S1042,15.1
+S1049,SUGARUSH,malware,Windows,https://attack.mitre.org/software/S1049,15.1
+S0559,SUNBURST,malware,Windows,https://attack.mitre.org/software/S0559,15.1
+S0562,SUNSPOT,malware,Windows,https://attack.mitre.org/software/S0562,15.1
+S0578,SUPERNOVA,malware,Windows,https://attack.mitre.org/software/S0578,15.1
+S1064,SVCReady,malware,Windows,https://attack.mitre.org/software/S1064,15.1
+S0519,SYNful Knock,malware,Network,https://attack.mitre.org/software/S0519,15.1
+S0464,SYSCON,malware,Windows,https://attack.mitre.org/software/S0464,15.1
+S1018,Saint Bot,malware,Windows,https://attack.mitre.org/software/S1018,15.1
+S0074,Sakula,malware,Windows,https://attack.mitre.org/software/S0074,15.1
+S0370,SamSam,malware,Windows,https://attack.mitre.org/software/S0370,15.1
+S1099,Samurai,malware,Windows,https://attack.mitre.org/software/S1099,15.1
+S1085,Sardonic,malware,Windows,https://attack.mitre.org/software/S1085,15.1
+S0053,SeaDuke,malware,Windows,https://attack.mitre.org/software/S0053,15.1
+S0345,Seasalt,malware,Windows,https://attack.mitre.org/software/S0345,15.1
+S0382,ServHelper,malware,Windows,https://attack.mitre.org/software/S0382,15.1
+S0639,Seth-Locker,malware,Windows,https://attack.mitre.org/software/S0639,15.1
+S0596,ShadowPad,malware,Windows,https://attack.mitre.org/software/S0596,15.1
+S0140,Shamoon,malware,Windows,https://attack.mitre.org/software/S0140,15.1
+S1019,Shark,malware,Windows,https://attack.mitre.org/software/S1019,15.1
+S1089,SharpDisco,malware,Windows,https://attack.mitre.org/software/S1089,15.1
+S0546,SharpStage,malware,Windows,https://attack.mitre.org/software/S0546,15.1
+S0444,ShimRat,malware,Windows,https://attack.mitre.org/software/S0444,15.1
+S0445,ShimRatReporter,tool,Windows,https://attack.mitre.org/software/S0445,15.1
+S0589,Sibot,malware,Windows,https://attack.mitre.org/software/S0589,15.1
+S0610,SideTwist,malware,Windows,https://attack.mitre.org/software/S0610,15.1
+S0623,Siloscape,malware,"Containers, Windows",https://attack.mitre.org/software/S0623,15.1
+S0007,Skeleton Key,malware,Windows,https://attack.mitre.org/software/S0007,15.1
+S0468,Skidmap,malware,Linux,https://attack.mitre.org/software/S0468,15.1
+S0633,Sliver,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0633,15.1
+S1035,Small Sieve,malware,Windows,https://attack.mitre.org/software/S1035,15.1
+S0226,Smoke Loader,malware,Windows,https://attack.mitre.org/software/S0226,15.1
+S1086,Snip3,malware,Windows,https://attack.mitre.org/software/S1086,15.1
+S1124,SocGholish,malware,Windows,https://attack.mitre.org/software/S1124,15.1
+S0273,Socksbot,malware,Windows,https://attack.mitre.org/software/S0273,15.1
+S0627,SodaMaster,malware,Windows,https://attack.mitre.org/software/S0627,15.1
+S0615,SombRAT,malware,Windows,https://attack.mitre.org/software/S0615,15.1
+S0516,SoreFang,malware,Windows,https://attack.mitre.org/software/S0516,15.1
+S0543,Spark,malware,Windows,https://attack.mitre.org/software/S0543,15.1
+S0374,SpeakUp,malware,"Linux, macOS",https://attack.mitre.org/software/S0374,15.1
+S0646,SpicyOmelette,malware,Windows,https://attack.mitre.org/software/S0646,15.1
+S1030,Squirrelwaffle,malware,Windows,https://attack.mitre.org/software/S1030,15.1
+S0058,SslMM,malware,Windows,https://attack.mitre.org/software/S0058,15.1
+S0188,Starloader,malware,Windows,https://attack.mitre.org/software/S0188,15.1
+S0380,StoneDrill,malware,Windows,https://attack.mitre.org/software/S0380,15.1
+S0142,StreamEx,malware,Windows,https://attack.mitre.org/software/S0142,15.1
+S1034,StrifeWater,malware,Windows,https://attack.mitre.org/software/S1034,15.1
+S0491,StrongPity,malware,Windows,https://attack.mitre.org/software/S0491,15.1
+S0603,Stuxnet,malware,Windows,https://attack.mitre.org/software/S0603,15.1
+S0018,Sykipot,malware,Windows,https://attack.mitre.org/software/S0018,15.1
+S0242,SynAck,malware,Windows,https://attack.mitre.org/software/S0242,15.1
+S0060,Sys10,malware,Windows,https://attack.mitre.org/software/S0060,15.1
+S0663,SysUpdate,malware,"Linux, Windows",https://attack.mitre.org/software/S0663,15.1
+S0096,Systeminfo,tool,,https://attack.mitre.org/software/S0096,15.1
+S0098,T9000,malware,Windows,https://attack.mitre.org/software/S0098,15.1
+S0586,TAINTEDSCRIBE,malware,Windows,https://attack.mitre.org/software/S0586,15.1
+S0164,TDTESS,malware,Windows,https://attack.mitre.org/software/S0164,15.1
+S0560,TEARDROP,malware,Windows,https://attack.mitre.org/software/S0560,15.1
+S0146,TEXTMATE,malware,Windows,https://attack.mitre.org/software/S0146,15.1
+S0131,TINYTYPHON,malware,,https://attack.mitre.org/software/S0131,15.1
+S0436,TSCookie,malware,Windows,https://attack.mitre.org/software/S0436,15.1
+S0199,TURNEDUP,malware,Windows,https://attack.mitre.org/software/S0199,15.1
+S0263,TYPEFRAME,malware,Windows,https://attack.mitre.org/software/S0263,15.1
+S0011,Taidoor,malware,Windows,https://attack.mitre.org/software/S0011,15.1
+S0467,TajMahal,malware,Windows,https://attack.mitre.org/software/S0467,15.1
+S1011,Tarrask,malware,Windows,https://attack.mitre.org/software/S1011,15.1
+S0057,Tasklist,tool,,https://attack.mitre.org/software/S0057,15.1
+S0595,ThiefQuest,malware,macOS,https://attack.mitre.org/software/S0595,15.1
+S0665,ThreatNeedle,malware,Windows,https://attack.mitre.org/software/S0665,15.1
+S0668,TinyTurla,malware,Windows,https://attack.mitre.org/software/S0668,15.1
+S0004,TinyZBot,malware,Windows,https://attack.mitre.org/software/S0004,15.1
+S0671,Tomiris,malware,,https://attack.mitre.org/software/S0671,15.1
+S0183,Tor,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0183,15.1
+S0678,Torisma,malware,Windows,https://attack.mitre.org/software/S0678,15.1
+S0682,TrailBlazer,malware,Windows,https://attack.mitre.org/software/S0682,15.1
+S0266,TrickBot,malware,Windows,https://attack.mitre.org/software/S0266,15.1
+S0094,Trojan.Karagany,malware,Windows,https://attack.mitre.org/software/S0094,15.1
+S0001,Trojan.Mebromi,malware,Windows,https://attack.mitre.org/software/S0001,15.1
+S0178,Truvasys,malware,Windows,https://attack.mitre.org/software/S0178,15.1
+S0647,Turian,malware,"Linux, Windows",https://attack.mitre.org/software/S0647,15.1
+S0116,UACMe,tool,,https://attack.mitre.org/software/S0116,15.1
+S0333,UBoatRAT,malware,Windows,https://attack.mitre.org/software/S0333,15.1
+S0275,UPPERCUT,malware,Windows,https://attack.mitre.org/software/S0275,15.1
+S0136,USBStealer,malware,Windows,https://attack.mitre.org/software/S0136,15.1
+S0452,USBferry,malware,Windows,https://attack.mitre.org/software/S0452,15.1
+S0221,Umbreon,malware,Linux,https://attack.mitre.org/software/S0221,15.1
+S0130,Unknown Logger,malware,Windows,https://attack.mitre.org/software/S0130,15.1
+S0022,Uroburos,malware,"Linux, Windows, macOS",https://attack.mitre.org/software/S0022,15.1
+S0386,Ursnif,malware,Windows,https://attack.mitre.org/software/S0386,15.1
+S0442,VBShower,malware,Windows,https://attack.mitre.org/software/S0442,15.1
+S0257,VERMIN,malware,Windows,https://attack.mitre.org/software/S0257,15.1
+S0476,Valak,malware,Windows,https://attack.mitre.org/software/S0476,15.1
+S0636,VaporRage,malware,Windows,https://attack.mitre.org/software/S0636,15.1
+S0207,Vasport,malware,Windows,https://attack.mitre.org/software/S0207,15.1
+S0180,Volgmer,malware,Windows,https://attack.mitre.org/software/S0180,15.1
+S1116,WARPWIRE,malware,Network,https://attack.mitre.org/software/S1116,15.1
+S0109,WEBC2,malware,Windows,https://attack.mitre.org/software/S0109,15.1
+S0155,WINDSHIELD,malware,,https://attack.mitre.org/software/S0155,15.1
+S0219,WINERACK,malware,,https://attack.mitre.org/software/S0219,15.1
+S1115,WIREFIRE,malware,Network,https://attack.mitre.org/software/S1115,15.1
+S0366,WannaCry,malware,Windows,https://attack.mitre.org/software/S0366,15.1
+S0670,WarzoneRAT,malware,Windows,https://attack.mitre.org/software/S0670,15.1
+S0612,WastedLocker,malware,Windows,https://attack.mitre.org/software/S0612,15.1
+S0579,Waterbear,malware,Windows,https://attack.mitre.org/software/S0579,15.1
+S0515,WellMail,malware,Windows,https://attack.mitre.org/software/S0515,15.1
+S0514,WellMess,malware,Windows,https://attack.mitre.org/software/S0514,15.1
+S0645,Wevtutil,tool,Windows,https://attack.mitre.org/software/S0645,15.1
+S0689,WhisperGate,malware,Windows,https://attack.mitre.org/software/S0689,15.1
+S0206,Wiarp,malware,Windows,https://attack.mitre.org/software/S0206,15.1
+S0059,WinMM,malware,Windows,https://attack.mitre.org/software/S0059,15.1
+S0466,WindTail,malware,macOS,https://attack.mitre.org/software/S0466,15.1
+S0005,Windows Credential Editor,tool,Windows,https://attack.mitre.org/software/S0005,15.1
+S0191,Winexe,tool,,https://attack.mitre.org/software/S0191,15.1
+S0176,Wingbird,malware,Windows,https://attack.mitre.org/software/S0176,15.1
+S0430,Winnti for Linux,malware,Linux,https://attack.mitre.org/software/S0430,15.1
+S0141,Winnti for Windows,malware,Windows,https://attack.mitre.org/software/S0141,15.1
+S0041,Wiper,malware,,https://attack.mitre.org/software/S0041,15.1
+S1065,Woody RAT,malware,Windows,https://attack.mitre.org/software/S1065,15.1
+S0161,XAgentOSX,malware,macOS,https://attack.mitre.org/software/S0161,15.1
+S0658,XCSSET,malware,macOS,https://attack.mitre.org/software/S0658,15.1
+S0117,XTunnel,malware,Windows,https://attack.mitre.org/software/S0117,15.1
+S0341,Xbash,malware,"Linux, Windows",https://attack.mitre.org/software/S0341,15.1
+S0388,YAHOYAH,malware,Windows,https://attack.mitre.org/software/S0388,15.1
+S1114,ZIPLINE,malware,Network,https://attack.mitre.org/software/S1114,15.1
+S0086,ZLib,malware,Windows,https://attack.mitre.org/software/S0086,15.1
+S0251,Zebrocy,malware,Windows,https://attack.mitre.org/software/S0251,15.1
+S0230,ZeroT,malware,Windows,https://attack.mitre.org/software/S0230,15.1
+S0027,Zeroaccess,malware,,https://attack.mitre.org/software/S0027,15.1
+S0330,Zeus Panda,malware,Windows,https://attack.mitre.org/software/S0330,15.1
+S0672,Zox,malware,Windows,https://attack.mitre.org/software/S0672,15.1
+S0412,ZxShell,malware,Windows,https://attack.mitre.org/software/S0412,15.1
+S1013,ZxxZ,malware,Windows,https://attack.mitre.org/software/S1013,15.1
+S0202,adbupd,malware,Windows,https://attack.mitre.org/software/S0202,15.1
+S0110,at,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0110,15.1
+S0471,build_downer,malware,Windows,https://attack.mitre.org/software/S0471,15.1
+S1043,ccf32,malware,Windows,https://attack.mitre.org/software/S1043,15.1
+S0160,certutil,tool,Windows,https://attack.mitre.org/software/S0160,15.1
+S0106,cmd,tool,Windows,https://attack.mitre.org/software/S0106,15.1
+S0472,down_new,malware,Windows,https://attack.mitre.org/software/S0472,15.1
+S0105,dsquery,tool,Windows,https://attack.mitre.org/software/S0105,15.1
+S0404,esentutl,tool,Windows,https://attack.mitre.org/software/S0404,15.1
+S0095,ftp,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0095,15.1
+S0032,gh0st RAT,malware,"Windows, macOS",https://attack.mitre.org/software/S0032,15.1
+S0008,gsecdump,tool,Windows,https://attack.mitre.org/software/S0008,15.1
+S0071,hcdLoader,malware,Windows,https://attack.mitre.org/software/S0071,15.1
+S0068,httpclient,malware,Windows,https://attack.mitre.org/software/S0068,15.1
+S0278,iKitten,malware,macOS,https://attack.mitre.org/software/S0278,15.1
+S0101,ifconfig,tool,,https://attack.mitre.org/software/S0101,15.1
+S0100,ipconfig,tool,,https://attack.mitre.org/software/S0100,15.1
+S0283,jRAT,malware,"Android, Linux, Windows, macOS",https://attack.mitre.org/software/S0283,15.1
+S1048,macOS.OSAMiner,malware,macOS,https://attack.mitre.org/software/S1048,15.1
+S0175,meek,tool,"Linux, Windows, macOS",https://attack.mitre.org/software/S0175,15.1
+S1059,metaMain,malware,Windows,https://attack.mitre.org/software/S1059,15.1
+S0102,nbtstat,tool,,https://attack.mitre.org/software/S0102,15.1
+S0108,netsh,tool,Windows,https://attack.mitre.org/software/S0108,15.1
+S0104,netstat,tool,,https://attack.mitre.org/software/S0104,15.1
+S0508,ngrok,tool,Windows,https://attack.mitre.org/software/S0508,15.1
+S0385,njRAT,malware,Windows,https://attack.mitre.org/software/S0385,15.1
+S0067,pngdowner,malware,Windows,https://attack.mitre.org/software/S0067,15.1
+S0006,pwdump,tool,Windows,https://attack.mitre.org/software/S0006,15.1
+S0103,route,tool,,https://attack.mitre.org/software/S0103,15.1
+S0111,schtasks,tool,Windows,https://attack.mitre.org/software/S0111,15.1
+S0227,spwebmember,tool,Windows,https://attack.mitre.org/software/S0227,15.1
+S0225,sqlmap,tool,,https://attack.mitre.org/software/S0225,15.1
+S0653,xCaon,malware,Windows,https://attack.mitre.org/software/S0653,15.1
+S0123,xCmd,tool,,https://attack.mitre.org/software/S0123,15.1
+S0248,yty,malware,Windows,https://attack.mitre.org/software/S0248,15.1
+S0350,zwShell,malware,Windows,https://attack.mitre.org/software/S0350,15.1

@@ -1,0 +1,722 @@
+vendor_name,product_name,eol_slug,candidate_slug,match_method,eol_match_status,match_note,cve_count
+7-Zip,7-Zip,,,NONE,UNMATCHED,,1
+AMI,MegaRAC SPx,,,NONE,UNMATCHED,,1
+ASUS,Live Update,,,NONE,UNMATCHED,,1
+ASUS,RT-AX55 Routers,,,NONE,UNMATCHED,,1
+ASUS,Routers,,,NONE,UNMATCHED,,1
+Accellion,FTA,,,NONE,UNMATCHED,,4
+Acclaim Systems,USAHERDS,,,NONE,UNMATCHED,,1
+Acronis,Backup,,,NONE,UNMATCHED,,1
+Acronis,Cyber Infrastructure (ACI),,,NONE,UNMATCHED,,1
+Adminer,Adminer,,,NONE,UNMATCHED,,1
+Adobe,Acrobat,,,NONE,UNMATCHED,,1
+Adobe,Acrobat and Reader,,,NONE,UNMATCHED,,13
+Adobe,"Acrobat and Reader, Flash Player",,,NONE,UNMATCHED,,1
+Adobe,BlazeDS,,,NONE,UNMATCHED,,1
+Adobe,ColdFusion,coldfusion,coldfusion,EXACT,MATCHED,,16
+Adobe,Commerce and Magento,magento,magento,ALIAS,MATCHED,Adobe Commerce = Magento,3
+Adobe,Commerce and Magento Open Source,magento,magento,ALIAS,MATCHED,Adobe Commerce = Magento,2
+Adobe,Experience Manager (AEM) Forms,,,NONE,UNMATCHED,,1
+Adobe,Flash Player,,,NONE,UNMATCHED,,33
+Adobe,Flash Player and AIR,,,NONE,UNMATCHED,,2
+Adobe,Reader,,,NONE,UNMATCHED,,1
+Adobe,Reader and Acrobat,,,NONE,UNMATCHED,,8
+Advantive,VeraCore,,,NONE,UNMATCHED,,2
+Ajax.NET Professional,Ajax.NET Professional,,,NONE,UNMATCHED,,1
+Alcatel,OmniPCX Enterprise,,,NONE,UNMATCHED,,1
+Amcrest,Cameras and Network Video Recorder (NVR),,,NONE,UNMATCHED,,1
+Android,Android Kernel,android,android,ALIAS,MATCHED,Komponen Android OS,2
+Android,Android OS,android,android,EXACT,MATCHED,,1
+Android,Framework,android,android,ALIAS,MATCHED,Komponen Android OS,6
+Android,Kernel,android,android,ALIAS,MATCHED,Komponen Android OS,3
+Android,Pixel,pixel,pixel,EXACT,MATCHED,,4
+Android,Runtime,,,NONE,UNMATCHED,,1
+Apache,APISIX,apache-apisix,apache-apisix,EXACT,MATCHED,,1
+Apache,ActiveMQ,apache-activemq,apache-activemq,EXACT,MATCHED,,3
+Apache,Airflow,apache-airflow,apache-airflow,EXACT,MATCHED,,1
+Apache,Airflow's Experimental API,,,NONE,UNMATCHED,,1
+Apache,Apache,apache-http-server,apache-http-server,EXACT,MATCHED,,1
+Apache,CouchDB,apache-couchdb,apache-couchdb,EXACT,MATCHED,,1
+Apache,Flink,apache-flink,apache-flink,EXACT,MATCHED,,1
+Apache,HTTP Server,apache-http-server,apache-http-server,EXACT,MATCHED,,4
+Apache,HugeGraph-Server,,,NONE,UNMATCHED,,1
+Apache,Kylin,,,NONE,UNMATCHED,,1
+Apache,Log4j2,log4j,log4j,ALIAS,MATCHED,Apache Log4j versi 2,2
+Apache,OFBiz,,,NONE,UNMATCHED,,3
+Apache,RocketMQ,,,NONE,UNMATCHED,,1
+Apache,Shiro,,,NONE,UNMATCHED,,1
+Apache,Solr,solr,solr,EXACT,MATCHED,,2
+Apache,Spark,apache-spark,apache-spark,EXACT,MATCHED,,1
+Apache,Struts,apache-struts,apache-struts,EXACT,MATCHED,,6
+Apache,Struts 1,apache-struts,apache-struts,ALIAS,MATCHED,Apache Struts,2
+Apache,Struts 2,apache-struts,apache-struts,ALIAS,MATCHED,Apache Struts,1
+Apache,Superset,,,NONE,UNMATCHED,,1
+Apache,Tomcat,tomcat,tomcat,EXACT,MATCHED,,6
+Apple,Multiple Products,,,NONE,UNMATCHED,,54
+Apple,OS X,macos,macos,ALIAS,MATCHED,OS X adalah nama lama macOS,2
+Apple,iOS,ios,ios,EXACT,MATCHED,,8
+Apple,iOS and iPadOS,ios,ios,ALIAS,MATCHED,iPadOS mengikuti siklus rilis iOS,5
+Apple,iOS and macOS,,ios,ALIAS,AMBIGUOUS,Satu CVE mencakup beberapa sistem operasi Apple,4
+Apple,"iOS, iPadOS, and macOS",,ios,ALIAS,AMBIGUOUS,Satu CVE mencakup beberapa sistem operasi Apple,11
+Apple,"iOS, iPadOS, and watchOS",,ios,ALIAS,AMBIGUOUS,Satu CVE mencakup beberapa sistem operasi Apple,4
+Apple,"iOS, macOS, watchOS",,,NONE,UNMATCHED,,1
+Apple,macOS,macos,macos,EXACT,MATCHED,,6
+Aquasecurity,Trivy,,,NONE,UNMATCHED,,1
+Arcadyan,Buffalo Firmware,,,NONE,UNMATCHED,,1
+Arcserve,Unified Data Protection (UDP),,,NONE,UNMATCHED,,1
+Arista,Extensible Operating System,,,NONE,UNMATCHED,,1
+Arista,VeloCloud Orchestrator,,,NONE,UNMATCHED,,2
+Arm,Mali GPU Kernel Driver,,,NONE,UNMATCHED,,2
+Arm,Mali Graphics Processing Unit (GPU),,,NONE,UNMATCHED,,6
+Arm,Trusted Firmware,,,NONE,UNMATCHED,,1
+Array Networks,AG/vxAG ArrayOS,,,NONE,UNMATCHED,,1
+Array Networks,ArrayOS AG,,,NONE,UNMATCHED,,1
+Artifex,Ghostscript,,,NONE,UNMATCHED,,1
+Atlassian,Bitbucket Server and Data Center,,,NONE,UNMATCHED,,1
+Atlassian,Confluence,confluence,confluence,EXACT,MATCHED,,1
+Atlassian,Confluence Data Center and Server,confluence,confluence,ALIAS,MATCHED,Atlassian Confluence,3
+Atlassian,Confluence Server,confluence,confluence,ALIAS,MATCHED,Atlassian Confluence,1
+Atlassian,Confluence Server and Data Center,confluence,confluence,ALIAS,MATCHED,Atlassian Confluence,2
+Atlassian,Confluence Server and Data Server,confluence,confluence,ALIAS,MATCHED,Atlassian Confluence,1
+Atlassian,Confluence Server/Data Center,confluence,confluence,ALIAS,MATCHED,Atlassian Confluence,1
+Atlassian,Crowd and Crowd Data Center,,,NONE,UNMATCHED,,1
+Atlassian,Jira Server and Data Center,jira-software,jira-software,ALIAS,MATCHED,Atlassian Jira Software,2
+Audinate,Dante Discovery,,,NONE,UNMATCHED,,1
+Aviatrix,Aviatrix Controller,,,NONE,UNMATCHED,,1
+Aviatrix,Controllers,,,NONE,UNMATCHED,,1
+BQE,BillQuick Web Suite,,,NONE,UNMATCHED,,1
+Balbooa,Forms,,,NONE,UNMATCHED,,1
+Barracuda Networks,Email Security Gateway (ESG) Appliance,,,NONE,UNMATCHED,,1
+BerriAI,LiteLLM,,,NONE,UNMATCHED,,3
+BeyondTrust,Privileged Remote Access (PRA) and Remote Support (RS),,,NONE,UNMATCHED,,2
+BeyondTrust,Remote Support (RS) and Privileged Remote Access (PRA),,,NONE,UNMATCHED,,1
+Broadcom,Brocade Fabric OS,,,NONE,UNMATCHED,,1
+Broadcom,VMware Aria Operations,,,NONE,UNMATCHED,,1
+Broadcom,VMware Aria Operations and VMware Tools,,,NONE,UNMATCHED,,1
+Broadcom,VMware vCenter,vmware-vcenter,vmware-vcenter,EXACT,MATCHED,,1
+Broadcom,VMware vCenter Server,vmware-vcenter,vmware-vcenter,EXACT,MATCHED,,1
+CWP,Control Web Panel,,,NONE,UNMATCHED,,2
+Cacti,Cacti,,,NONE,UNMATCHED,,1
+ChakraCore,ChakraCore scripting engine,,,NONE,UNMATCHED,,1
+Check Point,Multiple Products,,,NONE,UNMATCHED,,2
+Check Point,Quantum Security Gateways,,,NONE,UNMATCHED,,1
+Check Point,Security Gateway,,,NONE,UNMATCHED,,1
+Check Point,SmartConsole,,,NONE,UNMATCHED,,1
+Checkbox,Checkbox Survey,,,NONE,UNMATCHED,,1
+Cisco,Adaptive Security Appliance (ASA),,,NONE,UNMATCHED,,4
+Cisco,Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD),,,NONE,UNMATCHED,,6
+Cisco,Adaptive Security Appliance and Firepower Threat Defense,,,NONE,UNMATCHED,,1
+Cisco,AnyConnect Secure,,,NONE,UNMATCHED,,2
+Cisco,Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches,,,NONE,UNMATCHED,,1
+Cisco,Catalyst 6800 Series Switches,,,NONE,UNMATCHED,,1
+Cisco,Catalyst SD-WAN,,,NONE,UNMATCHED,,1
+Cisco,Catalyst SD-WAN Controller and Manager,,,NONE,UNMATCHED,,1
+Cisco,Catalyst SD-WAN Manager,,,NONE,UNMATCHED,,5
+Cisco,Catalyst SD-WAN Manger,,,NONE,UNMATCHED,,1
+Cisco,Cisco IOS XE Web UI,cisco-ios-xe,cisco-ios-xe,ALIAS,MATCHED,Cisco IOS XE,1
+Cisco,Cisco IP Phones,,,NONE,UNMATCHED,,1
+Cisco,HyperFlex HX,,,NONE,UNMATCHED,,2
+Cisco,IOS,,ios,ALIAS,UNMATCHED,"DITOLAK: slug ios adalah Apple iOS, bukan Cisco IOS",2
+Cisco,IOS Software and Cisco IOS XE Software,,cisco-ios-xe,ALIAS,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,3
+Cisco,IOS XE Software,cisco-ios-xe,cisco-ios-xe,ALIAS,MATCHED,Cisco IOS XE,2
+Cisco,IOS XE Web UI,cisco-ios-xe,cisco-ios-xe,ALIAS,MATCHED,Cisco IOS XE,1
+Cisco,IOS XR,,,NONE,UNMATCHED,,6
+Cisco,IOS and IOS XE,,cisco-ios-xe,ALIAS,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,4
+Cisco,IOS and IOS XE Software,,cisco-ios-xe,ALIAS,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,14
+Cisco,IOS software,,,NONE,UNMATCHED,,10
+Cisco,"IOS, IOS XR, and IOS XE",,cisco-ios-xe,ALIAS,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,1
+Cisco,"IOS, XR, and XE Software",,cisco-ios-xe,ALIAS,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,2
+Cisco,Identity Services Engine,,,NONE,UNMATCHED,,3
+Cisco,Multiple Products,,,NONE,UNMATCHED,,1
+Cisco,NX-OS,,,NONE,UNMATCHED,,1
+Cisco,Prime Data Center Network Manager (DCNM),,,NONE,UNMATCHED,,1
+Cisco,RV Series Routers,,,NONE,UNMATCHED,,1
+Cisco,SD-WAN,,,NONE,UNMATCHED,,1
+Cisco,Secure Access Control System (ACS),,,NONE,UNMATCHED,,1
+Cisco,Secure Email Gateway,,,NONE,UNMATCHED,,1
+Cisco,Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD),,,NONE,UNMATCHED,,1
+Cisco,Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense,,,NONE,UNMATCHED,,2
+Cisco,Secure Firewall Management Center (FMC),,,NONE,UNMATCHED,,2
+Cisco,Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management,,,NONE,UNMATCHED,,1
+Cisco,Small Business RV Series Routers,,,NONE,UNMATCHED,,1
+Cisco,"Small Business RV160, RV260, RV340, and RV345 Series Routers",,,NONE,UNMATCHED,,5
+Cisco,Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers,,,NONE,UNMATCHED,,1
+Cisco,Small Business RV320 and RV325 Routers,,,NONE,UNMATCHED,,1
+Cisco,Smart Licensing Utility,,,NONE,UNMATCHED,,1
+Cisco,Unified Communications Manager,,,NONE,UNMATCHED,,2
+Cisco,VPN Routers,,,NONE,UNMATCHED,,1
+Citrix,Application Delivery Controller (ADC) and Gateway,,,NONE,UNMATCHED,,1
+Citrix,"Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance",,,NONE,UNMATCHED,,4
+Citrix,Content Collaboration,,,NONE,UNMATCHED,,1
+Citrix,NetScaler,,,NONE,UNMATCHED,,6
+Citrix,NetScaler ADC and Gateway,,,NONE,UNMATCHED,,2
+Citrix,NetScaler ADC and NetScaler Gateway,,,NONE,UNMATCHED,,5
+Citrix,"NetScaler SD-WAN Enterprise, CloudBridge Virtual WAN, and XenMobile Server",,,NONE,UNMATCHED,,1
+Citrix,SD-WAN and NetScaler,,,NONE,UNMATCHED,,2
+Citrix,Session Recording,,,NONE,UNMATCHED,,2
+Citrix,ShareFile,,,NONE,UNMATCHED,,1
+Citrix,StoreFront Server,,,NONE,UNMATCHED,,1
+Citrix,Workspace Application and Receiver for Windows,,,NONE,UNMATCHED,,1
+Cleo,Multiple Products,,,NONE,UNMATCHED,,2
+Code Aurora,ACDB Audio Driver,,,NONE,UNMATCHED,,1
+Commvault,Command Center,,,NONE,UNMATCHED,,1
+Commvault,Web Server,,,NONE,UNMATCHED,,1
+ConnectWise,ScreenConnect,,,NONE,UNMATCHED,,4
+Craft CMS,Craft CMS,craft-cms,craft-cms,EXACT,MATCHED,,4
+Crestron,Multiple Products,,,NONE,UNMATCHED,,1
+CrushFTP,CrushFTP,,,NONE,UNMATCHED,,3
+CyberPersons,CyberPanel,,,NONE,UNMATCHED,,2
+D-Link,DCS-2530L and DCS-2670L Devices,,,NONE,UNMATCHED,,2
+D-Link,DCS-930L Devices,,,NONE,UNMATCHED,,1
+D-Link,DIR-300 Router,,,NONE,UNMATCHED,,1
+D-Link,DIR-600 Router,,,NONE,UNMATCHED,,1
+D-Link,DIR-605 Router,,,NONE,UNMATCHED,,1
+D-Link,DIR-610 Devices,,,NONE,UNMATCHED,,1
+D-Link,DIR-645 Router,,,NONE,UNMATCHED,,1
+D-Link,DIR-820 Router,,,NONE,UNMATCHED,,1
+D-Link,DIR-820L,,,NONE,UNMATCHED,,1
+D-Link,DIR-823X,,,NONE,UNMATCHED,,1
+D-Link,DIR-825 R1 Devices,,,NONE,UNMATCHED,,1
+D-Link,DIR-859 Router,,,NONE,UNMATCHED,,2
+D-Link,DNR-322L,,,NONE,UNMATCHED,,1
+D-Link,DNS-320 Device,,,NONE,UNMATCHED,,1
+D-Link,DNS-320 Storage Device,,,NONE,UNMATCHED,,1
+D-Link,DSL-2750B Devices,,,NONE,UNMATCHED,,1
+D-Link,DSL-2760U,,,NONE,UNMATCHED,,1
+D-Link,DWL-2600AP Access Point,,,NONE,UNMATCHED,,1
+D-Link,Multiple NAS Devices,,,NONE,UNMATCHED,,2
+D-Link,Multiple Routers,,,NONE,UNMATCHED,,3
+D-Link,Routers,,,NONE,UNMATCHED,,1
+D-Link and TRENDnet,Multiple Devices,,,NONE,UNMATCHED,,1
+DD-WRT,DD-WRT,,,NONE,UNMATCHED,,1
+Daemon,Daemon Tools Lite,,,NONE,UNMATCHED,,1
+Dahua,IP Camera Firmware,,,NONE,UNMATCHED,,2
+Dasan,Gigabit Passive Optical Network (GPON) Routers,,,NONE,UNMATCHED,,2
+Dassault Systèmes,DELMIA Apriso,,,NONE,UNMATCHED,,3
+Dell,RecoverPoint for Virtual Machines (RP4VMs),,,NONE,UNMATCHED,,1
+Dell,dbutil Driver,,,NONE,UNMATCHED,,1
+Delta Electronics,DOPSoft 2,,,NONE,UNMATCHED,,1
+Digiever,DS-2105 Pro,,,NONE,UNMATCHED,,1
+Docker,Desktop Community Edition,,,NONE,UNMATCHED,,1
+DotNetNuke (DNN),DotNetNuke (DNN),,,NONE,UNMATCHED,,3
+DrayTek,Multiple Vigor Routers,,,NONE,UNMATCHED,,2
+DrayTek,Vigor Routers,,,NONE,UNMATCHED,,1
+DrayTek,VigorConnect,,,NONE,UNMATCHED,,2
+Drupal,Core,drupal,drupal,ALIAS,MATCHED,Drupal core,3
+Drupal,Drupal Core,,,NONE,UNMATCHED,,2
+Edimax,IC-7100 IP Camera,,,NONE,UNMATCHED,,1
+Elastic,Elasticsearch,elasticsearch,elasticsearch,EXACT,MATCHED,,2
+Elastic,Kibana,kibana,kibana,EXACT,MATCHED,,1
+Embedthis,GoAhead,,,NONE,UNMATCHED,,1
+Erlang,Erlang/OTP,erlang,erlang,EXACT,MATCHED,,1
+Exim,Exim,exim,exim,EXACT,MATCHED,,3
+Exim,Exim Internet Mailer,,,NONE,UNMATCHED,,1
+Exim,Mail Transfer Agent (MTA),,,NONE,UNMATCHED,,1
+EyesOfNetwork,EyesOfNetwork,,,NONE,UNMATCHED,,2
+F5,BIG-IP,big-ip,big-ip,EXACT,MATCHED,,3
+F5,BIG-IP APM,,,NONE,UNMATCHED,,1
+F5,BIG-IP Configuration Utility,,,NONE,UNMATCHED,,2
+F5,BIG-IP Traffic Management Microkernel,,,NONE,UNMATCHED,,1
+F5,BIG-IP and BIG-IQ Centralized Management,,,NONE,UNMATCHED,,1
+FXC,"AE1021, AE1021PE",,,NONE,UNMATCHED,,1
+FatPipe,"WARP, IPVPN, and MPVPN software",,,NONE,UNMATCHED,,1
+ForgeRock,Access Management (AM),,,NONE,UNMATCHED,,1
+Fortinet,FortiClient EMS,,,NONE,UNMATCHED,,3
+Fortinet,FortiMail,,,NONE,UNMATCHED,,1
+Fortinet,FortiManager,,,NONE,UNMATCHED,,1
+Fortinet,FortiOS,fortios,fortios,EXACT,MATCHED,,9
+Fortinet,FortiOS and FortiADC,,,NONE,UNMATCHED,,1
+Fortinet,FortiOS and FortiProxy,,fortios,ALIAS,AMBIGUOUS,FortiProxy tidak ada di endoflife.date,4
+Fortinet,FortiOS and FortiProxy SSL-VPN,,fortios,ALIAS,AMBIGUOUS,FortiProxy tidak ada di endoflife.date,1
+Fortinet,FortiSandbox,,,NONE,UNMATCHED,,2
+Fortinet,FortiWeb,,,NONE,UNMATCHED,,3
+Fortinet,Multiple Products,,,NONE,UNMATCHED,,6
+Fortra,Cobalt Strike,,,NONE,UNMATCHED,,2
+Fortra,GoAnywhere MFT,,,NONE,UNMATCHED,,2
+FreeType,FreeType,,,NONE,UNMATCHED,,1
+Fuel CMS,Fuel CMS,,,NONE,UNMATCHED,,1
+GIGABYTE,Multiple Products,,,NONE,UNMATCHED,,4
+GNU,Bourne-Again Shell (Bash),,,NONE,UNMATCHED,,2
+GNU,GNU Bash,,,NONE,UNMATCHED,,1
+GNU,GNU C Library,,,NONE,UNMATCHED,,1
+GNU,InetUtils,,,NONE,UNMATCHED,,1
+GeoVision,Multiple Devices,,,NONE,UNMATCHED,,2
+Git,Git,,,NONE,UNMATCHED,,1
+GitLab,Community Edition and Enterprise Edition,,,NONE,UNMATCHED,,1
+GitLab,Community and Enterprise Editions,,,NONE,UNMATCHED,,2
+GitLab,GitLab,gitlab,gitlab,EXACT,MATCHED,,1
+GitLab,GitLab CE/EE,,,NONE,UNMATCHED,,1
+Gitea,Gitea,,,NONE,UNMATCHED,,1
+Gladinet,CentreStack,,,NONE,UNMATCHED,,1
+Gladinet,CentreStack and Triofox,,,NONE,UNMATCHED,,2
+Gladinet,Triofox,,,NONE,UNMATCHED,,1
+Gogs,Gogs,,,NONE,UNMATCHED,,1
+Google,Chrome,chrome,chrome,EXACT,MATCHED,,1
+Google,Chrome Blink,,,NONE,UNMATCHED,,1
+Google,Chrome FreeType,,,NONE,UNMATCHED,,1
+Google,Chrome Media,,,NONE,UNMATCHED,,1
+Google,Chrome WebAudio,,,NONE,UNMATCHED,,1
+Google,Chrome for Android UI,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,6
+Google,Chromium Animation,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium Blink,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,2
+Google,Chromium GPU,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium Indexed DB API,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium Intents,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,2
+Google,Chromium Mojo,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,2
+Google,Chromium Network Service,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium PopupBlocker,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium Portals,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium Skia,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,2
+Google,Chromium V8,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,41
+Google,Chromium WebGL,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium WebP,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium WebRTC,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Chromium libvpx,chrome,chrome,ALIAS,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,1
+Google,Dawn,,,NONE,UNMATCHED,,1
+Google,Pixel,pixel,pixel,EXACT,MATCHED,,2
+Google,Skia,,,NONE,UNMATCHED,,1
+Grafana Labs,Grafana,grafana,grafana,EXACT,MATCHED,,2
+Grandstream,UCM6200,,,NONE,UNMATCHED,,1
+Hewlett Packard (HP),OpenView Network Node Manager,,,NONE,UNMATCHED,,1
+Hewlett Packard (HP),"ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management",,,NONE,UNMATCHED,,1
+Hewlett Packard Enterprise (HPE),OneView,,,NONE,UNMATCHED,,1
+Hikvision,Multiple Products,,,NONE,UNMATCHED,,1
+Hikvision,Security cameras web server,,,NONE,UNMATCHED,,1
+Hitachi Vantara,Pentaho Business Analytics (BA) Server,,,NONE,UNMATCHED,,2
+IBM,Aspera Faspex,,,NONE,UNMATCHED,,1
+IBM,Data Risk Manager,,,NONE,UNMATCHED,,3
+IBM,InfoSphere BigInsights,,,NONE,UNMATCHED,,1
+IBM,Langflow,,,NONE,UNMATCHED,,1
+IBM,Planning Analytics,,,NONE,UNMATCHED,,1
+IBM,WebSphere Application Server and Server Hypervisor Edition,,,NONE,UNMATCHED,,1
+IETF,HTTP/2,,,NONE,UNMATCHED,,1
+IETF,Service Location Protocol (SLP),,,NONE,UNMATCHED,,1
+IGEL,IGEL OS,,,NONE,UNMATCHED,,1
+ISC,BIND,,,NONE,UNMATCHED,,1
+Ignite Realtime,Openfire,,,NONE,UNMATCHED,,1
+ImageMagick,ImageMagick,,,NONE,UNMATCHED,,3
+InduSoft,Web Studio,,,NONE,UNMATCHED,,1
+Intel,"Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability",,,NONE,UNMATCHED,,1
+Intel,Ethernet Diagnostics Driver for Windows,,,NONE,UNMATCHED,,1
+Ivanti,Cloud Services Appliance,,,NONE,UNMATCHED,,1
+Ivanti,Cloud Services Appliance (CSA),,,NONE,UNMATCHED,,3
+Ivanti,Connect Secure and Policy Secure,,,NONE,UNMATCHED,,2
+Ivanti,"Connect Secure, Policy Secure, and Neurons",,,NONE,UNMATCHED,,1
+Ivanti,"Connect Secure, Policy Secure, and ZTA Gateways",,,NONE,UNMATCHED,,2
+Ivanti,Endpoint Manager (EPM),,,NONE,UNMATCHED,,5
+Ivanti,Endpoint Manager Cloud Service Appliance (EPM CSA),,,NONE,UNMATCHED,,1
+Ivanti,Endpoint Manager Mobile (EPMM),,,NONE,UNMATCHED,,7
+Ivanti,Endpoint Manager Mobile (EPMM) and MobileIron Core,,,NONE,UNMATCHED,,1
+Ivanti,MobileIron Multiple Products,,,NONE,UNMATCHED,,1
+Ivanti,Pulse Connect Secure,,,NONE,UNMATCHED,,7
+Ivanti,Pulse Connect Secure and Pulse Policy Secure,,,NONE,UNMATCHED,,1
+Ivanti,Sentry,,,NONE,UNMATCHED,,2
+Ivanti,Virtual Traffic Manager,,,NONE,UNMATCHED,,1
+JFrog,Artifactory,artifactory,artifactory,EXACT,MATCHED,,4
+JQuery,JQuery,jquery,jquery,EXACT,MATCHED,,1
+Jenkins,Jenkins,jenkins,jenkins,EXACT,MATCHED,,1
+Jenkins,Jenkins Command Line Interface (CLI),,,NONE,UNMATCHED,,1
+Jenkins,Jenkins Stapler Web Framework,,,NONE,UNMATCHED,,1
+Jenkins,Jenkins User Interface (UI),,,NONE,UNMATCHED,,1
+Jenkins,Matrix Project Plugin,,,NONE,UNMATCHED,,1
+Jenkins,Script Security Plugin,,,NONE,UNMATCHED,,1
+JetBrains,TeamCity,,,NONE,UNMATCHED,,4
+JoomShaper,SP Page Builder,,,NONE,UNMATCHED,,1
+Joomla!,Joomla!,joomla,joomla,EXACT,MATCHED,,1
+Joomlack,Page Builder,,,NONE,UNMATCHED,,1
+Juniper,Junos OS,,,NONE,UNMATCHED,,7
+Juniper,ScreenOS,,,NONE,UNMATCHED,,1
+Justice AV Solutions,Viewer,,,NONE,UNMATCHED,,1
+KNX Association,KNX Protocol Connection Authorization Option 1,,,NONE,UNMATCHED,,1
+Kaseya,Virtual System/Server Administrator (VSA),,,NONE,UNMATCHED,,3
+Kentico,Kentico Xperience,,,NONE,UNMATCHED,,1
+Kentico,Xperience,,,NONE,UNMATCHED,,1
+Kentico,Xperience CMS,,,NONE,UNMATCHED,,2
+Kestra,Kestra OSS,,,NONE,UNMATCHED,,1
+Kingsoft,WPS Office,,,NONE,UNMATCHED,,1
+Kludex,Starlette,,,NONE,UNMATCHED,,1
+LG,N1A1 NAS,,,NONE,UNMATCHED,,1
+Langflow,Langflow,,,NONE,UNMATCHED,,5
+Lantronix,EDS5000,,,NONE,UNMATCHED,,1
+Laravel,Ignition,,,NONE,UNMATCHED,,1
+Laravel,Laravel Framework,,,NONE,UNMATCHED,,1
+Laravel,Livewire,,,NONE,UNMATCHED,,1
+Libraesva,Email Security Gateway,,,NONE,UNMATCHED,,1
+Liferay,Liferay Portal,,,NONE,UNMATCHED,,1
+Linux,Kernel,linux-kernel,linux-kernel,EXACT,MATCHED,,31
+LiteSpeed,cPanel Plugin,,,NONE,UNMATCHED,,2
+Looking Glass,Multi-Router Looking Glass (MRLG),,,NONE,UNMATCHED,,1
+MDaemon,Email Server,,,NONE,UNMATCHED,,1
+MLflow,MLflow,,,NONE,UNMATCHED,,1
+Marimo,Marimo,,,NONE,UNMATCHED,,1
+McAfee,McAfee Total Protection (MTP),,,NONE,UNMATCHED,,1
+MediaTek,Multiple Chipsets,,,NONE,UNMATCHED,,1
+Meta,React Server Components,,,NONE,UNMATCHED,,1
+Meta Platforms,WhatsApp,,,NONE,UNMATCHED,,3
+Metabase,Metabase,metabase,metabase,EXACT,MATCHED,,2
+Micro Focus,Micro Focus Access Manager,,,NONE,UNMATCHED,,1
+Micro Focus,Operation Bridge Reporter (OBR),,,NONE,UNMATCHED,,1
+Microsoft,.NET Core and Visual Studio,,,NONE,UNMATCHED,,1
+Microsoft,.NET Framework,dotnetfx,dotnetfx,EXACT,MATCHED,,3
+Microsoft,".NET Framework, SharePoint, Visual Studio",,,ALIAS,AMBIGUOUS,Satu CVE mencakup beberapa produk berbeda,1
+Microsoft,ATM Font Driver,,,NONE,UNMATCHED,,1
+Microsoft,Active Directory,windows-server,windows-server,ALIAS,MATCHED,Peran (role) bawaan Windows Server,3
+Microsoft,Active Directory Federation Services,windows-server,windows-server,ALIAS,MATCHED,Peran (role) bawaan Windows Server,1
+Microsoft,Ancillary Function Driver (afd.sys),,,NONE,UNMATCHED,,1
+Microsoft,Client-Server Run-time Subsystem (CSRSS),,,NONE,UNMATCHED,,1
+Microsoft,Configuration Manager,,,NONE,UNMATCHED,,1
+Microsoft,DWM Core Library,,,NONE,UNMATCHED,,1
+Microsoft,Defender,,,NONE,UNMATCHED,,5
+Microsoft,DirectX,,,NONE,UNMATCHED,,1
+Microsoft,DirectX Graphics Kernel (DXGKRNL),windows,windows,ALIAS,MATCHED,Komponen bawaan Microsoft Windows,2
+Microsoft,Edge,,,NONE,UNMATCHED,,2
+Microsoft,Edge and Internet Explorer,,,NONE,UNMATCHED,,2
+Microsoft,Enhanced Cryptographic Provider,,,NONE,UNMATCHED,,2
+Microsoft,Excel,office,office,ALIAS,MATCHED,Aplikasi bagian dari Microsoft Office,3
+Microsoft,Exchange,msexchange,msexchange,EXACT,MATCHED,,1
+Microsoft,Exchange Server,msexchange,msexchange,ALIAS,MATCHED,Nama lain Microsoft Exchange,17
+Microsoft,Forefront Threat Management Gateway (TMG),,,NONE,UNMATCHED,,1
+Microsoft,Graphics Component,,,NONE,UNMATCHED,,1
+Microsoft,Graphics Device Interface (GDI),,,NONE,UNMATCHED,,2
+Microsoft,HTTP Protocol Stack,,,NONE,UNMATCHED,,1
+Microsoft,HTTP.sys,,,NONE,UNMATCHED,,1
+Microsoft,Hyper-V RemoteFX,,,NONE,UNMATCHED,,1
+Microsoft,Input Method Editor (IME) Japanese,,,NONE,UNMATCHED,,1
+Microsoft,Internet Explorer,internet-explorer,internet-explorer,EXACT,MATCHED,,36
+Microsoft,Internet Explorer Scripting Engine,,,NONE,UNMATCHED,,1
+Microsoft,Internet Explorer and Edge,,,NONE,UNMATCHED,,1
+Microsoft,Internet Information Services (IIS),,,NONE,UNMATCHED,,1
+Microsoft,Internet Key Exchange (IKE) Service Extensions,,,NONE,UNMATCHED,,1
+Microsoft,Kerberos Key Distribution Center (KDC),,,NONE,UNMATCHED,,1
+Microsoft,MSCOMCTL.OCX,,,NONE,UNMATCHED,,1
+Microsoft,MSHTML,,,NONE,UNMATCHED,,2
+Microsoft,Malware Protection Engine,,,NONE,UNMATCHED,,1
+Microsoft,Microsoft,,,NONE,UNMATCHED,,1
+Microsoft,Netlogon,,,NONE,UNMATCHED,,1
+Microsoft,Office,office,office,EXACT,MATCHED,,29
+Microsoft,Office Outlook,office,office,ALIAS,MATCHED,Aplikasi bagian dari Microsoft Office,1
+Microsoft,Office and WordPad,,,ALIAS,AMBIGUOUS,Satu CVE mencakup beberapa produk berbeda,1
+Microsoft,Open Management Infrastructure (OMI),,,NONE,UNMATCHED,,4
+Microsoft,Outlook,,,NONE,UNMATCHED,,1
+Microsoft,Partner Center,,,NONE,UNMATCHED,,1
+Microsoft,Power Pages,,,NONE,UNMATCHED,,1
+Microsoft,PowerPoint,,,NONE,UNMATCHED,,2
+Microsoft,Project,,,NONE,UNMATCHED,,1
+Microsoft,Publisher,,,NONE,UNMATCHED,,1
+Microsoft,Remote Desktop Services,,,NONE,UNMATCHED,,1
+Microsoft,SMBv1,,,NONE,UNMATCHED,,2
+Microsoft,SMBv1 server,,,NONE,UNMATCHED,,2
+Microsoft,SMBv3,,,NONE,UNMATCHED,,1
+Microsoft,SQL Server,mssqlserver,mssqlserver,EXACT,MATCHED,,2
+Microsoft,SharePoint,sharepoint,sharepoint,EXACT,MATCHED,,10
+Microsoft,SharePoint Server,sharepoint,sharepoint,ALIAS,MATCHED,Nama lain Microsoft SharePoint,5
+Microsoft,Silverlight,,,NONE,UNMATCHED,,3
+Microsoft,Skype for Business,,,NONE,UNMATCHED,,1
+Microsoft,SmartScreen Prompt,,,NONE,UNMATCHED,,1
+Microsoft,Streaming Service,,,NONE,UNMATCHED,,1
+Microsoft,Streaming Service Proxy,,,NONE,UNMATCHED,,1
+Microsoft,Task Scheduler,,,NONE,UNMATCHED,,1
+Microsoft,Update Notification Manager,,,NONE,UNMATCHED,,1
+Microsoft,Visual Basic for Applications (VBA),,,NONE,UNMATCHED,,1
+Microsoft,Win32k,windows,windows,ALIAS,MATCHED,Komponen bawaan Microsoft Windows,25
+Microsoft,WinVerifyTrust function,,,NONE,UNMATCHED,,1
+Microsoft,Windows,windows,windows,EXACT,MATCHED,,174
+Microsoft,Windows Ancillary Function Driver for WinSock,windows,windows,ALIAS,MATCHED,Komponen bawaan Microsoft Windows,1
+Microsoft,Windows CNG Key Isolation Service,windows,windows,ALIAS,MATCHED,Komponen bawaan Microsoft Windows,1
+Microsoft,Windows COM+ Event System Service,windows,windows,ALIAS,MATCHED,Komponen bawaan Microsoft Windows,1
+Microsoft,Word,office,office,ALIAS,MATCHED,Aplikasi bagian dari Microsoft Office,4
+Microsoft,WordPad,,,NONE,UNMATCHED,,1
+Microsoft,XML Core Services,,,NONE,UNMATCHED,,2
+MikroTik,RouterOS,routeros,routeros,EXACT,MATCHED,,5
+MinIO,MinIO,,,NONE,UNMATCHED,,2
+Mirasvit,Mirasvit Full Page Cache Warmer,,,NONE,UNMATCHED,,1
+Mitel,MiCollab,,,NONE,UNMATCHED,,2
+Mitel,"MiCollab, MiVoice Business Express",,,NONE,UNMATCHED,,1
+Mitel,MiVoice Connect,,,NONE,UNMATCHED,,3
+Mitel,SIP Phones,,,NONE,UNMATCHED,,1
+MongoDB,MongoDB and MongoDB Server,,,NONE,UNMATCHED,,1
+MongoDB,mongo-express,,,NONE,UNMATCHED,,1
+Motex,LANSCOPE Endpoint Manager,,,NONE,UNMATCHED,,1
+Mozilla,Firefox,firefox,firefox,EXACT,MATCHED,,5
+Mozilla,Firefox and Thunderbird,,firefox,ALIAS,AMBIGUOUS,Thunderbird tidak ada di endoflife.date,6
+Mozilla,"Firefox, Firefox ESR, and Thunderbird",,firefox,ALIAS,AMBIGUOUS,Thunderbird tidak ada di endoflife.date,1
+Mozilla,Multiple Products,,,NONE,UNMATCHED,,1
+N-able,N-central,,,NONE,UNMATCHED,,5
+NAKIVO,Backup and Replication,,,NONE,UNMATCHED,,1
+NETGEAR,DGN2200 Devices,,,NONE,UNMATCHED,,1
+NETGEAR,JGS516PE Devices,,,NONE,UNMATCHED,,1
+NETGEAR,Multiple Devices,,,NONE,UNMATCHED,,2
+NETGEAR,Multiple Routers,,,NONE,UNMATCHED,,1
+NETGEAR,WNR2000v5 Router,,,NONE,UNMATCHED,,1
+NETGEAR,Wireless Access Point (WAP) Devices,,,NONE,UNMATCHED,,1
+NETGEAR,Wireless Router DGN2200,,,NONE,UNMATCHED,,1
+NUUO,NVRmini Devices,,,NONE,UNMATCHED,,1
+NUUO,NVRmini2 Devices,,,NONE,UNMATCHED,,1
+Nagios,Nagios XI,,,NONE,UNMATCHED,,4
+Netis,WF2419 Devices,,,NONE,UNMATCHED,,1
+Netwrix,Auditor,,,NONE,UNMATCHED,,1
+NextGen Healthcare,Mirth Connect,,,NONE,UNMATCHED,,1
+Nice,Linear eMerge E3-Series,,,NONE,UNMATCHED,,1
+North Grid,Proself,,,NONE,UNMATCHED,,1
+Nostromo,nhttpd,,,NONE,UNMATCHED,,1
+Notepad++,Notepad++,notepad-plus-plus,notepad-plus-plus,EXACT,MATCHED,,1
+Novi Survey,Novi Survey,,,NONE,UNMATCHED,,1
+Npm package,System Information Library for Node.JS,,,NONE,UNMATCHED,,1
+Nx,Nx Console,,,NONE,UNMATCHED,,1
+ONLYOFFICE,Docs,,,NONE,UNMATCHED,,1
+OSGeo,GeoServer,,,NONE,UNMATCHED,,2
+OSGeo,JAI-EXT,,,NONE,UNMATCHED,,1
+October CMS,October CMS,,,NONE,UNMATCHED,,1
+Omnissa,Workspace One UEM,,,NONE,UNMATCHED,,1
+OpenBSD,OpenSMTPD,,,NONE,UNMATCHED,,1
+OpenPLC,ScadaBR,,,NONE,UNMATCHED,,2
+OpenSSL,OpenSSL,openssl,openssl,EXACT,MATCHED,,1
+Oracle,ADF Faces,,,NONE,UNMATCHED,,1
+Oracle,Agile Product Lifecycle Management (PLM),,,NONE,UNMATCHED,,2
+Oracle,BI Publisher (Formerly XML Publisher),,,NONE,UNMATCHED,,1
+Oracle,E-Business Suite,,,NONE,UNMATCHED,,4
+Oracle,Fusion Middleware,,,NONE,UNMATCHED,,6
+Oracle,HTTP Server and Oracle Weblogic Server Proxy Plug-in,,,NONE,UNMATCHED,,1
+Oracle,Intelligence Enterprise Edition,,,NONE,UNMATCHED,,1
+Oracle,Java Runtime Environment (JRE),oracle-jdk,oracle-jdk,ALIAS,MATCHED,Oracle Java SE / JDK,4
+Oracle,Java SE,oracle-jdk,oracle-jdk,ALIAS,MATCHED,Oracle Java SE / JDK,7
+Oracle,Java SE JDK and JRE,oracle-jdk,oracle-jdk,ALIAS,MATCHED,Oracle Java SE / JDK,1
+Oracle,Java SE and JRockit,,oracle-jdk,ALIAS,AMBIGUOUS,JRockit tidak ada di endoflife.date,1
+Oracle,Multiple Products,,,NONE,UNMATCHED,,1
+Oracle,PeopleSoft Enterprise PeopleTools,,,NONE,UNMATCHED,,1
+Oracle,Solaris,oracle-solaris,oracle-solaris,EXACT,MATCHED,,1
+Oracle,Solaris and Zettabyte File System (ZFS),,,NONE,UNMATCHED,,1
+Oracle,VirtualBox,virtualbox,virtualbox,EXACT,MATCHED,,1
+Oracle,WebLogic Server,,,NONE,UNMATCHED,,12
+PEAR,Archive_Tar,,,NONE,UNMATCHED,,2
+PHP,FastCGI Process Manager (FPM),,,NONE,UNMATCHED,,1
+PHP,PHP,php,php,EXACT,MATCHED,,1
+PHP,PHPMailer,,,NONE,UNMATCHED,,1
+PHP Group,PHP,php,php,EXACT,MATCHED,,1
+PHPUnit,PHPUnit,,,NONE,UNMATCHED,,1
+PTC,Windchill and FlexPLM,,,NONE,UNMATCHED,,1
+PTZOptics,PT30X-SDI/NDI Cameras,,,NONE,UNMATCHED,,2
+Paessler,PRTG Network Monitor,,,NONE,UNMATCHED,,2
+Palo Alto Networks,Expedition,,,NONE,UNMATCHED,,3
+Palo Alto Networks,PAN-OS,pan-os,pan-os,EXACT,MATCHED,,12
+PaperCut,MF/NG,,,NONE,UNMATCHED,,1
+PaperCut,NG/MF,,,NONE,UNMATCHED,,4
+Perl,Exiftool,,,NONE,UNMATCHED,,1
+Pi-hole,AdminLTE,,,NONE,UNMATCHED,,1
+PlaySMS,PlaySMS,,,NONE,UNMATCHED,,1
+Plex,Media Server,,,NONE,UNMATCHED,,1
+Prettier,eslint-config-prettier,,,NONE,UNMATCHED,,1
+Primetek,Primefaces Application,,,NONE,UNMATCHED,,1
+ProFTPD,ProFTPD,proftpd,proftpd,EXACT,MATCHED,,1
+Progress,ASP.NET AJAX and Sitefinity,,,NONE,UNMATCHED,,1
+Progress,Kemp LoadMaster,,,NONE,UNMATCHED,,1
+Progress,LoadMaster,,,NONE,UNMATCHED,,1
+Progress,MOVEit Transfer,,,NONE,UNMATCHED,,1
+Progress,Telerik Report Server,,,NONE,UNMATCHED,,1
+Progress,Telerik UI for ASP.NET AJAX,,,NONE,UNMATCHED,,1
+Progress,WS_FTP Server,,,NONE,UNMATCHED,,1
+Progress,WhatsUp Gold,,,NONE,UNMATCHED,,2
+ProjectSend,ProjectSend,,,NONE,UNMATCHED,,1
+Pulse Secure,Pulse Connect Secure,,,NONE,UNMATCHED,,1
+QNAP,Network Attached Storage (NAS),,,NONE,UNMATCHED,,4
+QNAP,Photo Station,,,NONE,UNMATCHED,,4
+QNAP,QNAP Network-Attached Storage (NAS),,,NONE,UNMATCHED,,1
+QNAP,QTS,,,NONE,UNMATCHED,,1
+QNAP,VioStor NVR,,,NONE,UNMATCHED,,1
+QNAP Systems,Helpdesk,,,NONE,UNMATCHED,,1
+Qlik,Sense,,,NONE,UNMATCHED,,3
+Qualcomm,Multiple Chipsets,,,NONE,UNMATCHED,,11
+Qualcomm,"Snapdragon Auto, Snapdragon Compute, Snapdragon Connectivity, Snapdragon Consumer IOT, Snapdragon Industrial IOT, Snapdragon Mobile, Snapdragon Voice & Music, Snapdragon Wearables",,,NONE,UNMATCHED,,1
+Qualitia,Active! Mail,,,NONE,UNMATCHED,,1
+Quest,KACE System Management Appliance,,,NONE,UNMATCHED,,1
+Quest,KACE Systems Management Appliance (SMA),,,NONE,UNMATCHED,,1
+RARLAB,UnRAR,,,NONE,UNMATCHED,,1
+RARLAB,WinRAR,,,NONE,UNMATCHED,,4
+Rails,Ruby on Rails,ruby-on-rails,ruby-on-rails,EXACT,MATCHED,,3
+Ray-Project,Ray,,,NONE,UNMATCHED,,1
+React Native Community,CLI,,,NONE,UNMATCHED,,1
+Realtek,AP-Router SDK,,,NONE,UNMATCHED,,1
+Realtek,Jungle Software Development Kit (SDK),,,NONE,UNMATCHED,,1
+Realtek,SDK,,,NONE,UNMATCHED,,1
+Red Hat,Automatic Bug Reporting Tool,,,NONE,UNMATCHED,,1
+Red Hat,JBoss,red-hat-jboss-eap,red-hat-jboss-eap,EXACT,MATCHED,,2
+Red Hat,JBoss Application Server,,,NONE,UNMATCHED,,1
+Red Hat,JBoss RichFaces Framework,,,NONE,UNMATCHED,,1
+Red Hat,JBoss Seam 2,,,NONE,UNMATCHED,,1
+Red Hat,Libuser,,,NONE,UNMATCHED,,1
+Red Hat,Polkit,,,NONE,UNMATCHED,,2
+Redis,Debian-specific Redis Servers,,,NONE,UNMATCHED,,1
+Rejetto,HTTP File Server,,,NONE,UNMATCHED,,1
+Rejetto,HTTP File Server (HFS),,,NONE,UNMATCHED,,1
+Reolink,Multiple IP Cameras,,,NONE,UNMATCHED,,1
+Reolink,RLC-410W IP Camera,,,NONE,UNMATCHED,,1
+Rockwell,Multiple Products,,,NONE,UNMATCHED,,1
+Roundcube,Roundcube Webmail,roundcube,roundcube,EXACT,MATCHED,,4
+Roundcube,Webmail,roundcube,roundcube,EXACT,MATCHED,,7
+Ruckus Wireless,Multiple Products,,,NONE,UNMATCHED,,1
+SAP,Commerce Cloud,,,NONE,UNMATCHED,,1
+SAP,Customer Relationship Management (CRM),,,NONE,UNMATCHED,,1
+SAP,Multiple Products,,,NONE,UNMATCHED,,1
+SAP,NetWeaver,,,NONE,UNMATCHED,,10
+SAP,Solution Manager,,,NONE,UNMATCHED,,1
+SIMalliance,Toolbox Browser,,,NONE,UNMATCHED,,1
+SKYSEA,Client View,,,NONE,UNMATCHED,,1
+SaltStack,Salt,salt,salt,EXACT,MATCHED,,3
+Samba,Samba,samba,samba,EXACT,MATCHED,,1
+Samsung,MagicINFO 9 Server,,,NONE,UNMATCHED,,2
+Samsung,Mobile Devices,,,NONE,UNMATCHED,,13
+Sangoma,FreePBX,,,NONE,UNMATCHED,,3
+Sangoma,Switchvox,,,NONE,UNMATCHED,,1
+Schneider Electric,U.motion Builder,,,NONE,UNMATCHED,,1
+ScienceLogic,SL1,,,NONE,UNMATCHED,,1
+ServiceNow,"Utah, Vancouver, and Washington DC Now Platform",,,NONE,UNMATCHED,,2
+Siemens,SIMATIC CP,,,NONE,UNMATCHED,,1
+Sierra Wireless,AirLink ALEOS,,,NONE,UNMATCHED,,1
+SimpleHelp,SimpleHelp,,,NONE,UNMATCHED,,4
+Sitecore,CMS and Experience Platform (XP),,,NONE,UNMATCHED,,2
+Sitecore,Multiple Products,,,NONE,UNMATCHED,,1
+Sitecore,XP,,,NONE,UNMATCHED,,1
+Smartbedded,Meteobridge,,,NONE,UNMATCHED,,1
+SmarterTools,SmarterMail,,,NONE,UNMATCHED,,3
+SolarView,Compact,,,NONE,UNMATCHED,,1
+SolarWinds,Orion,,,NONE,UNMATCHED,,1
+SolarWinds,Serv-U,,,NONE,UNMATCHED,,4
+SolarWinds,Virtualization Manager,,,NONE,UNMATCHED,,1
+SolarWinds,Web Help Desk,,,NONE,UNMATCHED,,5
+Soliton Systems K.K,FileZen,,,NONE,UNMATCHED,,1
+Sonatype,Nexus Repository,nexus,nexus,EXACT,MATCHED,,1
+Sonatype,Nexus Repository Manager,,,NONE,UNMATCHED,,1
+SonicWall,SMA 100 Appliances,,,NONE,UNMATCHED,,1
+SonicWall,SMA100,,,NONE,UNMATCHED,,2
+SonicWall,SMA100 Appliances,,,NONE,UNMATCHED,,2
+SonicWall,SMA1000 Appliances,,,NONE,UNMATCHED,,5
+SonicWall,SMA1000 appliance,,,NONE,UNMATCHED,,1
+SonicWall,SSLVPN SMA100,,,NONE,UNMATCHED,,1
+SonicWall,Secure Remote Access (SRA),,,NONE,UNMATCHED,,1
+SonicWall,SonicOS,,,NONE,UNMATCHED,,3
+SonicWall,SonicWall Email Security,,,NONE,UNMATCHED,,3
+Sophos,CyberoamOS,,,NONE,UNMATCHED,,1
+Sophos,Firewall,,,NONE,UNMATCHED,,2
+Sophos,SFOS,,,NONE,UNMATCHED,,1
+Sophos,SG UTM,,,NONE,UNMATCHED,,1
+Sophos,Web Appliance,,,NONE,UNMATCHED,,1
+Sophos,XG Firewall,,,NONE,UNMATCHED,,1
+Splunk,Enterprise,,,NONE,UNMATCHED,,1
+Spreadsheet::ParseExcel,Spreadsheet::ParseExcel,,,NONE,UNMATCHED,,1
+Srimax,Output Messenger,,,NONE,UNMATCHED,,1
+Strapi,Strapi,strapi,strapi,EXACT,MATCHED,,1
+Sudo,Sudo,,,NONE,UNMATCHED,,2
+SugarCRM,Multiple Products,,,NONE,UNMATCHED,,1
+Sumavision,Enhanced Multimedia Router (EMR),,,NONE,UNMATCHED,,1
+Sunhillo,SureLine,,,NONE,UNMATCHED,,1
+Symantec,Symantec Messaging Gateway,,,NONE,UNMATCHED,,1
+Synacor,Zimbra Collaborate Suite (ZCS),,,NONE,UNMATCHED,,1
+Synacor,Zimbra Collaboration Suite,,,NONE,UNMATCHED,,1
+Synacor,Zimbra Collaboration Suite (ZCS),,,NONE,UNMATCHED,,17
+SysAid,SysAid On-Prem,,,NONE,UNMATCHED,,2
+SysAid,SysAid Server,,,NONE,UNMATCHED,,1
+TIBCO,JasperReports,,,NONE,UNMATCHED,,2
+TP-Link,Archer AX21,,,NONE,UNMATCHED,,1
+TP-Link,Multiple Archer Devices,,,NONE,UNMATCHED,,1
+TP-Link,Multiple Routers,,,NONE,UNMATCHED,,2
+TP-Link,TL-WA855RE,,,NONE,UNMATCHED,,1
+TP-Link,TL-WR841N,,,NONE,UNMATCHED,,1
+TVT,NVMS-1000,,,NONE,UNMATCHED,,1
+TanStack,TanStack,,,NONE,UNMATCHED,,1
+TeamT5,ThreatSonar Anti-Ransomware,,,NONE,UNMATCHED,,1
+TeamViewer,Desktop,,,NONE,UNMATCHED,,1
+Teclib,GLPI,,,NONE,UNMATCHED,,1
+TeleMessage,TM SGNL,,,NONE,UNMATCHED,,3
+Telerik,User Interface (UI) for ASP.NET AJAX,,,NONE,UNMATCHED,,2
+Tenda,AC11 Router,,,NONE,UNMATCHED,,1
+Tenda,AC1900 Router AC15 Model,,,NONE,UNMATCHED,,1
+Tenda,"AC7, AC9, and AC10 Routers",,,NONE,UNMATCHED,,1
+TerraMaster,TerraMaster OS,,,NONE,UNMATCHED,,1
+ThinkPHP,ThinkPHP,,,NONE,UNMATCHED,,1
+ThinkPHP,noneCms,,,NONE,UNMATCHED,,1
+Treck TCP/IP stack,IPv6,,,NONE,UNMATCHED,,1
+Trend Micro,Apex Central,,,NONE,UNMATCHED,,1
+Trend Micro,Apex One,,,NONE,UNMATCHED,,2
+Trend Micro,Apex One and Apex One as a Service,,,NONE,UNMATCHED,,1
+Trend Micro,Apex One and OfficeScan,,,NONE,UNMATCHED,,2
+Trend Micro,Apex One and Worry-Free Business Security,,,NONE,UNMATCHED,,1
+Trend Micro,"Apex One, Apex One as a Service, and Worry-Free Business Security",,,NONE,UNMATCHED,,2
+Trend Micro,"Apex One, OfficeScan and Worry-Free Business Security Agents",,,NONE,UNMATCHED,,1
+Trend Micro,"Apex One, OfficeScan, and Worry-Free Business Security",,,NONE,UNMATCHED,,1
+Trend Micro,OfficeScan,,,NONE,UNMATCHED,,1
+Trihedral,VTScada (formerly VTS),,,NONE,UNMATCHED,,1
+Trimble,Cityworks,,,NONE,UNMATCHED,,1
+TrueConf,Client,,,NONE,UNMATCHED,,1
+TrueConf,Server,,,NONE,UNMATCHED,,2
+Twilio,Authy,,,NONE,UNMATCHED,,1
+Ubiquiti,AirOS,,,NONE,UNMATCHED,,1
+Ubiquiti,UniFi OS,,,NONE,UNMATCHED,,3
+Unitronics,Vision PLC and HMI,,,NONE,UNMATCHED,,1
+Unraid,Unraid,,,NONE,UNMATCHED,,2
+VMware,Aria Operations for Networks,,,NONE,UNMATCHED,,1
+VMware,ESXi,vmware-esxi,vmware-esxi,EXACT,MATCHED,,3
+VMware,ESXi and Workstation,,,NONE,UNMATCHED,,1
+VMware,"ESXi, Workstation, and Fusion",,,NONE,UNMATCHED,,1
+VMware,Multiple Products,,,NONE,UNMATCHED,,3
+VMware,SD-WAN Edge,,,NONE,UNMATCHED,,1
+VMware,Spring Cloud Gateway,,,NONE,UNMATCHED,,1
+VMware,Spring Framework,spring-framework,spring-framework,EXACT,MATCHED,,1
+VMware,Tools,,,NONE,UNMATCHED,,1
+VMware,VMware ESXi and Horizon DaaS,,,NONE,UNMATCHED,,1
+VMware,Workspace ONE Access and Identity Manager,,,NONE,UNMATCHED,,1
+VMware,vCenter Server,vmware-vcenter,vmware-vcenter,EXACT,MATCHED,,9
+VMware,vCenter Server and Cloud Foundation,,,NONE,UNMATCHED,,1
+VMware,vRealize Operations Manager API,,,NONE,UNMATCHED,,1
+VMware Tanzu,Spring Cloud,spring-cloud,spring-cloud,EXACT,MATCHED,,1
+VMware Tanzu,Spring Cloud Configuration (Config) Server,,,NONE,UNMATCHED,,1
+VMware Tanzu,Spring Data Commons,,,NONE,UNMATCHED,,1
+Veeam,Backup & Replication,veeam-backup-and-replication,veeam-backup-and-replication,EXACT,MATCHED,,4
+Veritas,Backup Exec Agent,,,NONE,UNMATCHED,,3
+Versa,Concerto,,,NONE,UNMATCHED,,1
+Versa,Director,,,NONE,UNMATCHED,,1
+Vite,Vitejs,,,NONE,UNMATCHED,,1
+WSO2,Multiple Products,,,NONE,UNMATCHED,,2
+WatchGuard,Firebox,,,NONE,UNMATCHED,,2
+WatchGuard,Firebox and XTM,,,NONE,UNMATCHED,,1
+WatchGuard,Firebox and XTM Appliances,,,NONE,UNMATCHED,,1
+Wazuh,Wazuh Server,,,NONE,UNMATCHED,,1
+WebKitGTK,WebKitGTK,,,NONE,UNMATCHED,,1
+WebPros,cPanel & WHM and WP2 (WordPress Squared),,,NONE,UNMATCHED,,1
+WebRTC,WebRTC,,,NONE,UNMATCHED,,1
+Webmin,Webmin,,,NONE,UNMATCHED,,1
+Widget Factory,Joomla Content Editor,,,NONE,UNMATCHED,,1
+Wing FTP Server,Wing FTP Server,,,NONE,UNMATCHED,,2
+WordPress,Core,wordpress,wordpress,ALIAS,MATCHED,WordPress core,3
+WordPress,File Manager Plugin,,,NONE,UNMATCHED,,1
+WordPress,Snap Creek Duplicator Plugin,,,NONE,UNMATCHED,,1
+WordPress,Social Warfare Plugin,,,NONE,UNMATCHED,,1
+XStream,XStream,,,NONE,UNMATCHED,,1
+XWiki,Platform,,,NONE,UNMATCHED,,1
+Yealink,Device Management,,,NONE,UNMATCHED,,1
+Yiiframework,Yii,,,NONE,UNMATCHED,,1
+ZK Framework,AuUploader,,,NONE,UNMATCHED,,1
+ZKTeco,BioTime,,,NONE,UNMATCHED,,1
+Zabbix,Frontend,,,NONE,UNMATCHED,,2
+Zammad GmbH,Zammad,,,NONE,UNMATCHED,,2
+Zoho,Desktop Central,,,NONE,UNMATCHED,,1
+Zoho,ManageEngine,,,NONE,UNMATCHED,,6
+Zoho,ManageEngine ServiceDesk Plus (SDP),,,NONE,UNMATCHED,,1
+Zoho,ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus,,,NONE,UNMATCHED,,1
+Zyxel,DSL CPE Devices,,,NONE,UNMATCHED,,2
+Zyxel,EMG2926 Routers,,,NONE,UNMATCHED,,1
+Zyxel,GS1900 Series Switches,,,NONE,UNMATCHED,,1
+Zyxel,Multiple Firewalls,,,NONE,UNMATCHED,,5
+Zyxel,Multiple Network-Attached Storage (NAS) Devices,,,NONE,UNMATCHED,,2
+Zyxel,Multiple Products,,,NONE,UNMATCHED,,1
+Zyxel,P660HN-T1A Routers,,,NONE,UNMATCHED,,1
+dotCMS,dotCMS,,,NONE,UNMATCHED,,1
+iCagenda,iCagenda,,,NONE,UNMATCHED,,1
+n8n,n8n,,,NONE,UNMATCHED,,1
+ownCloud,ownCloud,,,NONE,UNMATCHED,,1
+ownCloud,ownCloud graphapi,,,NONE,UNMATCHED,,1
+phpMyAdmin,phpMyAdmin,phpmyadmin,phpmyadmin,EXACT,MATCHED,,1
+rConfig,rConfig,,,NONE,UNMATCHED,,1
+reviewdog,action-setup GitHub Action,,,NONE,UNMATCHED,,1
+tj-actions,changed-files GitHub Action,,,NONE,UNMATCHED,,1
+vBulletin,vBulletin,,,NONE,UNMATCHED,,2

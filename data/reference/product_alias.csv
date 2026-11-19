@@ -1,0 +1,70 @@
+vendor_project,product,eol_slug,match_status,reason,reviewed_by,reviewed_date
+Google,Chromium,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium V8,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium Animation,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium Blink,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium GPU,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium Indexed DB API,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium Intents,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium Mojo,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium Network Service,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium PopupBlocker,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium Portals,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium Skia,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium WebGL,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium WebP,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium WebRTC,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chromium libvpx,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Google,Chrome for Android UI,chrome,MATCHED,Komponen Chromium diperbaiki lewat rilis Google Chrome,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Win32k,windows,MATCHED,Komponen bawaan Microsoft Windows,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,DirectX Graphics Kernel (DXGKRNL),windows,MATCHED,Komponen bawaan Microsoft Windows,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Windows Ancillary Function Driver for WinSock,windows,MATCHED,Komponen bawaan Microsoft Windows,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Windows CNG Key Isolation Service,windows,MATCHED,Komponen bawaan Microsoft Windows,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Windows COM+ Event System Service,windows,MATCHED,Komponen bawaan Microsoft Windows,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Exchange Server,msexchange,MATCHED,Nama lain Microsoft Exchange,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,SharePoint Server,sharepoint,MATCHED,Nama lain Microsoft SharePoint,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Word,office,MATCHED,Aplikasi bagian dari Microsoft Office,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Excel,office,MATCHED,Aplikasi bagian dari Microsoft Office,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Office Outlook,office,MATCHED,Aplikasi bagian dari Microsoft Office,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Active Directory,windows-server,MATCHED,Peran (role) bawaan Windows Server,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Active Directory Federation Services,windows-server,MATCHED,Peran (role) bawaan Windows Server,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,".NET Framework, SharePoint, Visual Studio",,AMBIGUOUS,Satu CVE mencakup beberapa produk berbeda,Data Steward - Vulnerability Management,2026-11-20
+Microsoft,Office and WordPad,,AMBIGUOUS,Satu CVE mencakup beberapa produk berbeda,Data Steward - Vulnerability Management,2026-11-20
+Cisco,IOS XE Software,cisco-ios-xe,MATCHED,Cisco IOS XE,Data Steward - Vulnerability Management,2026-11-20
+Cisco,IOS XE Web UI,cisco-ios-xe,MATCHED,Cisco IOS XE,Data Steward - Vulnerability Management,2026-11-20
+Cisco,Cisco IOS XE Web UI,cisco-ios-xe,MATCHED,Cisco IOS XE,Data Steward - Vulnerability Management,2026-11-20
+Cisco,IOS,ios,REJECTED,"DITOLAK: slug ios adalah Apple iOS, bukan Cisco IOS",Data Steward - Vulnerability Management,2026-11-20
+Cisco,IOS and IOS XE,cisco-ios-xe,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Cisco,IOS and IOS XE Software,cisco-ios-xe,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Cisco,IOS Software and Cisco IOS XE Software,cisco-ios-xe,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Cisco,"IOS, IOS XR, and IOS XE",cisco-ios-xe,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Cisco,"IOS, XR, and XE Software",cisco-ios-xe,AMBIGUOUS,Mencakup IOS klasik yang tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Apple,OS X,macos,MATCHED,OS X adalah nama lama macOS,Data Steward - Vulnerability Management,2026-11-20
+Apple,iOS and iPadOS,ios,MATCHED,iPadOS mengikuti siklus rilis iOS,Data Steward - Vulnerability Management,2026-11-20
+Apple,"iOS, iPadOS, and macOS",ios,AMBIGUOUS,Satu CVE mencakup beberapa sistem operasi Apple,Data Steward - Vulnerability Management,2026-11-20
+Apple,"iOS, iPadOS, and watchOS",ios,AMBIGUOUS,Satu CVE mencakup beberapa sistem operasi Apple,Data Steward - Vulnerability Management,2026-11-20
+Apple,iOS and macOS,ios,AMBIGUOUS,Satu CVE mencakup beberapa sistem operasi Apple,Data Steward - Vulnerability Management,2026-11-20
+Android,Framework,android,MATCHED,Komponen Android OS,Data Steward - Vulnerability Management,2026-11-20
+Android,Kernel,android,MATCHED,Komponen Android OS,Data Steward - Vulnerability Management,2026-11-20
+Android,Android Kernel,android,MATCHED,Komponen Android OS,Data Steward - Vulnerability Management,2026-11-20
+Oracle,Java SE,oracle-jdk,MATCHED,Oracle Java SE / JDK,Data Steward - Vulnerability Management,2026-11-20
+Oracle,Java Runtime Environment (JRE),oracle-jdk,MATCHED,Oracle Java SE / JDK,Data Steward - Vulnerability Management,2026-11-20
+Oracle,Java SE JDK and JRE,oracle-jdk,MATCHED,Oracle Java SE / JDK,Data Steward - Vulnerability Management,2026-11-20
+Oracle,Java SE and JRockit,oracle-jdk,AMBIGUOUS,JRockit tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Apache,Log4j2,log4j,MATCHED,Apache Log4j versi 2,Data Steward - Vulnerability Management,2026-11-20
+Apache,Struts 1,apache-struts,MATCHED,Apache Struts,Data Steward - Vulnerability Management,2026-11-20
+Apache,Struts 2,apache-struts,MATCHED,Apache Struts,Data Steward - Vulnerability Management,2026-11-20
+Atlassian,Confluence Data Center and Server,confluence,MATCHED,Atlassian Confluence,Data Steward - Vulnerability Management,2026-11-20
+Atlassian,Confluence Server,confluence,MATCHED,Atlassian Confluence,Data Steward - Vulnerability Management,2026-11-20
+Atlassian,Confluence Server and Data Center,confluence,MATCHED,Atlassian Confluence,Data Steward - Vulnerability Management,2026-11-20
+Atlassian,Confluence Server and Data Server,confluence,MATCHED,Atlassian Confluence,Data Steward - Vulnerability Management,2026-11-20
+Atlassian,Confluence Server/Data Center,confluence,MATCHED,Atlassian Confluence,Data Steward - Vulnerability Management,2026-11-20
+Atlassian,Jira Server and Data Center,jira-software,MATCHED,Atlassian Jira Software,Data Steward - Vulnerability Management,2026-11-20
+Adobe,Commerce and Magento,magento,MATCHED,Adobe Commerce = Magento,Data Steward - Vulnerability Management,2026-11-20
+Adobe,Commerce and Magento Open Source,magento,MATCHED,Adobe Commerce = Magento,Data Steward - Vulnerability Management,2026-11-20
+WordPress,Core,wordpress,MATCHED,WordPress core,Data Steward - Vulnerability Management,2026-11-20
+Drupal,Core,drupal,MATCHED,Drupal core,Data Steward - Vulnerability Management,2026-11-20
+Mozilla,Firefox and Thunderbird,firefox,AMBIGUOUS,Thunderbird tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Mozilla,"Firefox, Firefox ESR, and Thunderbird",firefox,AMBIGUOUS,Thunderbird tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Fortinet,FortiOS and FortiProxy,fortios,AMBIGUOUS,FortiProxy tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20
+Fortinet,FortiOS and FortiProxy SSL-VPN,fortios,AMBIGUOUS,FortiProxy tidak ada di endoflife.date,Data Steward - Vulnerability Management,2026-11-20

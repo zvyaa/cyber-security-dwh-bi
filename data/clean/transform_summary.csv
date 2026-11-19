@@ -1,0 +1,10 @@
+table,rows_in,rows_out
+stg_kev,1739,1739
+stg_lifecycle,9206,9206
+stg_product_match,721,721
+stg_attack_tactic,14,14
+stg_attack_technique,637,830
+stg_attack_software,677,677
+stg_attack_group,148,148
+stg_attack_relationship,17324,13275
+stg_mapping,806,806

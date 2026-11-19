@@ -1,0 +1,831 @@
+technique_id,technique_name,tactic_name,tactic_id,is_sub_technique,parent_technique_id,platforms,url,source_version
+T1548,Abuse Elevation Control Mechanism,Defense Evasion,TA0005,False,,"Azure AD, Google Workspace, IaaS, Linux, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1548,15.1
+T1548,Abuse Elevation Control Mechanism,Privilege Escalation,TA0004,False,,"Azure AD, Google Workspace, IaaS, Linux, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1548,15.1
+T1548.002,Abuse Elevation Control Mechanism: Bypass User Account Control,Defense Evasion,TA0005,True,T1548,Windows,https://attack.mitre.org/techniques/T1548/002,15.1
+T1548.002,Abuse Elevation Control Mechanism: Bypass User Account Control,Privilege Escalation,TA0004,True,T1548,Windows,https://attack.mitre.org/techniques/T1548/002,15.1
+T1548.004,Abuse Elevation Control Mechanism: Elevated Execution with Prompt,Defense Evasion,TA0005,True,T1548,macOS,https://attack.mitre.org/techniques/T1548/004,15.1
+T1548.004,Abuse Elevation Control Mechanism: Elevated Execution with Prompt,Privilege Escalation,TA0004,True,T1548,macOS,https://attack.mitre.org/techniques/T1548/004,15.1
+T1548.001,Abuse Elevation Control Mechanism: Setuid and Setgid,Defense Evasion,TA0005,True,T1548,"Linux, macOS",https://attack.mitre.org/techniques/T1548/001,15.1
+T1548.001,Abuse Elevation Control Mechanism: Setuid and Setgid,Privilege Escalation,TA0004,True,T1548,"Linux, macOS",https://attack.mitre.org/techniques/T1548/001,15.1
+T1548.003,Abuse Elevation Control Mechanism: Sudo and Sudo Caching,Defense Evasion,TA0005,True,T1548,"Linux, macOS",https://attack.mitre.org/techniques/T1548/003,15.1
+T1548.003,Abuse Elevation Control Mechanism: Sudo and Sudo Caching,Privilege Escalation,TA0004,True,T1548,"Linux, macOS",https://attack.mitre.org/techniques/T1548/003,15.1
+T1548.006,Abuse Elevation Control Mechanism: TCC Manipulation,Defense Evasion,TA0005,True,T1548,macOS,https://attack.mitre.org/techniques/T1548/006,15.1
+T1548.006,Abuse Elevation Control Mechanism: TCC Manipulation,Privilege Escalation,TA0004,True,T1548,macOS,https://attack.mitre.org/techniques/T1548/006,15.1
+T1548.005,Abuse Elevation Control Mechanism: Temporary Elevated Cloud Access,Defense Evasion,TA0005,True,T1548,"Azure AD, Google Workspace, IaaS, Office 365",https://attack.mitre.org/techniques/T1548/005,15.1
+T1548.005,Abuse Elevation Control Mechanism: Temporary Elevated Cloud Access,Privilege Escalation,TA0004,True,T1548,"Azure AD, Google Workspace, IaaS, Office 365",https://attack.mitre.org/techniques/T1548/005,15.1
+T1134,Access Token Manipulation,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1134,15.1
+T1134,Access Token Manipulation,Privilege Escalation,TA0004,False,,Windows,https://attack.mitre.org/techniques/T1134,15.1
+T1134.002,Access Token Manipulation: Create Process with Token,Defense Evasion,TA0005,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/002,15.1
+T1134.002,Access Token Manipulation: Create Process with Token,Privilege Escalation,TA0004,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/002,15.1
+T1134.003,Access Token Manipulation: Make and Impersonate Token,Defense Evasion,TA0005,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/003,15.1
+T1134.003,Access Token Manipulation: Make and Impersonate Token,Privilege Escalation,TA0004,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/003,15.1
+T1134.004,Access Token Manipulation: Parent PID Spoofing,Defense Evasion,TA0005,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/004,15.1
+T1134.004,Access Token Manipulation: Parent PID Spoofing,Privilege Escalation,TA0004,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/004,15.1
+T1134.005,Access Token Manipulation: SID-History Injection,Defense Evasion,TA0005,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/005,15.1
+T1134.005,Access Token Manipulation: SID-History Injection,Privilege Escalation,TA0004,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/005,15.1
+T1134.001,Access Token Manipulation: Token Impersonation/Theft,Defense Evasion,TA0005,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/001,15.1
+T1134.001,Access Token Manipulation: Token Impersonation/Theft,Privilege Escalation,TA0004,True,T1134,Windows,https://attack.mitre.org/techniques/T1134/001,15.1
+T1531,Account Access Removal,Impact,TA0040,False,,"Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1531,15.1
+T1087,Account Discovery,Discovery,TA0007,False,,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1087,15.1
+T1087.004,Account Discovery: Cloud Account,Discovery,TA0007,True,T1087,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1087/004,15.1
+T1087.002,Account Discovery: Domain Account,Discovery,TA0007,True,T1087,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1087/002,15.1
+T1087.003,Account Discovery: Email Account,Discovery,TA0007,True,T1087,"Google Workspace, Office 365, Windows",https://attack.mitre.org/techniques/T1087/003,15.1
+T1087.001,Account Discovery: Local Account,Discovery,TA0007,True,T1087,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1087/001,15.1
+T1098,Account Manipulation,Persistence,TA0003,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1098,15.1
+T1098,Account Manipulation,Privilege Escalation,TA0004,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1098,15.1
+T1098.001,Account Manipulation: Additional Cloud Credentials,Persistence,TA0003,True,T1098,"Azure AD, IaaS, SaaS",https://attack.mitre.org/techniques/T1098/001,15.1
+T1098.001,Account Manipulation: Additional Cloud Credentials,Privilege Escalation,TA0004,True,T1098,"Azure AD, IaaS, SaaS",https://attack.mitre.org/techniques/T1098/001,15.1
+T1098.003,Account Manipulation: Additional Cloud Roles,Persistence,TA0003,True,T1098,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1098/003,15.1
+T1098.003,Account Manipulation: Additional Cloud Roles,Privilege Escalation,TA0004,True,T1098,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1098/003,15.1
+T1098.006,Account Manipulation: Additional Container Cluster Roles,Persistence,TA0003,True,T1098,Containers,https://attack.mitre.org/techniques/T1098/006,15.1
+T1098.006,Account Manipulation: Additional Container Cluster Roles,Privilege Escalation,TA0004,True,T1098,Containers,https://attack.mitre.org/techniques/T1098/006,15.1
+T1098.002,Account Manipulation: Additional Email Delegate Permissions,Persistence,TA0003,True,T1098,"Google Workspace, Office 365, Windows",https://attack.mitre.org/techniques/T1098/002,15.1
+T1098.002,Account Manipulation: Additional Email Delegate Permissions,Privilege Escalation,TA0004,True,T1098,"Google Workspace, Office 365, Windows",https://attack.mitre.org/techniques/T1098/002,15.1
+T1098.005,Account Manipulation: Device Registration,Persistence,TA0003,True,T1098,"Azure AD, SaaS, Windows",https://attack.mitre.org/techniques/T1098/005,15.1
+T1098.005,Account Manipulation: Device Registration,Privilege Escalation,TA0004,True,T1098,"Azure AD, SaaS, Windows",https://attack.mitre.org/techniques/T1098/005,15.1
+T1098.004,Account Manipulation: SSH Authorized Keys,Persistence,TA0003,True,T1098,"IaaS, Linux, Network, macOS",https://attack.mitre.org/techniques/T1098/004,15.1
+T1098.004,Account Manipulation: SSH Authorized Keys,Privilege Escalation,TA0004,True,T1098,"IaaS, Linux, Network, macOS",https://attack.mitre.org/techniques/T1098/004,15.1
+T1650,Acquire Access,Resource Development,TA0042,False,,PRE,https://attack.mitre.org/techniques/T1650,15.1
+T1583,Acquire Infrastructure,Resource Development,TA0042,False,,PRE,https://attack.mitre.org/techniques/T1583,15.1
+T1583.005,Acquire Infrastructure: Botnet,Resource Development,TA0042,True,T1583,PRE,https://attack.mitre.org/techniques/T1583/005,15.1
+T1583.002,Acquire Infrastructure: DNS Server,Resource Development,TA0042,True,T1583,PRE,https://attack.mitre.org/techniques/T1583/002,15.1
+T1583.001,Acquire Infrastructure: Domains,Resource Development,TA0042,True,T1583,PRE,https://attack.mitre.org/techniques/T1583/001,15.1
+T1583.008,Acquire Infrastructure: Malvertising,Resource Development,TA0042,True,T1583,PRE,https://attack.mitre.org/techniques/T1583/008,15.1
+T1583.004,Acquire Infrastructure: Server,Resource Development,TA0042,True,T1583,PRE,https://attack.mitre.org/techniques/T1583/004,15.1
+T1583.007,Acquire Infrastructure: Serverless,Resource Development,TA0042,True,T1583,PRE,https://attack.mitre.org/techniques/T1583/007,15.1
+T1583.003,Acquire Infrastructure: Virtual Private Server,Resource Development,TA0042,True,T1583,PRE,https://attack.mitre.org/techniques/T1583/003,15.1
+T1583.006,Acquire Infrastructure: Web Services,Resource Development,TA0042,True,T1583,PRE,https://attack.mitre.org/techniques/T1583/006,15.1
+T1595,Active Scanning,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1595,15.1
+T1595.001,Active Scanning: Scanning IP Blocks,Reconnaissance,TA0043,True,T1595,PRE,https://attack.mitre.org/techniques/T1595/001,15.1
+T1595.002,Active Scanning: Vulnerability Scanning,Reconnaissance,TA0043,True,T1595,PRE,https://attack.mitre.org/techniques/T1595/002,15.1
+T1595.003,Active Scanning: Wordlist Scanning,Reconnaissance,TA0043,True,T1595,PRE,https://attack.mitre.org/techniques/T1595/003,15.1
+T1557,Adversary-in-the-Middle,Collection,TA0009,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1557,15.1
+T1557,Adversary-in-the-Middle,Credential Access,TA0006,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1557,15.1
+T1557.002,Adversary-in-the-Middle: ARP Cache Poisoning,Collection,TA0009,True,T1557,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1557/002,15.1
+T1557.002,Adversary-in-the-Middle: ARP Cache Poisoning,Credential Access,TA0006,True,T1557,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1557/002,15.1
+T1557.003,Adversary-in-the-Middle: DHCP Spoofing,Collection,TA0009,True,T1557,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1557/003,15.1
+T1557.003,Adversary-in-the-Middle: DHCP Spoofing,Credential Access,TA0006,True,T1557,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1557/003,15.1
+T1557.001,Adversary-in-the-Middle: LLMNR/NBT-NS Poisoning and SMB Relay,Collection,TA0009,True,T1557,Windows,https://attack.mitre.org/techniques/T1557/001,15.1
+T1557.001,Adversary-in-the-Middle: LLMNR/NBT-NS Poisoning and SMB Relay,Credential Access,TA0006,True,T1557,Windows,https://attack.mitre.org/techniques/T1557/001,15.1
+T1071,Application Layer Protocol,Command and Control,TA0011,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1071,15.1
+T1071.004,Application Layer Protocol: DNS,Command and Control,TA0011,True,T1071,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1071/004,15.1
+T1071.002,Application Layer Protocol: File Transfer Protocols,Command and Control,TA0011,True,T1071,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1071/002,15.1
+T1071.003,Application Layer Protocol: Mail Protocols,Command and Control,TA0011,True,T1071,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1071/003,15.1
+T1071.001,Application Layer Protocol: Web Protocols,Command and Control,TA0011,True,T1071,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1071/001,15.1
+T1010,Application Window Discovery,Discovery,TA0007,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1010,15.1
+T1560,Archive Collected Data,Collection,TA0009,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1560,15.1
+T1560.003,Archive Collected Data: Archive via Custom Method,Collection,TA0009,True,T1560,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1560/003,15.1
+T1560.002,Archive Collected Data: Archive via Library,Collection,TA0009,True,T1560,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1560/002,15.1
+T1560.001,Archive Collected Data: Archive via Utility,Collection,TA0009,True,T1560,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1560/001,15.1
+T1123,Audio Capture,Collection,TA0009,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1123,15.1
+T1119,Automated Collection,Collection,TA0009,False,,"IaaS, Linux, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1119,15.1
+T1020,Automated Exfiltration,Exfiltration,TA0010,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1020,15.1
+T1020.001,Automated Exfiltration: Traffic Duplication,Exfiltration,TA0010,True,T1020,"IaaS, Network",https://attack.mitre.org/techniques/T1020/001,15.1
+T1197,BITS Jobs,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1197,15.1
+T1197,BITS Jobs,Persistence,TA0003,False,,Windows,https://attack.mitre.org/techniques/T1197,15.1
+T1547,Boot or Logon Autostart Execution,Persistence,TA0003,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1547,15.1
+T1547,Boot or Logon Autostart Execution,Privilege Escalation,TA0004,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1547,15.1
+T1547.014,Boot or Logon Autostart Execution: Active Setup,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/014,15.1
+T1547.014,Boot or Logon Autostart Execution: Active Setup,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/014,15.1
+T1547.002,Boot or Logon Autostart Execution: Authentication Package,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/002,15.1
+T1547.002,Boot or Logon Autostart Execution: Authentication Package,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/002,15.1
+T1547.006,Boot or Logon Autostart Execution: Kernel Modules and Extensions,Persistence,TA0003,True,T1547,"Linux, macOS",https://attack.mitre.org/techniques/T1547/006,15.1
+T1547.006,Boot or Logon Autostart Execution: Kernel Modules and Extensions,Privilege Escalation,TA0004,True,T1547,"Linux, macOS",https://attack.mitre.org/techniques/T1547/006,15.1
+T1547.008,Boot or Logon Autostart Execution: LSASS Driver,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/008,15.1
+T1547.008,Boot or Logon Autostart Execution: LSASS Driver,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/008,15.1
+T1547.015,Boot or Logon Autostart Execution: Login Items,Persistence,TA0003,True,T1547,macOS,https://attack.mitre.org/techniques/T1547/015,15.1
+T1547.015,Boot or Logon Autostart Execution: Login Items,Privilege Escalation,TA0004,True,T1547,macOS,https://attack.mitre.org/techniques/T1547/015,15.1
+T1547.010,Boot or Logon Autostart Execution: Port Monitors,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/010,15.1
+T1547.010,Boot or Logon Autostart Execution: Port Monitors,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/010,15.1
+T1547.012,Boot or Logon Autostart Execution: Print Processors,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/012,15.1
+T1547.012,Boot or Logon Autostart Execution: Print Processors,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/012,15.1
+T1547.007,Boot or Logon Autostart Execution: Re-opened Applications,Persistence,TA0003,True,T1547,macOS,https://attack.mitre.org/techniques/T1547/007,15.1
+T1547.007,Boot or Logon Autostart Execution: Re-opened Applications,Privilege Escalation,TA0004,True,T1547,macOS,https://attack.mitre.org/techniques/T1547/007,15.1
+T1547.001,Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/001,15.1
+T1547.001,Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/001,15.1
+T1547.005,Boot or Logon Autostart Execution: Security Support Provider,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/005,15.1
+T1547.005,Boot or Logon Autostart Execution: Security Support Provider,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/005,15.1
+T1547.009,Boot or Logon Autostart Execution: Shortcut Modification,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/009,15.1
+T1547.009,Boot or Logon Autostart Execution: Shortcut Modification,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/009,15.1
+T1547.003,Boot or Logon Autostart Execution: Time Providers,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/003,15.1
+T1547.003,Boot or Logon Autostart Execution: Time Providers,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/003,15.1
+T1547.004,Boot or Logon Autostart Execution: Winlogon Helper DLL,Persistence,TA0003,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/004,15.1
+T1547.004,Boot or Logon Autostart Execution: Winlogon Helper DLL,Privilege Escalation,TA0004,True,T1547,Windows,https://attack.mitre.org/techniques/T1547/004,15.1
+T1547.013,Boot or Logon Autostart Execution: XDG Autostart Entries,Persistence,TA0003,True,T1547,Linux,https://attack.mitre.org/techniques/T1547/013,15.1
+T1547.013,Boot or Logon Autostart Execution: XDG Autostart Entries,Privilege Escalation,TA0004,True,T1547,Linux,https://attack.mitre.org/techniques/T1547/013,15.1
+T1037,Boot or Logon Initialization Scripts,Persistence,TA0003,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1037,15.1
+T1037,Boot or Logon Initialization Scripts,Privilege Escalation,TA0004,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1037,15.1
+T1037.002,Boot or Logon Initialization Scripts: Login Hook,Persistence,TA0003,True,T1037,macOS,https://attack.mitre.org/techniques/T1037/002,15.1
+T1037.002,Boot or Logon Initialization Scripts: Login Hook,Privilege Escalation,TA0004,True,T1037,macOS,https://attack.mitre.org/techniques/T1037/002,15.1
+T1037.001,Boot or Logon Initialization Scripts: Logon Script (Windows),Persistence,TA0003,True,T1037,Windows,https://attack.mitre.org/techniques/T1037/001,15.1
+T1037.001,Boot or Logon Initialization Scripts: Logon Script (Windows),Privilege Escalation,TA0004,True,T1037,Windows,https://attack.mitre.org/techniques/T1037/001,15.1
+T1037.003,Boot or Logon Initialization Scripts: Network Logon Script,Persistence,TA0003,True,T1037,Windows,https://attack.mitre.org/techniques/T1037/003,15.1
+T1037.003,Boot or Logon Initialization Scripts: Network Logon Script,Privilege Escalation,TA0004,True,T1037,Windows,https://attack.mitre.org/techniques/T1037/003,15.1
+T1037.004,Boot or Logon Initialization Scripts: RC Scripts,Persistence,TA0003,True,T1037,"Linux, Network, macOS",https://attack.mitre.org/techniques/T1037/004,15.1
+T1037.004,Boot or Logon Initialization Scripts: RC Scripts,Privilege Escalation,TA0004,True,T1037,"Linux, Network, macOS",https://attack.mitre.org/techniques/T1037/004,15.1
+T1037.005,Boot or Logon Initialization Scripts: Startup Items,Persistence,TA0003,True,T1037,macOS,https://attack.mitre.org/techniques/T1037/005,15.1
+T1037.005,Boot or Logon Initialization Scripts: Startup Items,Privilege Escalation,TA0004,True,T1037,macOS,https://attack.mitre.org/techniques/T1037/005,15.1
+T1176,Browser Extensions,Persistence,TA0003,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1176,15.1
+T1217,Browser Information Discovery,Discovery,TA0007,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1217,15.1
+T1185,Browser Session Hijacking,Collection,TA0009,False,,Windows,https://attack.mitre.org/techniques/T1185,15.1
+T1110,Brute Force,Credential Access,TA0006,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1110,15.1
+T1110.004,Brute Force: Credential Stuffing,Credential Access,TA0006,True,T1110,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1110/004,15.1
+T1110.002,Brute Force: Password Cracking,Credential Access,TA0006,True,T1110,"Azure AD, Linux, Network, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1110/002,15.1
+T1110.001,Brute Force: Password Guessing,Credential Access,TA0006,True,T1110,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1110/001,15.1
+T1110.003,Brute Force: Password Spraying,Credential Access,TA0006,True,T1110,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1110/003,15.1
+T1612,Build Image on Host,Defense Evasion,TA0005,False,,Containers,https://attack.mitre.org/techniques/T1612,15.1
+T1115,Clipboard Data,Collection,TA0009,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1115,15.1
+T1651,Cloud Administration Command,Execution,TA0002,False,,IaaS,https://attack.mitre.org/techniques/T1651,15.1
+T1580,Cloud Infrastructure Discovery,Discovery,TA0007,False,,IaaS,https://attack.mitre.org/techniques/T1580,15.1
+T1538,Cloud Service Dashboard,Discovery,TA0007,False,,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1538,15.1
+T1526,Cloud Service Discovery,Discovery,TA0007,False,,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1526,15.1
+T1619,Cloud Storage Object Discovery,Discovery,TA0007,False,,IaaS,https://attack.mitre.org/techniques/T1619,15.1
+T1059,Command and Scripting Interpreter,Execution,TA0002,False,,"Azure AD, Google Workspace, IaaS, Linux, Network, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1059,15.1
+T1059.002,Command and Scripting Interpreter: AppleScript,Execution,TA0002,True,T1059,macOS,https://attack.mitre.org/techniques/T1059/002,15.1
+T1059.010,Command and Scripting Interpreter: AutoHotKey & AutoIT,Execution,TA0002,True,T1059,Windows,https://attack.mitre.org/techniques/T1059/010,15.1
+T1059.009,Command and Scripting Interpreter: Cloud API,Execution,TA0002,True,T1059,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1059/009,15.1
+T1059.007,Command and Scripting Interpreter: JavaScript,Execution,TA0002,True,T1059,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1059/007,15.1
+T1059.008,Command and Scripting Interpreter: Network Device CLI,Execution,TA0002,True,T1059,Network,https://attack.mitre.org/techniques/T1059/008,15.1
+T1059.001,Command and Scripting Interpreter: PowerShell,Execution,TA0002,True,T1059,Windows,https://attack.mitre.org/techniques/T1059/001,15.1
+T1059.006,Command and Scripting Interpreter: Python,Execution,TA0002,True,T1059,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1059/006,15.1
+T1059.004,Command and Scripting Interpreter: Unix Shell,Execution,TA0002,True,T1059,"Linux, Network, macOS",https://attack.mitre.org/techniques/T1059/004,15.1
+T1059.005,Command and Scripting Interpreter: Visual Basic,Execution,TA0002,True,T1059,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1059/005,15.1
+T1059.003,Command and Scripting Interpreter: Windows Command Shell,Execution,TA0002,True,T1059,Windows,https://attack.mitre.org/techniques/T1059/003,15.1
+T1092,Communication Through Removable Media,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1092,15.1
+T1586,Compromise Accounts,Resource Development,TA0042,False,,PRE,https://attack.mitre.org/techniques/T1586,15.1
+T1586.003,Compromise Accounts: Cloud Accounts,Resource Development,TA0042,True,T1586,PRE,https://attack.mitre.org/techniques/T1586/003,15.1
+T1586.002,Compromise Accounts: Email Accounts,Resource Development,TA0042,True,T1586,PRE,https://attack.mitre.org/techniques/T1586/002,15.1
+T1586.001,Compromise Accounts: Social Media Accounts,Resource Development,TA0042,True,T1586,PRE,https://attack.mitre.org/techniques/T1586/001,15.1
+T1554,Compromise Host Software Binary,Persistence,TA0003,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1554,15.1
+T1584,Compromise Infrastructure,Resource Development,TA0042,False,,PRE,https://attack.mitre.org/techniques/T1584,15.1
+T1584.005,Compromise Infrastructure: Botnet,Resource Development,TA0042,True,T1584,PRE,https://attack.mitre.org/techniques/T1584/005,15.1
+T1584.002,Compromise Infrastructure: DNS Server,Resource Development,TA0042,True,T1584,PRE,https://attack.mitre.org/techniques/T1584/002,15.1
+T1584.001,Compromise Infrastructure: Domains,Resource Development,TA0042,True,T1584,PRE,https://attack.mitre.org/techniques/T1584/001,15.1
+T1584.008,Compromise Infrastructure: Network Devices,Resource Development,TA0042,True,T1584,PRE,https://attack.mitre.org/techniques/T1584/008,15.1
+T1584.004,Compromise Infrastructure: Server,Resource Development,TA0042,True,T1584,PRE,https://attack.mitre.org/techniques/T1584/004,15.1
+T1584.007,Compromise Infrastructure: Serverless,Resource Development,TA0042,True,T1584,PRE,https://attack.mitre.org/techniques/T1584/007,15.1
+T1584.003,Compromise Infrastructure: Virtual Private Server,Resource Development,TA0042,True,T1584,PRE,https://attack.mitre.org/techniques/T1584/003,15.1
+T1584.006,Compromise Infrastructure: Web Services,Resource Development,TA0042,True,T1584,PRE,https://attack.mitre.org/techniques/T1584/006,15.1
+T1609,Container Administration Command,Execution,TA0002,False,,Containers,https://attack.mitre.org/techniques/T1609,15.1
+T1613,Container and Resource Discovery,Discovery,TA0007,False,,Containers,https://attack.mitre.org/techniques/T1613,15.1
+T1659,Content Injection,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1659,15.1
+T1659,Content Injection,Initial Access,TA0001,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1659,15.1
+T1136,Create Account,Persistence,TA0003,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1136,15.1
+T1136.003,Create Account: Cloud Account,Persistence,TA0003,True,T1136,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1136/003,15.1
+T1136.002,Create Account: Domain Account,Persistence,TA0003,True,T1136,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1136/002,15.1
+T1136.001,Create Account: Local Account,Persistence,TA0003,True,T1136,"Containers, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1136/001,15.1
+T1543,Create or Modify System Process,Persistence,TA0003,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1543,15.1
+T1543,Create or Modify System Process,Privilege Escalation,TA0004,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1543,15.1
+T1543.005,Create or Modify System Process: Container Service,Persistence,TA0003,True,T1543,Containers,https://attack.mitre.org/techniques/T1543/005,15.1
+T1543.005,Create or Modify System Process: Container Service,Privilege Escalation,TA0004,True,T1543,Containers,https://attack.mitre.org/techniques/T1543/005,15.1
+T1543.001,Create or Modify System Process: Launch Agent,Persistence,TA0003,True,T1543,macOS,https://attack.mitre.org/techniques/T1543/001,15.1
+T1543.001,Create or Modify System Process: Launch Agent,Privilege Escalation,TA0004,True,T1543,macOS,https://attack.mitre.org/techniques/T1543/001,15.1
+T1543.004,Create or Modify System Process: Launch Daemon,Persistence,TA0003,True,T1543,macOS,https://attack.mitre.org/techniques/T1543/004,15.1
+T1543.004,Create or Modify System Process: Launch Daemon,Privilege Escalation,TA0004,True,T1543,macOS,https://attack.mitre.org/techniques/T1543/004,15.1
+T1543.002,Create or Modify System Process: Systemd Service,Persistence,TA0003,True,T1543,Linux,https://attack.mitre.org/techniques/T1543/002,15.1
+T1543.002,Create or Modify System Process: Systemd Service,Privilege Escalation,TA0004,True,T1543,Linux,https://attack.mitre.org/techniques/T1543/002,15.1
+T1543.003,Create or Modify System Process: Windows Service,Persistence,TA0003,True,T1543,Windows,https://attack.mitre.org/techniques/T1543/003,15.1
+T1543.003,Create or Modify System Process: Windows Service,Privilege Escalation,TA0004,True,T1543,Windows,https://attack.mitre.org/techniques/T1543/003,15.1
+T1555,Credentials from Password Stores,Credential Access,TA0006,False,,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1555,15.1
+T1555.006,Credentials from Password Stores: Cloud Secrets Management Stores,Credential Access,TA0006,True,T1555,IaaS,https://attack.mitre.org/techniques/T1555/006,15.1
+T1555.003,Credentials from Password Stores: Credentials from Web Browsers,Credential Access,TA0006,True,T1555,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1555/003,15.1
+T1555.001,Credentials from Password Stores: Keychain,Credential Access,TA0006,True,T1555,macOS,https://attack.mitre.org/techniques/T1555/001,15.1
+T1555.005,Credentials from Password Stores: Password Managers,Credential Access,TA0006,True,T1555,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1555/005,15.1
+T1555.002,Credentials from Password Stores: Securityd Memory,Credential Access,TA0006,True,T1555,"Linux, macOS",https://attack.mitre.org/techniques/T1555/002,15.1
+T1555.004,Credentials from Password Stores: Windows Credential Manager,Credential Access,TA0006,True,T1555,Windows,https://attack.mitre.org/techniques/T1555/004,15.1
+T1485,Data Destruction,Impact,TA0040,False,,"Containers, IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1485,15.1
+T1132,Data Encoding,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1132,15.1
+T1132.002,Data Encoding: Non-Standard Encoding,Command and Control,TA0011,True,T1132,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1132/002,15.1
+T1132.001,Data Encoding: Standard Encoding,Command and Control,TA0011,True,T1132,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1132/001,15.1
+T1486,Data Encrypted for Impact,Impact,TA0040,False,,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1486,15.1
+T1565,Data Manipulation,Impact,TA0040,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1565,15.1
+T1565.003,Data Manipulation: Runtime Data Manipulation,Impact,TA0040,True,T1565,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1565/003,15.1
+T1565.001,Data Manipulation: Stored Data Manipulation,Impact,TA0040,True,T1565,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1565/001,15.1
+T1565.002,Data Manipulation: Transmitted Data Manipulation,Impact,TA0040,True,T1565,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1565/002,15.1
+T1001,Data Obfuscation,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1001,15.1
+T1001.001,Data Obfuscation: Junk Data,Command and Control,TA0011,True,T1001,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1001/001,15.1
+T1001.003,Data Obfuscation: Protocol Impersonation,Command and Control,TA0011,True,T1001,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1001/003,15.1
+T1001.002,Data Obfuscation: Steganography,Command and Control,TA0011,True,T1001,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1001/002,15.1
+T1074,Data Staged,Collection,TA0009,False,,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1074,15.1
+T1074.001,Data Staged: Local Data Staging,Collection,TA0009,True,T1074,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1074/001,15.1
+T1074.002,Data Staged: Remote Data Staging,Collection,TA0009,True,T1074,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1074/002,15.1
+T1030,Data Transfer Size Limits,Exfiltration,TA0010,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1030,15.1
+T1530,Data from Cloud Storage,Collection,TA0009,False,,"Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1530,15.1
+T1602,Data from Configuration Repository,Collection,TA0009,False,,Network,https://attack.mitre.org/techniques/T1602,15.1
+T1602.002,Data from Configuration Repository: Network Device Configuration Dump,Collection,TA0009,True,T1602,Network,https://attack.mitre.org/techniques/T1602/002,15.1
+T1602.001,Data from Configuration Repository: SNMP (MIB Dump),Collection,TA0009,True,T1602,Network,https://attack.mitre.org/techniques/T1602/001,15.1
+T1213,Data from Information Repositories,Collection,TA0009,False,,"Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1213,15.1
+T1213.003,Data from Information Repositories: Code Repositories,Collection,TA0009,True,T1213,SaaS,https://attack.mitre.org/techniques/T1213/003,15.1
+T1213.001,Data from Information Repositories: Confluence,Collection,TA0009,True,T1213,SaaS,https://attack.mitre.org/techniques/T1213/001,15.1
+T1213.002,Data from Information Repositories: Sharepoint,Collection,TA0009,True,T1213,"Office 365, Windows",https://attack.mitre.org/techniques/T1213/002,15.1
+T1005,Data from Local System,Collection,TA0009,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1005,15.1
+T1039,Data from Network Shared Drive,Collection,TA0009,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1039,15.1
+T1025,Data from Removable Media,Collection,TA0009,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1025,15.1
+T1622,Debugger Evasion,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1622,15.1
+T1622,Debugger Evasion,Discovery,TA0007,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1622,15.1
+T1491,Defacement,Impact,TA0040,False,,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1491,15.1
+T1491.002,Defacement: External Defacement,Impact,TA0040,True,T1491,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1491/002,15.1
+T1491.001,Defacement: Internal Defacement,Impact,TA0040,True,T1491,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1491/001,15.1
+T1140,Deobfuscate/Decode Files or Information,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1140,15.1
+T1610,Deploy Container,Defense Evasion,TA0005,False,,Containers,https://attack.mitre.org/techniques/T1610,15.1
+T1610,Deploy Container,Execution,TA0002,False,,Containers,https://attack.mitre.org/techniques/T1610,15.1
+T1587,Develop Capabilities,Resource Development,TA0042,False,,PRE,https://attack.mitre.org/techniques/T1587,15.1
+T1587.002,Develop Capabilities: Code Signing Certificates,Resource Development,TA0042,True,T1587,PRE,https://attack.mitre.org/techniques/T1587/002,15.1
+T1587.003,Develop Capabilities: Digital Certificates,Resource Development,TA0042,True,T1587,PRE,https://attack.mitre.org/techniques/T1587/003,15.1
+T1587.004,Develop Capabilities: Exploits,Resource Development,TA0042,True,T1587,PRE,https://attack.mitre.org/techniques/T1587/004,15.1
+T1587.001,Develop Capabilities: Malware,Resource Development,TA0042,True,T1587,PRE,https://attack.mitre.org/techniques/T1587/001,15.1
+T1652,Device Driver Discovery,Discovery,TA0007,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1652,15.1
+T1006,Direct Volume Access,Defense Evasion,TA0005,False,,"Network, Windows",https://attack.mitre.org/techniques/T1006,15.1
+T1561,Disk Wipe,Impact,TA0040,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1561,15.1
+T1561.001,Disk Wipe: Disk Content Wipe,Impact,TA0040,True,T1561,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1561/001,15.1
+T1561.002,Disk Wipe: Disk Structure Wipe,Impact,TA0040,True,T1561,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1561/002,15.1
+T1482,Domain Trust Discovery,Discovery,TA0007,False,,Windows,https://attack.mitre.org/techniques/T1482,15.1
+T1484,Domain or Tenant Policy Modification,Defense Evasion,TA0005,False,,"Azure AD, SaaS, Windows",https://attack.mitre.org/techniques/T1484,15.1
+T1484,Domain or Tenant Policy Modification,Privilege Escalation,TA0004,False,,"Azure AD, SaaS, Windows",https://attack.mitre.org/techniques/T1484,15.1
+T1484.001,Domain or Tenant Policy Modification: Group Policy Modification,Defense Evasion,TA0005,True,T1484,Windows,https://attack.mitre.org/techniques/T1484/001,15.1
+T1484.001,Domain or Tenant Policy Modification: Group Policy Modification,Privilege Escalation,TA0004,True,T1484,Windows,https://attack.mitre.org/techniques/T1484/001,15.1
+T1484.002,Domain or Tenant Policy Modification: Trust Modification,Defense Evasion,TA0005,True,T1484,"Azure AD, SaaS, Windows",https://attack.mitre.org/techniques/T1484/002,15.1
+T1484.002,Domain or Tenant Policy Modification: Trust Modification,Privilege Escalation,TA0004,True,T1484,"Azure AD, SaaS, Windows",https://attack.mitre.org/techniques/T1484/002,15.1
+T1189,Drive-by Compromise,Initial Access,TA0001,False,,"Linux, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1189,15.1
+T1568,Dynamic Resolution,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1568,15.1
+T1568.003,Dynamic Resolution: DNS Calculation,Command and Control,TA0011,True,T1568,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1568/003,15.1
+T1568.002,Dynamic Resolution: Domain Generation Algorithms,Command and Control,TA0011,True,T1568,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1568/002,15.1
+T1568.001,Dynamic Resolution: Fast Flux DNS,Command and Control,TA0011,True,T1568,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1568/001,15.1
+T1114,Email Collection,Collection,TA0009,False,,"Google Workspace, Linux, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1114,15.1
+T1114.003,Email Collection: Email Forwarding Rule,Collection,TA0009,True,T1114,"Google Workspace, Linux, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1114/003,15.1
+T1114.001,Email Collection: Local Email Collection,Collection,TA0009,True,T1114,Windows,https://attack.mitre.org/techniques/T1114/001,15.1
+T1114.002,Email Collection: Remote Email Collection,Collection,TA0009,True,T1114,"Google Workspace, Office 365, Windows",https://attack.mitre.org/techniques/T1114/002,15.1
+T1573,Encrypted Channel,Command and Control,TA0011,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1573,15.1
+T1573.002,Encrypted Channel: Asymmetric Cryptography,Command and Control,TA0011,True,T1573,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1573/002,15.1
+T1573.001,Encrypted Channel: Symmetric Cryptography,Command and Control,TA0011,True,T1573,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1573/001,15.1
+T1499,Endpoint Denial of Service,Impact,TA0040,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1499,15.1
+T1499.003,Endpoint Denial of Service: Application Exhaustion Flood,Impact,TA0040,True,T1499,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1499/003,15.1
+T1499.004,Endpoint Denial of Service: Application or System Exploitation,Impact,TA0040,True,T1499,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1499/004,15.1
+T1499.001,Endpoint Denial of Service: OS Exhaustion Flood,Impact,TA0040,True,T1499,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1499/001,15.1
+T1499.002,Endpoint Denial of Service: Service Exhaustion Flood,Impact,TA0040,True,T1499,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1499/002,15.1
+T1611,Escape to Host,Privilege Escalation,TA0004,False,,"Containers, Linux, Windows",https://attack.mitre.org/techniques/T1611,15.1
+T1585,Establish Accounts,Resource Development,TA0042,False,,PRE,https://attack.mitre.org/techniques/T1585,15.1
+T1585.003,Establish Accounts: Cloud Accounts,Resource Development,TA0042,True,T1585,PRE,https://attack.mitre.org/techniques/T1585/003,15.1
+T1585.002,Establish Accounts: Email Accounts,Resource Development,TA0042,True,T1585,PRE,https://attack.mitre.org/techniques/T1585/002,15.1
+T1585.001,Establish Accounts: Social Media Accounts,Resource Development,TA0042,True,T1585,PRE,https://attack.mitre.org/techniques/T1585/001,15.1
+T1546,Event Triggered Execution,Persistence,TA0003,False,,"IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1546,15.1
+T1546,Event Triggered Execution,Privilege Escalation,TA0004,False,,"IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1546,15.1
+T1546.008,Event Triggered Execution: Accessibility Features,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/008,15.1
+T1546.008,Event Triggered Execution: Accessibility Features,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/008,15.1
+T1546.009,Event Triggered Execution: AppCert DLLs,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/009,15.1
+T1546.009,Event Triggered Execution: AppCert DLLs,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/009,15.1
+T1546.010,Event Triggered Execution: AppInit DLLs,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/010,15.1
+T1546.010,Event Triggered Execution: AppInit DLLs,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/010,15.1
+T1546.011,Event Triggered Execution: Application Shimming,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/011,15.1
+T1546.011,Event Triggered Execution: Application Shimming,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/011,15.1
+T1546.001,Event Triggered Execution: Change Default File Association,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/001,15.1
+T1546.001,Event Triggered Execution: Change Default File Association,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/001,15.1
+T1546.015,Event Triggered Execution: Component Object Model Hijacking,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/015,15.1
+T1546.015,Event Triggered Execution: Component Object Model Hijacking,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/015,15.1
+T1546.014,Event Triggered Execution: Emond,Persistence,TA0003,True,T1546,macOS,https://attack.mitre.org/techniques/T1546/014,15.1
+T1546.014,Event Triggered Execution: Emond,Privilege Escalation,TA0004,True,T1546,macOS,https://attack.mitre.org/techniques/T1546/014,15.1
+T1546.012,Event Triggered Execution: Image File Execution Options Injection,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/012,15.1
+T1546.012,Event Triggered Execution: Image File Execution Options Injection,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/012,15.1
+T1546.016,Event Triggered Execution: Installer Packages,Persistence,TA0003,True,T1546,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1546/016,15.1
+T1546.016,Event Triggered Execution: Installer Packages,Privilege Escalation,TA0004,True,T1546,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1546/016,15.1
+T1546.006,Event Triggered Execution: LC_LOAD_DYLIB Addition,Persistence,TA0003,True,T1546,macOS,https://attack.mitre.org/techniques/T1546/006,15.1
+T1546.006,Event Triggered Execution: LC_LOAD_DYLIB Addition,Privilege Escalation,TA0004,True,T1546,macOS,https://attack.mitre.org/techniques/T1546/006,15.1
+T1546.007,Event Triggered Execution: Netsh Helper DLL,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/007,15.1
+T1546.007,Event Triggered Execution: Netsh Helper DLL,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/007,15.1
+T1546.013,Event Triggered Execution: PowerShell Profile,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/013,15.1
+T1546.013,Event Triggered Execution: PowerShell Profile,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/013,15.1
+T1546.002,Event Triggered Execution: Screensaver,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/002,15.1
+T1546.002,Event Triggered Execution: Screensaver,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/002,15.1
+T1546.005,Event Triggered Execution: Trap,Persistence,TA0003,True,T1546,"Linux, macOS",https://attack.mitre.org/techniques/T1546/005,15.1
+T1546.005,Event Triggered Execution: Trap,Privilege Escalation,TA0004,True,T1546,"Linux, macOS",https://attack.mitre.org/techniques/T1546/005,15.1
+T1546.004,Event Triggered Execution: Unix Shell Configuration Modification,Persistence,TA0003,True,T1546,"Linux, macOS",https://attack.mitre.org/techniques/T1546/004,15.1
+T1546.004,Event Triggered Execution: Unix Shell Configuration Modification,Privilege Escalation,TA0004,True,T1546,"Linux, macOS",https://attack.mitre.org/techniques/T1546/004,15.1
+T1546.003,Event Triggered Execution: Windows Management Instrumentation Event Subscription,Persistence,TA0003,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/003,15.1
+T1546.003,Event Triggered Execution: Windows Management Instrumentation Event Subscription,Privilege Escalation,TA0004,True,T1546,Windows,https://attack.mitre.org/techniques/T1546/003,15.1
+T1480,Execution Guardrails,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1480,15.1
+T1480.001,Execution Guardrails: Environmental Keying,Defense Evasion,TA0005,True,T1480,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1480/001,15.1
+T1048,Exfiltration Over Alternative Protocol,Exfiltration,TA0010,False,,"Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1048,15.1
+T1048.002,Exfiltration Over Alternative Protocol: Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,Exfiltration,TA0010,True,T1048,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1048/002,15.1
+T1048.001,Exfiltration Over Alternative Protocol: Exfiltration Over Symmetric Encrypted Non-C2 Protocol,Exfiltration,TA0010,True,T1048,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1048/001,15.1
+T1048.003,Exfiltration Over Alternative Protocol: Exfiltration Over Unencrypted Non-C2 Protocol,Exfiltration,TA0010,True,T1048,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1048/003,15.1
+T1041,Exfiltration Over C2 Channel,Exfiltration,TA0010,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1041,15.1
+T1011,Exfiltration Over Other Network Medium,Exfiltration,TA0010,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1011,15.1
+T1011.001,Exfiltration Over Other Network Medium: Exfiltration Over Bluetooth,Exfiltration,TA0010,True,T1011,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1011/001,15.1
+T1052,Exfiltration Over Physical Medium,Exfiltration,TA0010,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1052,15.1
+T1052.001,Exfiltration Over Physical Medium: Exfiltration over USB,Exfiltration,TA0010,True,T1052,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1052/001,15.1
+T1567,Exfiltration Over Web Service,Exfiltration,TA0010,False,,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1567,15.1
+T1567.004,Exfiltration Over Web Service: Exfiltration Over Webhook,Exfiltration,TA0010,True,T1567,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1567/004,15.1
+T1567.002,Exfiltration Over Web Service: Exfiltration to Cloud Storage,Exfiltration,TA0010,True,T1567,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1567/002,15.1
+T1567.001,Exfiltration Over Web Service: Exfiltration to Code Repository,Exfiltration,TA0010,True,T1567,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1567/001,15.1
+T1567.003,Exfiltration Over Web Service: Exfiltration to Text Storage Sites,Exfiltration,TA0010,True,T1567,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1567/003,15.1
+T1190,Exploit Public-Facing Application,Initial Access,TA0001,False,,"Containers, IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1190,15.1
+T1203,Exploitation for Client Execution,Execution,TA0002,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1203,15.1
+T1212,Exploitation for Credential Access,Credential Access,TA0006,False,,"Azure AD, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1212,15.1
+T1211,Exploitation for Defense Evasion,Defense Evasion,TA0005,False,,"IaaS, Linux, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1211,15.1
+T1068,Exploitation for Privilege Escalation,Privilege Escalation,TA0004,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1068,15.1
+T1210,Exploitation of Remote Services,Lateral Movement,TA0008,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1210,15.1
+T1133,External Remote Services,Initial Access,TA0001,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1133,15.1
+T1133,External Remote Services,Persistence,TA0003,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1133,15.1
+T1008,Fallback Channels,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1008,15.1
+T1083,File and Directory Discovery,Discovery,TA0007,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1083,15.1
+T1222,File and Directory Permissions Modification,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1222,15.1
+T1222.002,File and Directory Permissions Modification: Linux and Mac File and Directory Permissions Modification,Defense Evasion,TA0005,True,T1222,"Linux, macOS",https://attack.mitre.org/techniques/T1222/002,15.1
+T1222.001,File and Directory Permissions Modification: Windows File and Directory Permissions Modification,Defense Evasion,TA0005,True,T1222,Windows,https://attack.mitre.org/techniques/T1222/001,15.1
+T1657,Financial Theft,Impact,TA0040,False,,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1657,15.1
+T1495,Firmware Corruption,Impact,TA0040,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1495,15.1
+T1187,Forced Authentication,Credential Access,TA0006,False,,Windows,https://attack.mitre.org/techniques/T1187,15.1
+T1606,Forge Web Credentials,Credential Access,TA0006,False,,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1606,15.1
+T1606.002,Forge Web Credentials: SAML Tokens,Credential Access,TA0006,True,T1606,"Azure AD, Google Workspace, IaaS, Office 365, SaaS, Windows",https://attack.mitre.org/techniques/T1606/002,15.1
+T1606.001,Forge Web Credentials: Web Cookies,Credential Access,TA0006,True,T1606,"IaaS, Linux, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1606/001,15.1
+T1592,Gather Victim Host Information,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1592,15.1
+T1592.004,Gather Victim Host Information: Client Configurations,Reconnaissance,TA0043,True,T1592,PRE,https://attack.mitre.org/techniques/T1592/004,15.1
+T1592.003,Gather Victim Host Information: Firmware,Reconnaissance,TA0043,True,T1592,PRE,https://attack.mitre.org/techniques/T1592/003,15.1
+T1592.001,Gather Victim Host Information: Hardware,Reconnaissance,TA0043,True,T1592,PRE,https://attack.mitre.org/techniques/T1592/001,15.1
+T1592.002,Gather Victim Host Information: Software,Reconnaissance,TA0043,True,T1592,PRE,https://attack.mitre.org/techniques/T1592/002,15.1
+T1589,Gather Victim Identity Information,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1589,15.1
+T1589.001,Gather Victim Identity Information: Credentials,Reconnaissance,TA0043,True,T1589,PRE,https://attack.mitre.org/techniques/T1589/001,15.1
+T1589.002,Gather Victim Identity Information: Email Addresses,Reconnaissance,TA0043,True,T1589,PRE,https://attack.mitre.org/techniques/T1589/002,15.1
+T1589.003,Gather Victim Identity Information: Employee Names,Reconnaissance,TA0043,True,T1589,PRE,https://attack.mitre.org/techniques/T1589/003,15.1
+T1590,Gather Victim Network Information,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1590,15.1
+T1590.002,Gather Victim Network Information: DNS,Reconnaissance,TA0043,True,T1590,PRE,https://attack.mitre.org/techniques/T1590/002,15.1
+T1590.001,Gather Victim Network Information: Domain Properties,Reconnaissance,TA0043,True,T1590,PRE,https://attack.mitre.org/techniques/T1590/001,15.1
+T1590.005,Gather Victim Network Information: IP Addresses,Reconnaissance,TA0043,True,T1590,PRE,https://attack.mitre.org/techniques/T1590/005,15.1
+T1590.006,Gather Victim Network Information: Network Security Appliances,Reconnaissance,TA0043,True,T1590,PRE,https://attack.mitre.org/techniques/T1590/006,15.1
+T1590.004,Gather Victim Network Information: Network Topology,Reconnaissance,TA0043,True,T1590,PRE,https://attack.mitre.org/techniques/T1590/004,15.1
+T1590.003,Gather Victim Network Information: Network Trust Dependencies,Reconnaissance,TA0043,True,T1590,PRE,https://attack.mitre.org/techniques/T1590/003,15.1
+T1591,Gather Victim Org Information,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1591,15.1
+T1591.002,Gather Victim Org Information: Business Relationships,Reconnaissance,TA0043,True,T1591,PRE,https://attack.mitre.org/techniques/T1591/002,15.1
+T1591.001,Gather Victim Org Information: Determine Physical Locations,Reconnaissance,TA0043,True,T1591,PRE,https://attack.mitre.org/techniques/T1591/001,15.1
+T1591.003,Gather Victim Org Information: Identify Business Tempo,Reconnaissance,TA0043,True,T1591,PRE,https://attack.mitre.org/techniques/T1591/003,15.1
+T1591.004,Gather Victim Org Information: Identify Roles,Reconnaissance,TA0043,True,T1591,PRE,https://attack.mitre.org/techniques/T1591/004,15.1
+T1615,Group Policy Discovery,Discovery,TA0007,False,,Windows,https://attack.mitre.org/techniques/T1615,15.1
+T1200,Hardware Additions,Initial Access,TA0001,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1200,15.1
+T1564,Hide Artifacts,Defense Evasion,TA0005,False,,"Linux, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1564,15.1
+T1564.008,Hide Artifacts: Email Hiding Rules,Defense Evasion,TA0005,True,T1564,"Google Workspace, Linux, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1564/008,15.1
+T1564.012,Hide Artifacts: File/Path Exclusions,Defense Evasion,TA0005,True,T1564,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1564/012,15.1
+T1564.005,Hide Artifacts: Hidden File System,Defense Evasion,TA0005,True,T1564,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1564/005,15.1
+T1564.001,Hide Artifacts: Hidden Files and Directories,Defense Evasion,TA0005,True,T1564,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1564/001,15.1
+T1564.002,Hide Artifacts: Hidden Users,Defense Evasion,TA0005,True,T1564,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1564/002,15.1
+T1564.003,Hide Artifacts: Hidden Window,Defense Evasion,TA0005,True,T1564,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1564/003,15.1
+T1564.011,Hide Artifacts: Ignore Process Interrupts,Defense Evasion,TA0005,True,T1564,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1564/011,15.1
+T1564.004,Hide Artifacts: NTFS File Attributes,Defense Evasion,TA0005,True,T1564,Windows,https://attack.mitre.org/techniques/T1564/004,15.1
+T1564.010,Hide Artifacts: Process Argument Spoofing,Defense Evasion,TA0005,True,T1564,Windows,https://attack.mitre.org/techniques/T1564/010,15.1
+T1564.009,Hide Artifacts: Resource Forking,Defense Evasion,TA0005,True,T1564,macOS,https://attack.mitre.org/techniques/T1564/009,15.1
+T1564.006,Hide Artifacts: Run Virtual Instance,Defense Evasion,TA0005,True,T1564,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1564/006,15.1
+T1564.007,Hide Artifacts: VBA Stomping,Defense Evasion,TA0005,True,T1564,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1564/007,15.1
+T1665,Hide Infrastructure,Command and Control,TA0011,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1665,15.1
+T1574,Hijack Execution Flow,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1574,15.1
+T1574,Hijack Execution Flow,Persistence,TA0003,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1574,15.1
+T1574,Hijack Execution Flow,Privilege Escalation,TA0004,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1574,15.1
+T1574.014,Hijack Execution Flow: AppDomainManager,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/014,15.1
+T1574.014,Hijack Execution Flow: AppDomainManager,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/014,15.1
+T1574.014,Hijack Execution Flow: AppDomainManager,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/014,15.1
+T1574.012,Hijack Execution Flow: COR_PROFILER,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/012,15.1
+T1574.012,Hijack Execution Flow: COR_PROFILER,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/012,15.1
+T1574.012,Hijack Execution Flow: COR_PROFILER,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/012,15.1
+T1574.001,Hijack Execution Flow: DLL Search Order Hijacking,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/001,15.1
+T1574.001,Hijack Execution Flow: DLL Search Order Hijacking,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/001,15.1
+T1574.001,Hijack Execution Flow: DLL Search Order Hijacking,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/001,15.1
+T1574.002,Hijack Execution Flow: DLL Side-Loading,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/002,15.1
+T1574.002,Hijack Execution Flow: DLL Side-Loading,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/002,15.1
+T1574.002,Hijack Execution Flow: DLL Side-Loading,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/002,15.1
+T1574.004,Hijack Execution Flow: Dylib Hijacking,Defense Evasion,TA0005,True,T1574,macOS,https://attack.mitre.org/techniques/T1574/004,15.1
+T1574.004,Hijack Execution Flow: Dylib Hijacking,Persistence,TA0003,True,T1574,macOS,https://attack.mitre.org/techniques/T1574/004,15.1
+T1574.004,Hijack Execution Flow: Dylib Hijacking,Privilege Escalation,TA0004,True,T1574,macOS,https://attack.mitre.org/techniques/T1574/004,15.1
+T1574.006,Hijack Execution Flow: Dynamic Linker Hijacking,Defense Evasion,TA0005,True,T1574,"Linux, macOS",https://attack.mitre.org/techniques/T1574/006,15.1
+T1574.006,Hijack Execution Flow: Dynamic Linker Hijacking,Persistence,TA0003,True,T1574,"Linux, macOS",https://attack.mitre.org/techniques/T1574/006,15.1
+T1574.006,Hijack Execution Flow: Dynamic Linker Hijacking,Privilege Escalation,TA0004,True,T1574,"Linux, macOS",https://attack.mitre.org/techniques/T1574/006,15.1
+T1574.005,Hijack Execution Flow: Executable Installer File Permissions Weakness,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/005,15.1
+T1574.005,Hijack Execution Flow: Executable Installer File Permissions Weakness,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/005,15.1
+T1574.005,Hijack Execution Flow: Executable Installer File Permissions Weakness,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/005,15.1
+T1574.013,Hijack Execution Flow: KernelCallbackTable,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/013,15.1
+T1574.013,Hijack Execution Flow: KernelCallbackTable,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/013,15.1
+T1574.013,Hijack Execution Flow: KernelCallbackTable,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/013,15.1
+T1574.007,Hijack Execution Flow: Path Interception by PATH Environment Variable,Defense Evasion,TA0005,True,T1574,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1574/007,15.1
+T1574.007,Hijack Execution Flow: Path Interception by PATH Environment Variable,Persistence,TA0003,True,T1574,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1574/007,15.1
+T1574.007,Hijack Execution Flow: Path Interception by PATH Environment Variable,Privilege Escalation,TA0004,True,T1574,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1574/007,15.1
+T1574.008,Hijack Execution Flow: Path Interception by Search Order Hijacking,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/008,15.1
+T1574.008,Hijack Execution Flow: Path Interception by Search Order Hijacking,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/008,15.1
+T1574.008,Hijack Execution Flow: Path Interception by Search Order Hijacking,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/008,15.1
+T1574.009,Hijack Execution Flow: Path Interception by Unquoted Path,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/009,15.1
+T1574.009,Hijack Execution Flow: Path Interception by Unquoted Path,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/009,15.1
+T1574.009,Hijack Execution Flow: Path Interception by Unquoted Path,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/009,15.1
+T1574.010,Hijack Execution Flow: Services File Permissions Weakness,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/010,15.1
+T1574.010,Hijack Execution Flow: Services File Permissions Weakness,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/010,15.1
+T1574.010,Hijack Execution Flow: Services File Permissions Weakness,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/010,15.1
+T1574.011,Hijack Execution Flow: Services Registry Permissions Weakness,Defense Evasion,TA0005,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/011,15.1
+T1574.011,Hijack Execution Flow: Services Registry Permissions Weakness,Persistence,TA0003,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/011,15.1
+T1574.011,Hijack Execution Flow: Services Registry Permissions Weakness,Privilege Escalation,TA0004,True,T1574,Windows,https://attack.mitre.org/techniques/T1574/011,15.1
+T1562,Impair Defenses,Defense Evasion,TA0005,False,,"Containers, IaaS, Linux, Network, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1562,15.1
+T1562.002,Impair Defenses: Disable Windows Event Logging,Defense Evasion,TA0005,True,T1562,Windows,https://attack.mitre.org/techniques/T1562/002,15.1
+T1562.007,Impair Defenses: Disable or Modify Cloud Firewall,Defense Evasion,TA0005,True,T1562,IaaS,https://attack.mitre.org/techniques/T1562/007,15.1
+T1562.008,Impair Defenses: Disable or Modify Cloud Logs,Defense Evasion,TA0005,True,T1562,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1562/008,15.1
+T1562.012,Impair Defenses: Disable or Modify Linux Audit System,Defense Evasion,TA0005,True,T1562,Linux,https://attack.mitre.org/techniques/T1562/012,15.1
+T1562.004,Impair Defenses: Disable or Modify System Firewall,Defense Evasion,TA0005,True,T1562,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1562/004,15.1
+T1562.001,Impair Defenses: Disable or Modify Tools,Defense Evasion,TA0005,True,T1562,"Containers, IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1562/001,15.1
+T1562.010,Impair Defenses: Downgrade Attack,Defense Evasion,TA0005,True,T1562,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1562/010,15.1
+T1562.003,Impair Defenses: Impair Command History Logging,Defense Evasion,TA0005,True,T1562,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1562/003,15.1
+T1562.006,Impair Defenses: Indicator Blocking,Defense Evasion,TA0005,True,T1562,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1562/006,15.1
+T1562.009,Impair Defenses: Safe Mode Boot,Defense Evasion,TA0005,True,T1562,Windows,https://attack.mitre.org/techniques/T1562/009,15.1
+T1562.011,Impair Defenses: Spoof Security Alerting,Defense Evasion,TA0005,True,T1562,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1562/011,15.1
+T1656,Impersonation,Defense Evasion,TA0005,False,,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1656,15.1
+T1525,Implant Internal Image,Persistence,TA0003,False,,"Containers, IaaS",https://attack.mitre.org/techniques/T1525,15.1
+T1070,Indicator Removal,Defense Evasion,TA0005,False,,"Containers, Google Workspace, Linux, Network, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1070,15.1
+T1070.003,Indicator Removal: Clear Command History,Defense Evasion,TA0005,True,T1070,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1070/003,15.1
+T1070.002,Indicator Removal: Clear Linux or Mac System Logs,Defense Evasion,TA0005,True,T1070,"Linux, macOS",https://attack.mitre.org/techniques/T1070/002,15.1
+T1070.008,Indicator Removal: Clear Mailbox Data,Defense Evasion,TA0005,True,T1070,"Google Workspace, Linux, Office 365, Windows, macOS",https://attack.mitre.org/techniques/T1070/008,15.1
+T1070.007,Indicator Removal: Clear Network Connection History and Configurations,Defense Evasion,TA0005,True,T1070,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1070/007,15.1
+T1070.009,Indicator Removal: Clear Persistence,Defense Evasion,TA0005,True,T1070,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1070/009,15.1
+T1070.001,Indicator Removal: Clear Windows Event Logs,Defense Evasion,TA0005,True,T1070,Windows,https://attack.mitre.org/techniques/T1070/001,15.1
+T1070.004,Indicator Removal: File Deletion,Defense Evasion,TA0005,True,T1070,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1070/004,15.1
+T1070.005,Indicator Removal: Network Share Connection Removal,Defense Evasion,TA0005,True,T1070,Windows,https://attack.mitre.org/techniques/T1070/005,15.1
+T1070.006,Indicator Removal: Timestomp,Defense Evasion,TA0005,True,T1070,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1070/006,15.1
+T1202,Indirect Command Execution,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1202,15.1
+T1105,Ingress Tool Transfer,Command and Control,TA0011,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1105,15.1
+T1490,Inhibit System Recovery,Impact,TA0040,False,,"Containers, IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1490,15.1
+T1056,Input Capture,Collection,TA0009,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1056,15.1
+T1056,Input Capture,Credential Access,TA0006,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1056,15.1
+T1056.004,Input Capture: Credential API Hooking,Collection,TA0009,True,T1056,Windows,https://attack.mitre.org/techniques/T1056/004,15.1
+T1056.004,Input Capture: Credential API Hooking,Credential Access,TA0006,True,T1056,Windows,https://attack.mitre.org/techniques/T1056/004,15.1
+T1056.002,Input Capture: GUI Input Capture,Collection,TA0009,True,T1056,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1056/002,15.1
+T1056.002,Input Capture: GUI Input Capture,Credential Access,TA0006,True,T1056,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1056/002,15.1
+T1056.001,Input Capture: Keylogging,Collection,TA0009,True,T1056,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1056/001,15.1
+T1056.001,Input Capture: Keylogging,Credential Access,TA0006,True,T1056,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1056/001,15.1
+T1056.003,Input Capture: Web Portal Capture,Collection,TA0009,True,T1056,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1056/003,15.1
+T1056.003,Input Capture: Web Portal Capture,Credential Access,TA0006,True,T1056,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1056/003,15.1
+T1559,Inter-Process Communication,Execution,TA0002,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1559,15.1
+T1559.001,Inter-Process Communication: Component Object Model,Execution,TA0002,True,T1559,Windows,https://attack.mitre.org/techniques/T1559/001,15.1
+T1559.002,Inter-Process Communication: Dynamic Data Exchange,Execution,TA0002,True,T1559,Windows,https://attack.mitre.org/techniques/T1559/002,15.1
+T1559.003,Inter-Process Communication: XPC Services,Execution,TA0002,True,T1559,macOS,https://attack.mitre.org/techniques/T1559/003,15.1
+T1534,Internal Spearphishing,Lateral Movement,TA0008,False,,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1534,15.1
+T1570,Lateral Tool Transfer,Lateral Movement,TA0008,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1570,15.1
+T1654,Log Enumeration,Discovery,TA0007,False,,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1654,15.1
+T1036,Masquerading,Defense Evasion,TA0005,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1036,15.1
+T1036.009,Masquerading: Break Process Trees,Defense Evasion,TA0005,True,T1036,"Linux, macOS",https://attack.mitre.org/techniques/T1036/009,15.1
+T1036.007,Masquerading: Double File Extension,Defense Evasion,TA0005,True,T1036,Windows,https://attack.mitre.org/techniques/T1036/007,15.1
+T1036.001,Masquerading: Invalid Code Signature,Defense Evasion,TA0005,True,T1036,"Windows, macOS",https://attack.mitre.org/techniques/T1036/001,15.1
+T1036.008,Masquerading: Masquerade File Type,Defense Evasion,TA0005,True,T1036,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1036/008,15.1
+T1036.004,Masquerading: Masquerade Task or Service,Defense Evasion,TA0005,True,T1036,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1036/004,15.1
+T1036.005,Masquerading: Match Legitimate Name or Location,Defense Evasion,TA0005,True,T1036,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1036/005,15.1
+T1036.003,Masquerading: Rename System Utilities,Defense Evasion,TA0005,True,T1036,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1036/003,15.1
+T1036.002,Masquerading: Right-to-Left Override,Defense Evasion,TA0005,True,T1036,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1036/002,15.1
+T1036.006,Masquerading: Space after Filename,Defense Evasion,TA0005,True,T1036,"Linux, macOS",https://attack.mitre.org/techniques/T1036/006,15.1
+T1556,Modify Authentication Process,Credential Access,TA0006,False,,"Azure AD, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1556,15.1
+T1556,Modify Authentication Process,Defense Evasion,TA0005,False,,"Azure AD, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1556,15.1
+T1556,Modify Authentication Process,Persistence,TA0003,False,,"Azure AD, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1556,15.1
+T1556.009,Modify Authentication Process: Conditional Access Policies,Credential Access,TA0006,True,T1556,"Azure AD, IaaS, SaaS",https://attack.mitre.org/techniques/T1556/009,15.1
+T1556.009,Modify Authentication Process: Conditional Access Policies,Defense Evasion,TA0005,True,T1556,"Azure AD, IaaS, SaaS",https://attack.mitre.org/techniques/T1556/009,15.1
+T1556.009,Modify Authentication Process: Conditional Access Policies,Persistence,TA0003,True,T1556,"Azure AD, IaaS, SaaS",https://attack.mitre.org/techniques/T1556/009,15.1
+T1556.001,Modify Authentication Process: Domain Controller Authentication,Credential Access,TA0006,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/001,15.1
+T1556.001,Modify Authentication Process: Domain Controller Authentication,Defense Evasion,TA0005,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/001,15.1
+T1556.001,Modify Authentication Process: Domain Controller Authentication,Persistence,TA0003,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/001,15.1
+T1556.007,Modify Authentication Process: Hybrid Identity,Credential Access,TA0006,True,T1556,"Azure AD, Google Workspace, IaaS, Office 365, SaaS, Windows",https://attack.mitre.org/techniques/T1556/007,15.1
+T1556.007,Modify Authentication Process: Hybrid Identity,Defense Evasion,TA0005,True,T1556,"Azure AD, Google Workspace, IaaS, Office 365, SaaS, Windows",https://attack.mitre.org/techniques/T1556/007,15.1
+T1556.007,Modify Authentication Process: Hybrid Identity,Persistence,TA0003,True,T1556,"Azure AD, Google Workspace, IaaS, Office 365, SaaS, Windows",https://attack.mitre.org/techniques/T1556/007,15.1
+T1556.006,Modify Authentication Process: Multi-Factor Authentication,Credential Access,TA0006,True,T1556,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1556/006,15.1
+T1556.006,Modify Authentication Process: Multi-Factor Authentication,Defense Evasion,TA0005,True,T1556,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1556/006,15.1
+T1556.006,Modify Authentication Process: Multi-Factor Authentication,Persistence,TA0003,True,T1556,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1556/006,15.1
+T1556.004,Modify Authentication Process: Network Device Authentication,Credential Access,TA0006,True,T1556,Network,https://attack.mitre.org/techniques/T1556/004,15.1
+T1556.004,Modify Authentication Process: Network Device Authentication,Defense Evasion,TA0005,True,T1556,Network,https://attack.mitre.org/techniques/T1556/004,15.1
+T1556.004,Modify Authentication Process: Network Device Authentication,Persistence,TA0003,True,T1556,Network,https://attack.mitre.org/techniques/T1556/004,15.1
+T1556.008,Modify Authentication Process: Network Provider DLL,Credential Access,TA0006,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/008,15.1
+T1556.008,Modify Authentication Process: Network Provider DLL,Defense Evasion,TA0005,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/008,15.1
+T1556.008,Modify Authentication Process: Network Provider DLL,Persistence,TA0003,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/008,15.1
+T1556.002,Modify Authentication Process: Password Filter DLL,Credential Access,TA0006,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/002,15.1
+T1556.002,Modify Authentication Process: Password Filter DLL,Defense Evasion,TA0005,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/002,15.1
+T1556.002,Modify Authentication Process: Password Filter DLL,Persistence,TA0003,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/002,15.1
+T1556.003,Modify Authentication Process: Pluggable Authentication Modules,Credential Access,TA0006,True,T1556,"Linux, macOS",https://attack.mitre.org/techniques/T1556/003,15.1
+T1556.003,Modify Authentication Process: Pluggable Authentication Modules,Defense Evasion,TA0005,True,T1556,"Linux, macOS",https://attack.mitre.org/techniques/T1556/003,15.1
+T1556.003,Modify Authentication Process: Pluggable Authentication Modules,Persistence,TA0003,True,T1556,"Linux, macOS",https://attack.mitre.org/techniques/T1556/003,15.1
+T1556.005,Modify Authentication Process: Reversible Encryption,Credential Access,TA0006,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/005,15.1
+T1556.005,Modify Authentication Process: Reversible Encryption,Defense Evasion,TA0005,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/005,15.1
+T1556.005,Modify Authentication Process: Reversible Encryption,Persistence,TA0003,True,T1556,Windows,https://attack.mitre.org/techniques/T1556/005,15.1
+T1578,Modify Cloud Compute Infrastructure,Defense Evasion,TA0005,False,,IaaS,https://attack.mitre.org/techniques/T1578,15.1
+T1578.002,Modify Cloud Compute Infrastructure: Create Cloud Instance,Defense Evasion,TA0005,True,T1578,IaaS,https://attack.mitre.org/techniques/T1578/002,15.1
+T1578.001,Modify Cloud Compute Infrastructure: Create Snapshot,Defense Evasion,TA0005,True,T1578,IaaS,https://attack.mitre.org/techniques/T1578/001,15.1
+T1578.003,Modify Cloud Compute Infrastructure: Delete Cloud Instance,Defense Evasion,TA0005,True,T1578,IaaS,https://attack.mitre.org/techniques/T1578/003,15.1
+T1578.005,Modify Cloud Compute Infrastructure: Modify Cloud Compute Configurations,Defense Evasion,TA0005,True,T1578,IaaS,https://attack.mitre.org/techniques/T1578/005,15.1
+T1578.004,Modify Cloud Compute Infrastructure: Revert Cloud Instance,Defense Evasion,TA0005,True,T1578,IaaS,https://attack.mitre.org/techniques/T1578/004,15.1
+T1112,Modify Registry,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1112,15.1
+T1601,Modify System Image,Defense Evasion,TA0005,False,,Network,https://attack.mitre.org/techniques/T1601,15.1
+T1601.002,Modify System Image: Downgrade System Image,Defense Evasion,TA0005,True,T1601,Network,https://attack.mitre.org/techniques/T1601/002,15.1
+T1601.001,Modify System Image: Patch System Image,Defense Evasion,TA0005,True,T1601,Network,https://attack.mitre.org/techniques/T1601/001,15.1
+T1111,Multi-Factor Authentication Interception,Credential Access,TA0006,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1111,15.1
+T1621,Multi-Factor Authentication Request Generation,Credential Access,TA0006,False,,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1621,15.1
+T1104,Multi-Stage Channels,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1104,15.1
+T1106,Native API,Execution,TA0002,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1106,15.1
+T1599,Network Boundary Bridging,Defense Evasion,TA0005,False,,Network,https://attack.mitre.org/techniques/T1599,15.1
+T1599.001,Network Boundary Bridging: Network Address Translation Traversal,Defense Evasion,TA0005,True,T1599,Network,https://attack.mitre.org/techniques/T1599/001,15.1
+T1498,Network Denial of Service,Impact,TA0040,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1498,15.1
+T1498.001,Network Denial of Service: Direct Network Flood,Impact,TA0040,True,T1498,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1498/001,15.1
+T1498.002,Network Denial of Service: Reflection Amplification,Impact,TA0040,True,T1498,"Azure AD, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1498/002,15.1
+T1046,Network Service Discovery,Discovery,TA0007,False,,"Containers, IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1046,15.1
+T1135,Network Share Discovery,Discovery,TA0007,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1135,15.1
+T1040,Network Sniffing,Credential Access,TA0006,False,,"IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1040,15.1
+T1040,Network Sniffing,Discovery,TA0007,False,,"IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1040,15.1
+T1095,Non-Application Layer Protocol,Command and Control,TA0011,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1095,15.1
+T1571,Non-Standard Port,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1571,15.1
+T1003,OS Credential Dumping,Credential Access,TA0006,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1003,15.1
+T1003.008,OS Credential Dumping: /etc/passwd and /etc/shadow,Credential Access,TA0006,True,T1003,Linux,https://attack.mitre.org/techniques/T1003/008,15.1
+T1003.005,OS Credential Dumping: Cached Domain Credentials,Credential Access,TA0006,True,T1003,"Linux, Windows",https://attack.mitre.org/techniques/T1003/005,15.1
+T1003.006,OS Credential Dumping: DCSync,Credential Access,TA0006,True,T1003,Windows,https://attack.mitre.org/techniques/T1003/006,15.1
+T1003.004,OS Credential Dumping: LSA Secrets,Credential Access,TA0006,True,T1003,Windows,https://attack.mitre.org/techniques/T1003/004,15.1
+T1003.001,OS Credential Dumping: LSASS Memory,Credential Access,TA0006,True,T1003,Windows,https://attack.mitre.org/techniques/T1003/001,15.1
+T1003.003,OS Credential Dumping: NTDS,Credential Access,TA0006,True,T1003,Windows,https://attack.mitre.org/techniques/T1003/003,15.1
+T1003.007,OS Credential Dumping: Proc Filesystem,Credential Access,TA0006,True,T1003,Linux,https://attack.mitre.org/techniques/T1003/007,15.1
+T1003.002,OS Credential Dumping: Security Account Manager,Credential Access,TA0006,True,T1003,Windows,https://attack.mitre.org/techniques/T1003/002,15.1
+T1027,Obfuscated Files or Information,Defense Evasion,TA0005,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1027,15.1
+T1027.001,Obfuscated Files or Information: Binary Padding,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/001,15.1
+T1027.010,Obfuscated Files or Information: Command Obfuscation,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/010,15.1
+T1027.004,Obfuscated Files or Information: Compile After Delivery,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/004,15.1
+T1027.007,Obfuscated Files or Information: Dynamic API Resolution,Defense Evasion,TA0005,True,T1027,Windows,https://attack.mitre.org/techniques/T1027/007,15.1
+T1027.009,Obfuscated Files or Information: Embedded Payloads,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/009,15.1
+T1027.013,Obfuscated Files or Information: Encrypted/Encoded File,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/013,15.1
+T1027.011,Obfuscated Files or Information: Fileless Storage,Defense Evasion,TA0005,True,T1027,Windows,https://attack.mitre.org/techniques/T1027/011,15.1
+T1027.006,Obfuscated Files or Information: HTML Smuggling,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/006,15.1
+T1027.005,Obfuscated Files or Information: Indicator Removal from Tools,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/005,15.1
+T1027.012,Obfuscated Files or Information: LNK Icon Smuggling,Defense Evasion,TA0005,True,T1027,Windows,https://attack.mitre.org/techniques/T1027/012,15.1
+T1027.002,Obfuscated Files or Information: Software Packing,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/002,15.1
+T1027.003,Obfuscated Files or Information: Steganography,Defense Evasion,TA0005,True,T1027,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1027/003,15.1
+T1027.008,Obfuscated Files or Information: Stripped Payloads,Defense Evasion,TA0005,True,T1027,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1027/008,15.1
+T1588,Obtain Capabilities,Resource Development,TA0042,False,,PRE,https://attack.mitre.org/techniques/T1588,15.1
+T1588.007,Obtain Capabilities: Artificial Intelligence,Resource Development,TA0042,True,T1588,PRE,https://attack.mitre.org/techniques/T1588/007,15.1
+T1588.003,Obtain Capabilities: Code Signing Certificates,Resource Development,TA0042,True,T1588,PRE,https://attack.mitre.org/techniques/T1588/003,15.1
+T1588.004,Obtain Capabilities: Digital Certificates,Resource Development,TA0042,True,T1588,PRE,https://attack.mitre.org/techniques/T1588/004,15.1
+T1588.005,Obtain Capabilities: Exploits,Resource Development,TA0042,True,T1588,PRE,https://attack.mitre.org/techniques/T1588/005,15.1
+T1588.001,Obtain Capabilities: Malware,Resource Development,TA0042,True,T1588,PRE,https://attack.mitre.org/techniques/T1588/001,15.1
+T1588.002,Obtain Capabilities: Tool,Resource Development,TA0042,True,T1588,PRE,https://attack.mitre.org/techniques/T1588/002,15.1
+T1588.006,Obtain Capabilities: Vulnerabilities,Resource Development,TA0042,True,T1588,PRE,https://attack.mitre.org/techniques/T1588/006,15.1
+T1137,Office Application Startup,Persistence,TA0003,False,,"Office 365, Windows",https://attack.mitre.org/techniques/T1137,15.1
+T1137.006,Office Application Startup: Add-ins,Persistence,TA0003,True,T1137,"Office 365, Windows",https://attack.mitre.org/techniques/T1137/006,15.1
+T1137.001,Office Application Startup: Office Template Macros,Persistence,TA0003,True,T1137,"Office 365, Windows",https://attack.mitre.org/techniques/T1137/001,15.1
+T1137.002,Office Application Startup: Office Test,Persistence,TA0003,True,T1137,"Office 365, Windows",https://attack.mitre.org/techniques/T1137/002,15.1
+T1137.003,Office Application Startup: Outlook Forms,Persistence,TA0003,True,T1137,"Office 365, Windows",https://attack.mitre.org/techniques/T1137/003,15.1
+T1137.004,Office Application Startup: Outlook Home Page,Persistence,TA0003,True,T1137,"Office 365, Windows",https://attack.mitre.org/techniques/T1137/004,15.1
+T1137.005,Office Application Startup: Outlook Rules,Persistence,TA0003,True,T1137,"Office 365, Windows",https://attack.mitre.org/techniques/T1137/005,15.1
+T1201,Password Policy Discovery,Discovery,TA0007,False,,"IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1201,15.1
+T1120,Peripheral Device Discovery,Discovery,TA0007,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1120,15.1
+T1069,Permission Groups Discovery,Discovery,TA0007,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1069,15.1
+T1069.003,Permission Groups Discovery: Cloud Groups,Discovery,TA0007,True,T1069,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1069/003,15.1
+T1069.002,Permission Groups Discovery: Domain Groups,Discovery,TA0007,True,T1069,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1069/002,15.1
+T1069.001,Permission Groups Discovery: Local Groups,Discovery,TA0007,True,T1069,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1069/001,15.1
+T1566,Phishing,Initial Access,TA0001,False,,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1566,15.1
+T1598,Phishing for Information,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1598,15.1
+T1598.002,Phishing for Information: Spearphishing Attachment,Reconnaissance,TA0043,True,T1598,PRE,https://attack.mitre.org/techniques/T1598/002,15.1
+T1598.003,Phishing for Information: Spearphishing Link,Reconnaissance,TA0043,True,T1598,PRE,https://attack.mitre.org/techniques/T1598/003,15.1
+T1598.001,Phishing for Information: Spearphishing Service,Reconnaissance,TA0043,True,T1598,PRE,https://attack.mitre.org/techniques/T1598/001,15.1
+T1598.004,Phishing for Information: Spearphishing Voice,Reconnaissance,TA0043,True,T1598,PRE,https://attack.mitre.org/techniques/T1598/004,15.1
+T1566.001,Phishing: Spearphishing Attachment,Initial Access,TA0001,True,T1566,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1566/001,15.1
+T1566.002,Phishing: Spearphishing Link,Initial Access,TA0001,True,T1566,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1566/002,15.1
+T1566.004,Phishing: Spearphishing Voice,Initial Access,TA0001,True,T1566,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1566/004,15.1
+T1566.003,Phishing: Spearphishing via Service,Initial Access,TA0001,True,T1566,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1566/003,15.1
+T1647,Plist File Modification,Defense Evasion,TA0005,False,,macOS,https://attack.mitre.org/techniques/T1647,15.1
+T1653,Power Settings,Persistence,TA0003,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1653,15.1
+T1542,Pre-OS Boot,Defense Evasion,TA0005,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1542,15.1
+T1542,Pre-OS Boot,Persistence,TA0003,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1542,15.1
+T1542.003,Pre-OS Boot: Bootkit,Defense Evasion,TA0005,True,T1542,"Linux, Windows",https://attack.mitre.org/techniques/T1542/003,15.1
+T1542.003,Pre-OS Boot: Bootkit,Persistence,TA0003,True,T1542,"Linux, Windows",https://attack.mitre.org/techniques/T1542/003,15.1
+T1542.002,Pre-OS Boot: Component Firmware,Defense Evasion,TA0005,True,T1542,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1542/002,15.1
+T1542.002,Pre-OS Boot: Component Firmware,Persistence,TA0003,True,T1542,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1542/002,15.1
+T1542.004,Pre-OS Boot: ROMMONkit,Defense Evasion,TA0005,True,T1542,Network,https://attack.mitre.org/techniques/T1542/004,15.1
+T1542.004,Pre-OS Boot: ROMMONkit,Persistence,TA0003,True,T1542,Network,https://attack.mitre.org/techniques/T1542/004,15.1
+T1542.001,Pre-OS Boot: System Firmware,Defense Evasion,TA0005,True,T1542,"Network, Windows",https://attack.mitre.org/techniques/T1542/001,15.1
+T1542.001,Pre-OS Boot: System Firmware,Persistence,TA0003,True,T1542,"Network, Windows",https://attack.mitre.org/techniques/T1542/001,15.1
+T1542.005,Pre-OS Boot: TFTP Boot,Defense Evasion,TA0005,True,T1542,Network,https://attack.mitre.org/techniques/T1542/005,15.1
+T1542.005,Pre-OS Boot: TFTP Boot,Persistence,TA0003,True,T1542,Network,https://attack.mitre.org/techniques/T1542/005,15.1
+T1057,Process Discovery,Discovery,TA0007,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1057,15.1
+T1055,Process Injection,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1055,15.1
+T1055,Process Injection,Privilege Escalation,TA0004,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1055,15.1
+T1055.004,Process Injection: Asynchronous Procedure Call,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/004,15.1
+T1055.004,Process Injection: Asynchronous Procedure Call,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/004,15.1
+T1055.001,Process Injection: Dynamic-link Library Injection,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/001,15.1
+T1055.001,Process Injection: Dynamic-link Library Injection,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/001,15.1
+T1055.011,Process Injection: Extra Window Memory Injection,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/011,15.1
+T1055.011,Process Injection: Extra Window Memory Injection,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/011,15.1
+T1055.015,Process Injection: ListPlanting,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/015,15.1
+T1055.015,Process Injection: ListPlanting,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/015,15.1
+T1055.002,Process Injection: Portable Executable Injection,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/002,15.1
+T1055.002,Process Injection: Portable Executable Injection,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/002,15.1
+T1055.009,Process Injection: Proc Memory,Defense Evasion,TA0005,True,T1055,Linux,https://attack.mitre.org/techniques/T1055/009,15.1
+T1055.009,Process Injection: Proc Memory,Privilege Escalation,TA0004,True,T1055,Linux,https://attack.mitre.org/techniques/T1055/009,15.1
+T1055.013,Process Injection: Process Doppelgänging,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/013,15.1
+T1055.013,Process Injection: Process Doppelgänging,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/013,15.1
+T1055.012,Process Injection: Process Hollowing,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/012,15.1
+T1055.012,Process Injection: Process Hollowing,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/012,15.1
+T1055.008,Process Injection: Ptrace System Calls,Defense Evasion,TA0005,True,T1055,Linux,https://attack.mitre.org/techniques/T1055/008,15.1
+T1055.008,Process Injection: Ptrace System Calls,Privilege Escalation,TA0004,True,T1055,Linux,https://attack.mitre.org/techniques/T1055/008,15.1
+T1055.003,Process Injection: Thread Execution Hijacking,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/003,15.1
+T1055.003,Process Injection: Thread Execution Hijacking,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/003,15.1
+T1055.005,Process Injection: Thread Local Storage,Defense Evasion,TA0005,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/005,15.1
+T1055.005,Process Injection: Thread Local Storage,Privilege Escalation,TA0004,True,T1055,Windows,https://attack.mitre.org/techniques/T1055/005,15.1
+T1055.014,Process Injection: VDSO Hijacking,Defense Evasion,TA0005,True,T1055,Linux,https://attack.mitre.org/techniques/T1055/014,15.1
+T1055.014,Process Injection: VDSO Hijacking,Privilege Escalation,TA0004,True,T1055,Linux,https://attack.mitre.org/techniques/T1055/014,15.1
+T1572,Protocol Tunneling,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1572,15.1
+T1090,Proxy,Command and Control,TA0011,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1090,15.1
+T1090.004,Proxy: Domain Fronting,Command and Control,TA0011,True,T1090,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1090/004,15.1
+T1090.002,Proxy: External Proxy,Command and Control,TA0011,True,T1090,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1090/002,15.1
+T1090.001,Proxy: Internal Proxy,Command and Control,TA0011,True,T1090,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1090/001,15.1
+T1090.003,Proxy: Multi-hop Proxy,Command and Control,TA0011,True,T1090,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1090/003,15.1
+T1012,Query Registry,Discovery,TA0007,False,,Windows,https://attack.mitre.org/techniques/T1012,15.1
+T1620,Reflective Code Loading,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1620,15.1
+T1219,Remote Access Software,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1219,15.1
+T1563,Remote Service Session Hijacking,Lateral Movement,TA0008,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1563,15.1
+T1563.002,Remote Service Session Hijacking: RDP Hijacking,Lateral Movement,TA0008,True,T1563,Windows,https://attack.mitre.org/techniques/T1563/002,15.1
+T1563.001,Remote Service Session Hijacking: SSH Hijacking,Lateral Movement,TA0008,True,T1563,"Linux, macOS",https://attack.mitre.org/techniques/T1563/001,15.1
+T1021,Remote Services,Lateral Movement,TA0008,False,,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1021,15.1
+T1021.007,Remote Services: Cloud Services,Lateral Movement,TA0008,True,T1021,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1021/007,15.1
+T1021.008,Remote Services: Direct Cloud VM Connections,Lateral Movement,TA0008,True,T1021,IaaS,https://attack.mitre.org/techniques/T1021/008,15.1
+T1021.003,Remote Services: Distributed Component Object Model,Lateral Movement,TA0008,True,T1021,Windows,https://attack.mitre.org/techniques/T1021/003,15.1
+T1021.001,Remote Services: Remote Desktop Protocol,Lateral Movement,TA0008,True,T1021,Windows,https://attack.mitre.org/techniques/T1021/001,15.1
+T1021.002,Remote Services: SMB/Windows Admin Shares,Lateral Movement,TA0008,True,T1021,Windows,https://attack.mitre.org/techniques/T1021/002,15.1
+T1021.004,Remote Services: SSH,Lateral Movement,TA0008,True,T1021,"Linux, macOS",https://attack.mitre.org/techniques/T1021/004,15.1
+T1021.005,Remote Services: VNC,Lateral Movement,TA0008,True,T1021,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1021/005,15.1
+T1021.006,Remote Services: Windows Remote Management,Lateral Movement,TA0008,True,T1021,Windows,https://attack.mitre.org/techniques/T1021/006,15.1
+T1018,Remote System Discovery,Discovery,TA0007,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1018,15.1
+T1091,Replication Through Removable Media,Initial Access,TA0001,False,,Windows,https://attack.mitre.org/techniques/T1091,15.1
+T1091,Replication Through Removable Media,Lateral Movement,TA0008,False,,Windows,https://attack.mitre.org/techniques/T1091,15.1
+T1496,Resource Hijacking,Impact,TA0040,False,,"Containers, IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1496,15.1
+T1207,Rogue Domain Controller,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1207,15.1
+T1014,Rootkit,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1014,15.1
+T1053,Scheduled Task/Job,Execution,TA0002,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1053,15.1
+T1053,Scheduled Task/Job,Persistence,TA0003,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1053,15.1
+T1053,Scheduled Task/Job,Privilege Escalation,TA0004,False,,"Containers, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1053,15.1
+T1053.002,Scheduled Task/Job: At,Execution,TA0002,True,T1053,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1053/002,15.1
+T1053.002,Scheduled Task/Job: At,Persistence,TA0003,True,T1053,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1053/002,15.1
+T1053.002,Scheduled Task/Job: At,Privilege Escalation,TA0004,True,T1053,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1053/002,15.1
+T1053.007,Scheduled Task/Job: Container Orchestration Job,Execution,TA0002,True,T1053,Containers,https://attack.mitre.org/techniques/T1053/007,15.1
+T1053.007,Scheduled Task/Job: Container Orchestration Job,Persistence,TA0003,True,T1053,Containers,https://attack.mitre.org/techniques/T1053/007,15.1
+T1053.007,Scheduled Task/Job: Container Orchestration Job,Privilege Escalation,TA0004,True,T1053,Containers,https://attack.mitre.org/techniques/T1053/007,15.1
+T1053.003,Scheduled Task/Job: Cron,Execution,TA0002,True,T1053,"Linux, macOS",https://attack.mitre.org/techniques/T1053/003,15.1
+T1053.003,Scheduled Task/Job: Cron,Persistence,TA0003,True,T1053,"Linux, macOS",https://attack.mitre.org/techniques/T1053/003,15.1
+T1053.003,Scheduled Task/Job: Cron,Privilege Escalation,TA0004,True,T1053,"Linux, macOS",https://attack.mitre.org/techniques/T1053/003,15.1
+T1053.005,Scheduled Task/Job: Scheduled Task,Execution,TA0002,True,T1053,Windows,https://attack.mitre.org/techniques/T1053/005,15.1
+T1053.005,Scheduled Task/Job: Scheduled Task,Persistence,TA0003,True,T1053,Windows,https://attack.mitre.org/techniques/T1053/005,15.1
+T1053.005,Scheduled Task/Job: Scheduled Task,Privilege Escalation,TA0004,True,T1053,Windows,https://attack.mitre.org/techniques/T1053/005,15.1
+T1053.006,Scheduled Task/Job: Systemd Timers,Execution,TA0002,True,T1053,Linux,https://attack.mitre.org/techniques/T1053/006,15.1
+T1053.006,Scheduled Task/Job: Systemd Timers,Persistence,TA0003,True,T1053,Linux,https://attack.mitre.org/techniques/T1053/006,15.1
+T1053.006,Scheduled Task/Job: Systemd Timers,Privilege Escalation,TA0004,True,T1053,Linux,https://attack.mitre.org/techniques/T1053/006,15.1
+T1029,Scheduled Transfer,Exfiltration,TA0010,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1029,15.1
+T1113,Screen Capture,Collection,TA0009,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1113,15.1
+T1597,Search Closed Sources,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1597,15.1
+T1597.002,Search Closed Sources: Purchase Technical Data,Reconnaissance,TA0043,True,T1597,PRE,https://attack.mitre.org/techniques/T1597/002,15.1
+T1597.001,Search Closed Sources: Threat Intel Vendors,Reconnaissance,TA0043,True,T1597,PRE,https://attack.mitre.org/techniques/T1597/001,15.1
+T1596,Search Open Technical Databases,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1596,15.1
+T1596.004,Search Open Technical Databases: CDNs,Reconnaissance,TA0043,True,T1596,PRE,https://attack.mitre.org/techniques/T1596/004,15.1
+T1596.001,Search Open Technical Databases: DNS/Passive DNS,Reconnaissance,TA0043,True,T1596,PRE,https://attack.mitre.org/techniques/T1596/001,15.1
+T1596.003,Search Open Technical Databases: Digital Certificates,Reconnaissance,TA0043,True,T1596,PRE,https://attack.mitre.org/techniques/T1596/003,15.1
+T1596.005,Search Open Technical Databases: Scan Databases,Reconnaissance,TA0043,True,T1596,PRE,https://attack.mitre.org/techniques/T1596/005,15.1
+T1596.002,Search Open Technical Databases: WHOIS,Reconnaissance,TA0043,True,T1596,PRE,https://attack.mitre.org/techniques/T1596/002,15.1
+T1593,Search Open Websites/Domains,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1593,15.1
+T1593.003,Search Open Websites/Domains: Code Repositories,Reconnaissance,TA0043,True,T1593,PRE,https://attack.mitre.org/techniques/T1593/003,15.1
+T1593.002,Search Open Websites/Domains: Search Engines,Reconnaissance,TA0043,True,T1593,PRE,https://attack.mitre.org/techniques/T1593/002,15.1
+T1593.001,Search Open Websites/Domains: Social Media,Reconnaissance,TA0043,True,T1593,PRE,https://attack.mitre.org/techniques/T1593/001,15.1
+T1594,Search Victim-Owned Websites,Reconnaissance,TA0043,False,,PRE,https://attack.mitre.org/techniques/T1594,15.1
+T1505,Server Software Component,Persistence,TA0003,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1505,15.1
+T1505.004,Server Software Component: IIS Components,Persistence,TA0003,True,T1505,Windows,https://attack.mitre.org/techniques/T1505/004,15.1
+T1505.001,Server Software Component: SQL Stored Procedures,Persistence,TA0003,True,T1505,"Linux, Windows",https://attack.mitre.org/techniques/T1505/001,15.1
+T1505.005,Server Software Component: Terminal Services DLL,Persistence,TA0003,True,T1505,Windows,https://attack.mitre.org/techniques/T1505/005,15.1
+T1505.002,Server Software Component: Transport Agent,Persistence,TA0003,True,T1505,"Linux, Windows",https://attack.mitre.org/techniques/T1505/002,15.1
+T1505.003,Server Software Component: Web Shell,Persistence,TA0003,True,T1505,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1505/003,15.1
+T1648,Serverless Execution,Execution,TA0002,False,,"IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1648,15.1
+T1489,Service Stop,Impact,TA0040,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1489,15.1
+T1129,Shared Modules,Execution,TA0002,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1129,15.1
+T1072,Software Deployment Tools,Execution,TA0002,False,,"Linux, Network, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1072,15.1
+T1072,Software Deployment Tools,Lateral Movement,TA0008,False,,"Linux, Network, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1072,15.1
+T1518,Software Discovery,Discovery,TA0007,False,,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1518,15.1
+T1518.001,Software Discovery: Security Software Discovery,Discovery,TA0007,True,T1518,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1518/001,15.1
+T1608,Stage Capabilities,Resource Development,TA0042,False,,PRE,https://attack.mitre.org/techniques/T1608,15.1
+T1608.004,Stage Capabilities: Drive-by Target,Resource Development,TA0042,True,T1608,PRE,https://attack.mitre.org/techniques/T1608/004,15.1
+T1608.003,Stage Capabilities: Install Digital Certificate,Resource Development,TA0042,True,T1608,PRE,https://attack.mitre.org/techniques/T1608/003,15.1
+T1608.005,Stage Capabilities: Link Target,Resource Development,TA0042,True,T1608,PRE,https://attack.mitre.org/techniques/T1608/005,15.1
+T1608.006,Stage Capabilities: SEO Poisoning,Resource Development,TA0042,True,T1608,PRE,https://attack.mitre.org/techniques/T1608/006,15.1
+T1608.001,Stage Capabilities: Upload Malware,Resource Development,TA0042,True,T1608,PRE,https://attack.mitre.org/techniques/T1608/001,15.1
+T1608.002,Stage Capabilities: Upload Tool,Resource Development,TA0042,True,T1608,PRE,https://attack.mitre.org/techniques/T1608/002,15.1
+T1528,Steal Application Access Token,Credential Access,TA0006,False,,"Azure AD, Containers, Google Workspace, Office 365, SaaS",https://attack.mitre.org/techniques/T1528,15.1
+T1539,Steal Web Session Cookie,Credential Access,TA0006,False,,"Google Workspace, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1539,15.1
+T1649,Steal or Forge Authentication Certificates,Credential Access,TA0006,False,,"Azure AD, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1649,15.1
+T1558,Steal or Forge Kerberos Tickets,Credential Access,TA0006,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1558,15.1
+T1558.004,Steal or Forge Kerberos Tickets: AS-REP Roasting,Credential Access,TA0006,True,T1558,Windows,https://attack.mitre.org/techniques/T1558/004,15.1
+T1558.001,Steal or Forge Kerberos Tickets: Golden Ticket,Credential Access,TA0006,True,T1558,Windows,https://attack.mitre.org/techniques/T1558/001,15.1
+T1558.003,Steal or Forge Kerberos Tickets: Kerberoasting,Credential Access,TA0006,True,T1558,Windows,https://attack.mitre.org/techniques/T1558/003,15.1
+T1558.002,Steal or Forge Kerberos Tickets: Silver Ticket,Credential Access,TA0006,True,T1558,Windows,https://attack.mitre.org/techniques/T1558/002,15.1
+T1553,Subvert Trust Controls,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1553,15.1
+T1553.002,Subvert Trust Controls: Code Signing,Defense Evasion,TA0005,True,T1553,"Windows, macOS",https://attack.mitre.org/techniques/T1553/002,15.1
+T1553.006,Subvert Trust Controls: Code Signing Policy Modification,Defense Evasion,TA0005,True,T1553,"Windows, macOS",https://attack.mitre.org/techniques/T1553/006,15.1
+T1553.001,Subvert Trust Controls: Gatekeeper Bypass,Defense Evasion,TA0005,True,T1553,macOS,https://attack.mitre.org/techniques/T1553/001,15.1
+T1553.004,Subvert Trust Controls: Install Root Certificate,Defense Evasion,TA0005,True,T1553,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1553/004,15.1
+T1553.005,Subvert Trust Controls: Mark-of-the-Web Bypass,Defense Evasion,TA0005,True,T1553,Windows,https://attack.mitre.org/techniques/T1553/005,15.1
+T1553.003,Subvert Trust Controls: SIP and Trust Provider Hijacking,Defense Evasion,TA0005,True,T1553,Windows,https://attack.mitre.org/techniques/T1553/003,15.1
+T1195,Supply Chain Compromise,Initial Access,TA0001,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1195,15.1
+T1195.003,Supply Chain Compromise: Compromise Hardware Supply Chain,Initial Access,TA0001,True,T1195,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1195/003,15.1
+T1195.001,Supply Chain Compromise: Compromise Software Dependencies and Development Tools,Initial Access,TA0001,True,T1195,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1195/001,15.1
+T1195.002,Supply Chain Compromise: Compromise Software Supply Chain,Initial Access,TA0001,True,T1195,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1195/002,15.1
+T1218,System Binary Proxy Execution,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1218,15.1
+T1218.003,System Binary Proxy Execution: CMSTP,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/003,15.1
+T1218.001,System Binary Proxy Execution: Compiled HTML File,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/001,15.1
+T1218.002,System Binary Proxy Execution: Control Panel,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/002,15.1
+T1218.015,System Binary Proxy Execution: Electron Applications,Defense Evasion,TA0005,True,T1218,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1218/015,15.1
+T1218.004,System Binary Proxy Execution: InstallUtil,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/004,15.1
+T1218.014,System Binary Proxy Execution: MMC,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/014,15.1
+T1218.013,System Binary Proxy Execution: Mavinject,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/013,15.1
+T1218.005,System Binary Proxy Execution: Mshta,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/005,15.1
+T1218.007,System Binary Proxy Execution: Msiexec,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/007,15.1
+T1218.008,System Binary Proxy Execution: Odbcconf,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/008,15.1
+T1218.009,System Binary Proxy Execution: Regsvcs/Regasm,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/009,15.1
+T1218.010,System Binary Proxy Execution: Regsvr32,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/010,15.1
+T1218.011,System Binary Proxy Execution: Rundll32,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/011,15.1
+T1218.012,System Binary Proxy Execution: Verclsid,Defense Evasion,TA0005,True,T1218,Windows,https://attack.mitre.org/techniques/T1218/012,15.1
+T1082,System Information Discovery,Discovery,TA0007,False,,"IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1082,15.1
+T1614,System Location Discovery,Discovery,TA0007,False,,"IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1614,15.1
+T1614.001,System Location Discovery: System Language Discovery,Discovery,TA0007,True,T1614,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1614/001,15.1
+T1016,System Network Configuration Discovery,Discovery,TA0007,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1016,15.1
+T1016.001,System Network Configuration Discovery: Internet Connection Discovery,Discovery,TA0007,True,T1016,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1016/001,15.1
+T1016.002,System Network Configuration Discovery: Wi-Fi Discovery,Discovery,TA0007,True,T1016,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1016/002,15.1
+T1049,System Network Connections Discovery,Discovery,TA0007,False,,"IaaS, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1049,15.1
+T1033,System Owner/User Discovery,Discovery,TA0007,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1033,15.1
+T1216,System Script Proxy Execution,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1216,15.1
+T1216.001,System Script Proxy Execution: PubPrn,Defense Evasion,TA0005,True,T1216,Windows,https://attack.mitre.org/techniques/T1216/001,15.1
+T1216.002,System Script Proxy Execution: SyncAppvPublishingServer,Defense Evasion,TA0005,True,T1216,Windows,https://attack.mitre.org/techniques/T1216/002,15.1
+T1007,System Service Discovery,Discovery,TA0007,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1007,15.1
+T1569,System Services,Execution,TA0002,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1569,15.1
+T1569.001,System Services: Launchctl,Execution,TA0002,True,T1569,macOS,https://attack.mitre.org/techniques/T1569/001,15.1
+T1569.002,System Services: Service Execution,Execution,TA0002,True,T1569,Windows,https://attack.mitre.org/techniques/T1569/002,15.1
+T1529,System Shutdown/Reboot,Impact,TA0040,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1529,15.1
+T1124,System Time Discovery,Discovery,TA0007,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1124,15.1
+T1080,Taint Shared Content,Lateral Movement,TA0008,False,,"Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1080,15.1
+T1221,Template Injection,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1221,15.1
+T1205,Traffic Signaling,Command and Control,TA0011,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1205,15.1
+T1205,Traffic Signaling,Defense Evasion,TA0005,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1205,15.1
+T1205,Traffic Signaling,Persistence,TA0003,False,,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1205,15.1
+T1205.001,Traffic Signaling: Port Knocking,Command and Control,TA0011,True,T1205,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1205/001,15.1
+T1205.001,Traffic Signaling: Port Knocking,Defense Evasion,TA0005,True,T1205,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1205/001,15.1
+T1205.001,Traffic Signaling: Port Knocking,Persistence,TA0003,True,T1205,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1205/001,15.1
+T1205.002,Traffic Signaling: Socket Filters,Command and Control,TA0011,True,T1205,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1205/002,15.1
+T1205.002,Traffic Signaling: Socket Filters,Defense Evasion,TA0005,True,T1205,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1205/002,15.1
+T1205.002,Traffic Signaling: Socket Filters,Persistence,TA0003,True,T1205,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1205/002,15.1
+T1537,Transfer Data to Cloud Account,Exfiltration,TA0010,False,,"Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1537,15.1
+T1127,Trusted Developer Utilities Proxy Execution,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1127,15.1
+T1127.001,Trusted Developer Utilities Proxy Execution: MSBuild,Defense Evasion,TA0005,True,T1127,Windows,https://attack.mitre.org/techniques/T1127/001,15.1
+T1199,Trusted Relationship,Initial Access,TA0001,False,,"IaaS, Linux, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1199,15.1
+T1552,Unsecured Credentials,Credential Access,TA0006,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1552,15.1
+T1552.003,Unsecured Credentials: Bash History,Credential Access,TA0006,True,T1552,"Linux, macOS",https://attack.mitre.org/techniques/T1552/003,15.1
+T1552.008,Unsecured Credentials: Chat Messages,Credential Access,TA0006,True,T1552,"Google Workspace, Office 365, SaaS",https://attack.mitre.org/techniques/T1552/008,15.1
+T1552.005,Unsecured Credentials: Cloud Instance Metadata API,Credential Access,TA0006,True,T1552,IaaS,https://attack.mitre.org/techniques/T1552/005,15.1
+T1552.007,Unsecured Credentials: Container API,Credential Access,TA0006,True,T1552,Containers,https://attack.mitre.org/techniques/T1552/007,15.1
+T1552.001,Unsecured Credentials: Credentials In Files,Credential Access,TA0006,True,T1552,"Containers, IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1552/001,15.1
+T1552.002,Unsecured Credentials: Credentials in Registry,Credential Access,TA0006,True,T1552,Windows,https://attack.mitre.org/techniques/T1552/002,15.1
+T1552.006,Unsecured Credentials: Group Policy Preferences,Credential Access,TA0006,True,T1552,Windows,https://attack.mitre.org/techniques/T1552/006,15.1
+T1552.004,Unsecured Credentials: Private Keys,Credential Access,TA0006,True,T1552,"Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1552/004,15.1
+T1535,Unused/Unsupported Cloud Regions,Defense Evasion,TA0005,False,,IaaS,https://attack.mitre.org/techniques/T1535,15.1
+T1550,Use Alternate Authentication Material,Defense Evasion,TA0005,False,,"Containers, Google Workspace, IaaS, Office 365, SaaS, Windows",https://attack.mitre.org/techniques/T1550,15.1
+T1550,Use Alternate Authentication Material,Lateral Movement,TA0008,False,,"Containers, Google Workspace, IaaS, Office 365, SaaS, Windows",https://attack.mitre.org/techniques/T1550,15.1
+T1550.001,Use Alternate Authentication Material: Application Access Token,Defense Evasion,TA0005,True,T1550,"Azure AD, Containers, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1550/001,15.1
+T1550.001,Use Alternate Authentication Material: Application Access Token,Lateral Movement,TA0008,True,T1550,"Azure AD, Containers, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1550/001,15.1
+T1550.002,Use Alternate Authentication Material: Pass the Hash,Defense Evasion,TA0005,True,T1550,Windows,https://attack.mitre.org/techniques/T1550/002,15.1
+T1550.002,Use Alternate Authentication Material: Pass the Hash,Lateral Movement,TA0008,True,T1550,Windows,https://attack.mitre.org/techniques/T1550/002,15.1
+T1550.003,Use Alternate Authentication Material: Pass the Ticket,Defense Evasion,TA0005,True,T1550,Windows,https://attack.mitre.org/techniques/T1550/003,15.1
+T1550.003,Use Alternate Authentication Material: Pass the Ticket,Lateral Movement,TA0008,True,T1550,Windows,https://attack.mitre.org/techniques/T1550/003,15.1
+T1550.004,Use Alternate Authentication Material: Web Session Cookie,Defense Evasion,TA0005,True,T1550,"Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1550/004,15.1
+T1550.004,Use Alternate Authentication Material: Web Session Cookie,Lateral Movement,TA0008,True,T1550,"Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1550/004,15.1
+T1204,User Execution,Execution,TA0002,False,,"Containers, IaaS, Linux, Windows, macOS",https://attack.mitre.org/techniques/T1204,15.1
+T1204.002,User Execution: Malicious File,Execution,TA0002,True,T1204,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1204/002,15.1
+T1204.003,User Execution: Malicious Image,Execution,TA0002,True,T1204,"Containers, IaaS",https://attack.mitre.org/techniques/T1204/003,15.1
+T1204.001,User Execution: Malicious Link,Execution,TA0002,True,T1204,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1204/001,15.1
+T1078,Valid Accounts,Defense Evasion,TA0005,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1078,15.1
+T1078,Valid Accounts,Initial Access,TA0001,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1078,15.1
+T1078,Valid Accounts,Persistence,TA0003,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1078,15.1
+T1078,Valid Accounts,Privilege Escalation,TA0004,False,,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1078,15.1
+T1078.004,Valid Accounts: Cloud Accounts,Defense Evasion,TA0005,True,T1078,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1078/004,15.1
+T1078.004,Valid Accounts: Cloud Accounts,Initial Access,TA0001,True,T1078,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1078/004,15.1
+T1078.004,Valid Accounts: Cloud Accounts,Persistence,TA0003,True,T1078,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1078/004,15.1
+T1078.004,Valid Accounts: Cloud Accounts,Privilege Escalation,TA0004,True,T1078,"Azure AD, Google Workspace, IaaS, Office 365, SaaS",https://attack.mitre.org/techniques/T1078/004,15.1
+T1078.001,Valid Accounts: Default Accounts,Defense Evasion,TA0005,True,T1078,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1078/001,15.1
+T1078.001,Valid Accounts: Default Accounts,Initial Access,TA0001,True,T1078,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1078/001,15.1
+T1078.001,Valid Accounts: Default Accounts,Persistence,TA0003,True,T1078,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1078/001,15.1
+T1078.001,Valid Accounts: Default Accounts,Privilege Escalation,TA0004,True,T1078,"Azure AD, Containers, Google Workspace, IaaS, Linux, Network, Office 365, SaaS, Windows, macOS",https://attack.mitre.org/techniques/T1078/001,15.1
+T1078.002,Valid Accounts: Domain Accounts,Defense Evasion,TA0005,True,T1078,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1078/002,15.1
+T1078.002,Valid Accounts: Domain Accounts,Initial Access,TA0001,True,T1078,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1078/002,15.1
+T1078.002,Valid Accounts: Domain Accounts,Persistence,TA0003,True,T1078,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1078/002,15.1
+T1078.002,Valid Accounts: Domain Accounts,Privilege Escalation,TA0004,True,T1078,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1078/002,15.1
+T1078.003,Valid Accounts: Local Accounts,Defense Evasion,TA0005,True,T1078,"Containers, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1078/003,15.1
+T1078.003,Valid Accounts: Local Accounts,Initial Access,TA0001,True,T1078,"Containers, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1078/003,15.1
+T1078.003,Valid Accounts: Local Accounts,Persistence,TA0003,True,T1078,"Containers, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1078/003,15.1
+T1078.003,Valid Accounts: Local Accounts,Privilege Escalation,TA0004,True,T1078,"Containers, Linux, Network, Windows, macOS",https://attack.mitre.org/techniques/T1078/003,15.1
+T1125,Video Capture,Collection,TA0009,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1125,15.1
+T1497,Virtualization/Sandbox Evasion,Defense Evasion,TA0005,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1497,15.1
+T1497,Virtualization/Sandbox Evasion,Discovery,TA0007,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1497,15.1
+T1497.001,Virtualization/Sandbox Evasion: System Checks,Defense Evasion,TA0005,True,T1497,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1497/001,15.1
+T1497.001,Virtualization/Sandbox Evasion: System Checks,Discovery,TA0007,True,T1497,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1497/001,15.1
+T1497.003,Virtualization/Sandbox Evasion: Time Based Evasion,Defense Evasion,TA0005,True,T1497,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1497/003,15.1
+T1497.003,Virtualization/Sandbox Evasion: Time Based Evasion,Discovery,TA0007,True,T1497,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1497/003,15.1
+T1497.002,Virtualization/Sandbox Evasion: User Activity Based Checks,Defense Evasion,TA0005,True,T1497,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1497/002,15.1
+T1497.002,Virtualization/Sandbox Evasion: User Activity Based Checks,Discovery,TA0007,True,T1497,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1497/002,15.1
+T1600,Weaken Encryption,Defense Evasion,TA0005,False,,Network,https://attack.mitre.org/techniques/T1600,15.1
+T1600.002,Weaken Encryption: Disable Crypto Hardware,Defense Evasion,TA0005,True,T1600,Network,https://attack.mitre.org/techniques/T1600/002,15.1
+T1600.001,Weaken Encryption: Reduce Key Space,Defense Evasion,TA0005,True,T1600,Network,https://attack.mitre.org/techniques/T1600/001,15.1
+T1102,Web Service,Command and Control,TA0011,False,,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1102,15.1
+T1102.002,Web Service: Bidirectional Communication,Command and Control,TA0011,True,T1102,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1102/002,15.1
+T1102.001,Web Service: Dead Drop Resolver,Command and Control,TA0011,True,T1102,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1102/001,15.1
+T1102.003,Web Service: One-Way Communication,Command and Control,TA0011,True,T1102,"Linux, Windows, macOS",https://attack.mitre.org/techniques/T1102/003,15.1
+T1047,Windows Management Instrumentation,Execution,TA0002,False,,Windows,https://attack.mitre.org/techniques/T1047,15.1
+T1220,XSL Script Processing,Defense Evasion,TA0005,False,,Windows,https://attack.mitre.org/techniques/T1220,15.1
