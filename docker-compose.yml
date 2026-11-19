@@ -1,0 +1,29 @@
+# docker-compose.yml
+# Menjalankan Data Warehouse (PostgreSQL) di dalam container Docker.
+# Cara pakai:  docker compose up -d     (menyalakan)
+#              docker compose down      (mematikan, data tetap aman di volume)
+
+services:
+  dwh-postgres:
+    image: postgres:16                 # versi PostgreSQL di dalam container
+    container_name: cyber_dwh_db
+    restart: unless-stopped
+    env_file: .env                     # user & password dibaca dari file .env (tidak di-upload ke GitHub)
+    environment:
+      POSTGRES_DB: ${DWH_DB}
+      POSTGRES_USER: ${DWH_ADMIN_USER}
+      POSTGRES_PASSWORD: ${DWH_ADMIN_PASSWORD}
+      TZ: Asia/Makassar
+    ports:
+      - "5433:5432"                    # laptop:5433 -> container:5432 (5432 sudah dipakai PostgreSQL 18 di laptop)
+    volumes:
+      - dwh_data:/var/lib/postgresql/data      # tempat data DWH disimpan permanen
+      - ./sql/init:/docker-entrypoint-initdb.d # skrip SQL yang otomatis dijalankan saat pertama kali dibuat
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DWH_ADMIN_USER} -d ${DWH_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  dwh_data:

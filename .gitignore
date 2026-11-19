@@ -1,0 +1,22 @@
+# Credential (jangan pernah di-commit)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# File backup database (besar & sensitif, disimpan terpisah)
+backup/*.sql
+backup/*.dump
+backup/*.gz
+
+# Log runtime harian (contoh log tetap boleh di docs/)
+logs/*.log
+
+# Sistem / editor
+.DS_Store
+Thumbs.db
+.vscode/
+~$*
