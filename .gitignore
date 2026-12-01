@@ -20,3 +20,12 @@ logs/*.log
 Thumbs.db
 .vscode/
 ~$*
+
+# Power BI Project - cache & pengaturan lokal
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+.streamlit/secrets.toml
+dashboard/.streamlit/secrets.toml
+
+dashboard/Dashboard_Cyber_DWH.*
+dashboard/theme_garda_modern.json
