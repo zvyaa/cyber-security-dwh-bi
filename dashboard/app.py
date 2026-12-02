@@ -129,10 +129,10 @@ def donut(names, vals, key, h, center, colors=None):
     tot = sum(vals) or 1
     labels = [f"{n} · {S.dec(v / tot * 100)}%" for n, v in zip(names, vals)]
     fig = go.Figure(go.Pie(labels=labels, values=vals, hole=0.64, sort=False, textinfo="none", marker=dict(colors=colors or S.SEQ, line=dict(color=S.PANEL, width=3))))
-    fig.add_annotation(text=f"<b>{center}</b>", showarrow=False, font=dict(size=22, color=S.NAVY))
+    fig.add_annotation(text=f"<b>{center}</b>", showarrow=False, font=dict(size=19, color=S.NAVY))
     n = len(names)
     S.style_fig(fig, h + 26 * n)
-    fig.update_layout(margin=dict(l=8, r=8, t=16, b=26 * n + 16), legend=dict(orientation="v", x=0.5, xanchor="center", y=-0.02, yanchor="top", font=dict(size=13, color=S.TEXT)))
+    fig.update_layout(margin=dict(l=8, r=8, t=16, b=26 * n + 16), legend=dict(orientation="v", x=0.5, xanchor="center", y=-0.02, yanchor="top", font=dict(size=12, color=S.TEXT)))
     plot(fig, key)
 
 
@@ -141,12 +141,12 @@ def gauge(value, label, key):
         go.Indicator(
             mode="gauge+number",
             value=float(value),
-            number=dict(suffix="%", valueformat=".1f", font=dict(size=38, color=S.NAVY)),
-            title=dict(text=label, font=dict(size=15, color=S.TEXT)),
+            number=dict(suffix="%", valueformat=".1f", font=dict(size=32, color=S.NAVY)),
+            title=dict(text=label, font=dict(size=14, color=S.TEXT)),
             gauge=dict(axis=dict(range=[0, 100], visible=False), bar=dict(color=S.BLUE, thickness=1), bgcolor=S.INK, borderwidth=0),
         )
     )
-    fig.update_layout(height=220, margin=dict(l=20, r=20, t=50, b=10), paper_bgcolor="rgba(0,0,0,0)", separators=",.", font=dict(family="Plus Jakarta Sans, Segoe UI, sans-serif"))
+    fig.update_layout(height=190, margin=dict(l=20, r=20, t=44, b=6), paper_bgcolor="rgba(0,0,0,0)", separators=",.", font=dict(family="Plus Jakarta Sans, Segoe UI, sans-serif"))
     plot(fig, key)
 
 
