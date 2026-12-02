@@ -7,7 +7,7 @@ import streamlit.components.v1 as components
 import db
 import style as S
 
-st.set_page_config(page_title="Garda Aksara Siber | Cyber Risk Dashboard", page_icon="🛡️", layout="wide", initial_sidebar_state="auto")
+st.set_page_config(page_title="Garda Aksara Siber | Cyber Risk Dashboard", page_icon=":material/shield:", layout="wide", initial_sidebar_state="auto")
 S.inject_css()
 
 try:
@@ -23,14 +23,14 @@ except Exception as err:
     st.stop()
 
 PAGES = ["Ringkasan", "Celah Keamanan", "Produk & EOL", "Teknik Serangan", "Kualitas Data", "Panduan"]
-ICONS = ["🏠", "🛡️", "📦", "🎯", "🧪", "📖"]
+MAT = ["dashboard", "shield", "inventory_2", "track_changes", "fact_check", "menu_book"]
 SUBS = [
     "Seberapa besar celah keamanan yang sudah dieksploitasi penyerang, dan ke mana prioritas perbaikan diarahkan?",
     "Vendor dan produk mana yang paling sering bermasalah, dan celah mana yang harus dikerjakan lebih dulu?",
     "Produk mana yang sudah tidak didukung vendor (EOL), dan berapa banyak celah yang menempel padanya?",
     "Teknik dan taktik serangan apa yang paling sering dipakai penyerang untuk memanfaatkan celah-celah ini?",
     "Apakah angka di dashboard sesuai dengan sumber dan Data Warehouse?",
-    "Arti setiap angka, istilah, sumber data, dan cara memakai dashboard ini.",
+    "Arti setiap angka, istilah, warna, sumber data, dan cara memakai dashboard ini.",
 ]
 RL = {"Semua": "Semua", "Known": "Ya (Known)", "Unknown": "Belum diketahui"}
 T_ALL = "Semua celah"
@@ -52,14 +52,6 @@ def reset_filters():
     st.session_state["sel_ver"] += 1
 
 
-def preset_recent():
-    st.session_state["f_year"] = (max(y_min, y_max - 1), y_max)
-
-
-def preset_ransom():
-    st.session_state["f_ransom"] = "Known"
-
-
 def refresh_data():
     st.cache_data.clear()
 
@@ -72,19 +64,14 @@ with st.sidebar:
     st.markdown(S.brand(), unsafe_allow_html=True)
     with st.container(key="nav"):
         for i, p in enumerate(PAGES):
-            st.button(f"{ICONS[i]}  {p}", key=f"nav_{p}", on_click=go_page, args=(p,), type="primary" if st.session_state["nav"] == p else "secondary", use_container_width=True)
+            st.button(p, key=f"nav_{p}", icon=f":material/{MAT[i]}:", on_click=go_page, args=(p,), type="primary" if st.session_state["nav"] == p else "secondary", use_container_width=True)
     st.markdown('<div class="side-h">Filter</div>', unsafe_allow_html=True)
     st.slider("Periode (tahun masuk KEV)", y_min, y_max, key="f_year", help="Tahun saat celah dimasukkan ke daftar celah yang terbukti dieksploitasi (KEV).")
     st.multiselect("Vendor", vendor_list, key="f_vendor", placeholder="Semua vendor", help="Kosongkan untuk semua vendor.")
     st.segmented_control("Dipakai ransomware?", list(RL), key="f_ransom", format_func=RL.get, help="Ya (Known) = tercatat dipakai kampanye ransomware.")
     a, b = st.columns(2)
     a.button("Reset", on_click=reset_filters, use_container_width=True, help="Kembalikan semua filter ke awal")
-    b.button("Muat ulang", on_click=refresh_data, use_container_width=True, help="Ambil ulang data dari Data Warehouse")
-    c, d = st.columns(2)
-    c.button("2 tahun terakhir", on_click=preset_recent, use_container_width=True)
-    d.button("Ransomware saja", on_click=preset_ransom, use_container_width=True)
-    st.markdown('<div class="side-h">Arti warna</div>', unsafe_allow_html=True)
-    st.markdown(S.legend(), unsafe_allow_html=True)
+    b.button("Muat ulang", on_click=refresh_data, use_container_width=True, help="Ambil ulang data terbaru dari Data Warehouse")
 
 y1, y2 = st.session_state["f_year"]
 vendors = tuple(st.session_state["f_vendor"])
@@ -543,11 +530,14 @@ def page_guide():
                     ("1. Pilih halaman", "Pakai menu di sidebar. Tombol biru di sudut sidebar membuka dan menutupnya."),
                     ("2. Atur filter", "Pilih periode, vendor, dan status ransomware. Semua halaman ikut berubah."),
                     ("3. Klik grafik", "Klik batang tahun, vendor, atau taktik untuk melihat rincian."),
-                    ("4. Kembali ke awal", "Tekan Hapus pilihan atau Reset kapan saja."),
+                    ("4. Kembali ke awal", "Tekan Hapus pilihan atau Reset kapan saja. Tekan Muat ulang untuk mengambil data terbaru."),
                 ]
             ),
             unsafe_allow_html=True,
         )
+    with panel("legend"):
+        st.markdown(S.head("Arti warna", "Warna dipakai konsisten di semua halaman"), unsafe_allow_html=True)
+        st.markdown(S.legend(), unsafe_allow_html=True)
     with panel("kpidef"):
         st.markdown(S.head("Definisi KPI dan jejak angka (data lineage)", "Setiap angka bisa ditelusuri ke tabel sumbernya di Data Warehouse"), unsafe_allow_html=True)
         rows = [
