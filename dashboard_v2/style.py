@@ -460,6 +460,11 @@ html {font-size: 16px;}
 .guide {margin-bottom: 18px;}
 [class*="st-key-panel_"] [data-testid="stElementContainer"]:last-child [data-testid="stMarkdownContainer"] > :last-child {margin-bottom: 0 !important;}
 @media (max-width: 640px) {[class*="st-key-panel_"] {padding: 18px !important;} .kpi {padding: 18px !important;} .st-key-topbar {padding: 12px !important;}}
+/* Ukuran huruf menyesuaikan lebar layar laptop (termasuk skala Windows 125-150%) */
+@media (max-width: 1440px) {html {font-size: 15px;} .hx-t {font-size: 1.75rem;} .hx-v {font-size: 3.2rem;} .hx-a {font-size: 1.04rem;}}
+@media (max-width: 1300px) {html {font-size: 14px;} .hx-t {font-size: 1.62rem;} .hx-v {font-size: 2.9rem;} .hx-k {padding: 26px;} .hx-q {padding: 26px 30px;}}
+@media (min-width: 641px) {.st-key-topbar [data-testid="stHorizontalBlock"] {flex-wrap: nowrap !important;} .st-key-topbar [data-testid="stColumn"] {min-width: 0 !important;}}
+@media (max-width: 640px) {html {font-size: 15px;} .hx-t {font-size: 1.4rem;} .hx-v {font-size: 2.6rem;} .hx-k, .hx-q {padding: 22px 20px;}}
 </style>
 """
 
