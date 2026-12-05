@@ -29,3 +29,10 @@ dashboard/.streamlit/secrets.toml
 
 dashboard/Dashboard_Cyber_DWH.*
 dashboard/theme_garda_modern.json
+
+.claude/
+dashboard_v2/.streamlit/secrets.toml
+
+# Dokumen evaluasi yang tidak dipublikasikan (jurnal berhak cipta, link edit form)
+docs/evaluasi/jurnal/
+docs/evaluasi/link_form.md
