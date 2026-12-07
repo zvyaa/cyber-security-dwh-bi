@@ -1,7 +1,7 @@
 import io
 
+import numpy as np
 import pandas as pd
-import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
@@ -243,11 +243,23 @@ def sel_bar(label, items):
         b.button("Hapus pilihan", on_click=clear_selection, key=f"clr_{label}", width="stretch", help="Bisa juga dengan klik dua kali di area kosong grafik")
 
 
+def arr(v):
+    # array numpy membuat validasi plotly jauh lebih cepat daripada pandas Series
+    a = np.asarray(v)
+    return a if a.dtype.kind in "biuf" else a.astype(object)
+
+
+def hbar(x, y, color):
+    # grafik batang horizontal; go.Bar jauh lebih ringan daripada plotly express
+    fig = go.Figure(go.Bar(x=arr(x), y=arr(y), orientation="h", marker_color=color, hovertemplate="%{y}: %{x:,.0f} CVE<extra></extra>"))
+    return labels(fig)
+
+
 def grouped(df, x, col_a, col_b, horizontal=False):
     fig = go.Figure()
     kw = dict(orientation="h") if horizontal else {}
-    xa, ya = (df[col_a], df[x]) if horizontal else (df[x], df[col_a])
-    xb, yb = (df[col_b], df[x]) if horizontal else (df[x], df[col_b])
+    xa, ya = (arr(df[col_a]), arr(df[x])) if horizontal else (arr(df[x]), arr(df[col_a]))
+    xb, yb = (arr(df[col_b]), arr(df[x])) if horizontal else (arr(df[x]), arr(df[col_b]))
     fig.add_bar(x=xa, y=ya, name=T_ALL, marker_color=S.BLUE, **kw)
     fig.add_bar(x=xb, y=yb, name=T_RAN, marker_color=S.NAVY, **kw)
     fig.update_layout(barmode="group")
@@ -261,7 +273,7 @@ def labels(fig, horizontal=True, fmt=",.0f", suffix=""):
 
 
 def small_line(xs, ys, title_y, fmt=",.0f", suffix=""):
-    fig = go.Figure(go.Scatter(x=xs, y=ys, mode="lines+markers+text", texttemplate="%{y:" + fmt + "}" + suffix, textposition="top center", textfont=dict(size=12, color=S.NAVY), cliponaxis=False,
+    fig = go.Figure(go.Scatter(x=arr(xs), y=arr(ys), mode="lines+markers+text", texttemplate="%{y:" + fmt + "}" + suffix, textposition="top center", textfont=dict(size=12, color=S.NAVY), cliponaxis=False,
                                line=dict(color=S.BLUE, width=3, shape="linear"), marker=dict(size=9, color=S.BLUE, line=dict(color="#FFFFFF", width=2))))
     fig.update_yaxes(title=title_y, rangemode="tozero")
     return fig
@@ -276,7 +288,9 @@ def found_note(q, n):
         st.markdown(f'<div class="found">Hasil pencarian "{S.esc(q)}": {S.idn(n)} celah ditemukan.</div>', unsafe_allow_html=True)
 
 
+@st.cache_data(show_spinner=False, max_entries=32)
 def to_excel(df):
+    # file Excel disimpan di cache: membuatnya ulang setiap klik memakan sekitar 1 detik
     buf = io.BytesIO()
     out = df.copy()
     for c in out.columns:
@@ -388,8 +402,8 @@ def page_overview():
             sub = ("Tahun dipilih: " + ", ".join(years) + " · " if years else "") + "Jumlah celah yang masuk daftar KEV setiap bulan"
             st.markdown(S.head(ttl, sub), unsafe_allow_html=True)
             fig = go.Figure()
-            fig.add_trace(go.Scatter(x=mv["bulan"], y=mv["total"], name=T_ALL, mode="lines", line=dict(color=S.BLUE, width=3, shape="linear"), fill="tozeroy", fillcolor="rgba(30,115,200,0.18)"))
-            fig.add_trace(go.Scatter(x=mv["bulan"], y=mv["ransomware"], name=T_RAN, mode="lines", line=dict(color=S.NAVY, width=2.5, shape="linear")))
+            fig.add_trace(go.Scatter(x=arr(mv["bulan"]), y=arr(mv["total"]), name=T_ALL, mode="lines", line=dict(color=S.BLUE, width=3, shape="linear"), fill="tozeroy", fillcolor="rgba(30,115,200,0.18)"))
+            fig.add_trace(go.Scatter(x=arr(mv["bulan"]), y=arr(mv["ransomware"]), name=T_RAN, mode="lines", line=dict(color=S.NAVY, width=2.5, shape="linear")))
             if len(mv):
                 fig.add_trace(go.Scatter(x=[mp["bulan"]], y=[mp["total"]], mode="markers+text", text=[f"{int(mp['total'])} celah"], textposition="middle right", showlegend=False, marker=dict(size=13, color=S.BLUE, line=dict(color="#FFFFFF", width=3)), textfont=dict(size=13, color=S.NAVY)))
             show(fig, "ov_trend", 640)
@@ -453,7 +467,7 @@ def page_overview():
             rv = recent["Vendor"].fillna("-").value_counts().head(5).sort_values() if len(recent) else pd.Series(dtype=int)
             if len(rv):
                 st.markdown(S.head(f"{S.esc(rv.index[-1])} paling banyak menambah celah baru", f"5 vendor teratas pada {days} hari terakhir"), unsafe_allow_html=True)
-                fig = labels(px.bar(x=rv.values, y=rv.index, orientation="h", color_discrete_sequence=[S.BLUE]))
+                fig = hbar(rv.values, rv.index, S.BLUE)
                 fig.update_layout(xaxis_title="Jumlah CVE", yaxis_title=None)
                 show(fig, "ov_recentvend", 120 + 42 * len(rv), legend=False, flip=True)
             else:
@@ -518,14 +532,15 @@ def page_vuln():
         with panel("prod"):
             p1 = pr.iloc[0] if len(pr) else None
             st.markdown(S.head(f"{S.esc(p1['produk'])} paling sering bermasalah" if p1 is not None else "Produk teratas", "12 produk dengan celah terbanyak (vendor - produk)"), unsafe_allow_html=True)
-            fig = labels(px.bar(pr.sort_values("total"), x="total", y="produk", orientation="h", color_discrete_sequence=[S.BLUE]))
+            pr_s = pr.sort_values("total")
+            fig = hbar(pr_s["total"], pr_s["produk"], S.BLUE)
             fig.update_layout(xaxis_title="Jumlah CVE", yaxis_title=None)
             show(fig, "vu_prod", 520, legend=False, flip=True)
     with b:
         with panel("remed"):
             st.markdown(S.head(f"Separuh celah harus diperbaiki dalam {med_txt}", "Sebaran batas waktu perbaikan. Garis oranye = median (nilai tengah).", help_text=TIP["due"]), unsafe_allow_html=True)
             if med is not None:
-                fig = px.histogram(rem, x="hari", nbins=25, color_discrete_sequence=[S.BLUE])
+                fig = go.Figure(go.Histogram(x=arr(rem["hari"]), nbinsx=25, marker_color=S.BLUE, hovertemplate="%{x} hari: %{y} CVE<extra></extra>"))
                 fig.add_vline(x=med, line_color=S.ORANGE, line_dash="dash", line_width=3, annotation_text=f"median {S.dec(med, 0)} hari", annotation_position="top right", annotation_font=dict(color=S.ORANGE, size=13))
                 fig.update_layout(xaxis_title="Hari", yaxis_title="Jumlah CVE", bargap=0.08)
                 show(fig, "vu_hist", 520, legend=False)
@@ -593,7 +608,14 @@ def page_eol():
             st.markdown(S.head(f"{S.dec(100 - pct(lc['matched'], total))}% celah belum bisa dicocokkan ke data produk", "Status dukungan produk pada 10 vendor dengan celah terbanyak"), unsafe_allow_html=True)
             lv = db.lc_vendor(*F)
             order = lv.groupby("vendor")["cve"].sum().sort_values(ascending=False).head(10).index.tolist()
-            fig = px.bar(lv[lv["vendor"].isin(order)], x="cve", y="vendor", color="status", orientation="h", color_discrete_map=S.STATUS, category_orders={"vendor": order[::-1]})
+            lvo = lv[lv["vendor"].isin(order)]
+            fig = go.Figure()
+            for stt, warna in S.STATUS.items():
+                part = lvo[lvo["status"] == stt]
+                if len(part):
+                    fig.add_bar(x=arr(part["cve"]), y=arr(part["vendor"]), name=stt, orientation="h", marker_color=warna, hovertemplate="%{y}: %{x:,.0f} CVE<extra>" + stt + "</extra>")
+            fig.update_layout(barmode="relative")
+            fig.update_yaxes(categoryorder="array", categoryarray=order[::-1])
             fig.update_layout(xaxis_title="Jumlah CVE", yaxis_title=None, legend_title_text="")
             show(fig, "lc_vendor", 650, flip=True)
     with right:
@@ -609,7 +631,7 @@ def page_eol():
             st.markdown(S.head("Produk yang sudah tidak didukung vendor (EOL)", "Diurutkan dari celah terbanyak. Hanya produk yang tercatat EOL di endoflife.date.", help_text=TIP["eol"]), unsafe_allow_html=True)
             if len(ep):
                 d = ep.assign(label=ep["Produk"].astype(str) + " " + ep["Cycle"].astype(str)).sort_values("CVE di KEV")
-                fig = labels(px.bar(d, x="CVE di KEV", y="label", orientation="h", color_discrete_sequence=[S.NAVY]))
+                fig = hbar(d["CVE di KEV"], d["label"], S.NAVY)
                 fig.update_layout(xaxis_title="Jumlah CVE", yaxis_title=None)
                 show(fig, "lc_eolbar", 170 + 46 * len(d), legend=False, flip=True)
             else:
@@ -671,7 +693,8 @@ def page_attack():
             first = f"{S.esc(th.iloc[0]['label'])}" if len(th) else "-"
             ttl = f"Pada taktik {S.esc(tactic)}, teknik tersering: {first}" if tactic else f"Teknik tersering: {first}"
             st.markdown(S.head(ttl, "12 teknik serangan dengan celah terbanyak" + (f" pada taktik {S.esc(tactic)}" if tactic else ". Klik taktik di bawah untuk menyaring.")), unsafe_allow_html=True)
-            fig = labels(px.bar(th.sort_values("cve"), x="cve", y="label", orientation="h", color_discrete_sequence=[S.BLUE]))
+            th_s = th.sort_values("cve")
+            fig = hbar(th_s["cve"], th_s["label"], S.BLUE)
             fig.update_layout(xaxis_title="Jumlah CVE", yaxis_title=None)
             show(fig, "at_tech", 600, legend=False, flip=True)
     with right:
@@ -686,7 +709,8 @@ def page_attack():
     with a:
         with panel("tactic"):
             st.markdown(S.head(f"Tujuan tersering: {t_txt}", "Taktik = tujuan penyerang. Klik batang untuk menyaring teknik di atas, klik lagi untuk membatalkan.", pill="klik"), unsafe_allow_html=True)
-            fig = labels(px.bar(tc.sort_values("cve"), x="cve", y="taktik", orientation="h", color_discrete_sequence=[S.BLUE]))
+            tc_s = tc.sort_values("cve")
+            fig = hbar(tc_s["cve"], tc_s["taktik"], S.BLUE)
             fig.update_layout(xaxis_title="Jumlah CVE", yaxis_title=None)
             show(fig, f"at_tactic_{ver}", 520, legend=False, click=True, flip=True)
             sel_bar("Taktik dipilih", sel_t)
@@ -695,7 +719,7 @@ def page_attack():
             gp = db.at_groups(*F).sort_values("cve")
             g1 = gp.iloc[-1] if len(gp) else None
             st.markdown(S.head(f"{S.esc(g1['grup'])} paling banyak terkait: {S.idn(g1['cve'])} celah" if g1 is not None else "Kelompok penyerang", "Kelompok penyerang dengan celah terkait terbanyak", pill="Risiko"), unsafe_allow_html=True)
-            fig = labels(px.bar(gp, x="cve", y="grup", orientation="h", color_discrete_sequence=[S.NAVY]))
+            fig = hbar(gp["cve"], gp["grup"], S.NAVY)
             fig.update_layout(xaxis_title="Jumlah CVE", yaxis_title=None)
             show(fig, "at_groups", 590, legend=False, flip=True)
 

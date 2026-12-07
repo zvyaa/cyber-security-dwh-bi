@@ -1,5 +1,10 @@
 import html
+
+import plotly.io as pio
 import streamlit as st
+
+# template diset sekali di sini; menyetelnya di setiap grafik memakan sekitar 30 ms per grafik
+pio.templates.default = "plotly_white"
 
 PANEL = "#FFFFFF"
 BLUE = "#1E73C8"
@@ -465,6 +470,16 @@ html {font-size: 16px;}
 @media (max-width: 1300px) {html {font-size: 14px;} .hx-t {font-size: 1.62rem;} .hx-v {font-size: 2.9rem;} .hx-k {padding: 26px;} .hx-q {padding: 26px 30px;}}
 @media (min-width: 641px) {.st-key-topbar [data-testid="stHorizontalBlock"] {flex-wrap: nowrap !important;} .st-key-topbar [data-testid="stColumn"] {min-width: 0 !important;}}
 @media (max-width: 640px) {html {font-size: 15px;} .hx-t {font-size: 1.4rem;} .hx-v {font-size: 2.6rem;} .hx-k, .hx-q {padding: 22px 20px;}}
+/* ===== v2.1: tampilan lebih mulus =====
+   Animasi masuk tidak diputar ulang setiap pindah halaman, blur kaca dan animasi tanpa henti dihapus
+   karena memaksa browser menggambar ulang layar terus-menerus saat scroll. */
+[class*="st-key-panel_"], .kpi, .hero-box, .st-key-topbar, .hx {animation: none !important;}
+[data-testid="stSidebar"] {backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: linear-gradient(180deg, #F8FBFF, #E8F0FA) !important;}
+.kpi {backdrop-filter: none !important; -webkit-backdrop-filter: none !important;}
+.kpi.main::before, .dot, .click::before {animation: none !important;}
+.hero-box::before {filter: none !important;}
+.stApp::before {transform: translateZ(0);}
+[data-stale="true"] {opacity: 0.85 !important; transition: opacity 0.15s linear !important;}
 </style>
 """
 
@@ -661,7 +676,6 @@ def flow(nodes):
 
 def style_fig(fig, h=340, legend=True):
     fig.update_layout(
-        template="plotly_white",
         height=int(h * 0.86),
         margin=dict(l=8, r=8, t=40, b=8),
         paper_bgcolor="rgba(0,0,0,0)",
