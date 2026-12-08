@@ -34,11 +34,13 @@ PERIOD_END = "2026-10-08"       # dateAdded terakhir pada snapshot 12 Okt 2026
 # 3. Koneksi database (dipakai di tahap Load)
 #    ETL berjalan di laptop -> host localhost, port 5433 (lihat docker-compose.yml)
 # ---------------------------------------------------------------------------
+#    Nama variabel mengikuti .env.example (DWH_DB, DWH_ADMIN_USER, DWH_ADMIN_PASSWORD);
+#    nama versi dashboard (DWH_NAME, DWH_USER, DWH_PASSWORD) juga diterima.
 DB_HOST = os.getenv("DWH_HOST", "localhost")
 DB_PORT = os.getenv("DWH_PORT", "5433")
-DB_NAME = os.getenv("DWH_DB", "cyber_dwh")
-DB_USER = os.getenv("DWH_ADMIN_USER", "dwh_admin")
-DB_PASSWORD = os.getenv("DWH_ADMIN_PASSWORD", "")
+DB_NAME = os.getenv("DWH_DB") or os.getenv("DWH_NAME") or "cyber_dwh"
+DB_USER = os.getenv("DWH_ADMIN_USER") or os.getenv("DWH_USER") or "dwh_admin"
+DB_PASSWORD = os.getenv("DWH_ADMIN_PASSWORD") or os.getenv("DWH_PASSWORD") or ""
 
 
 def db_url() -> str:

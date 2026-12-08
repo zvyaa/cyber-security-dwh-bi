@@ -1,9 +1,9 @@
 """
 run_etl.py  —  PIPELINE LENGKAP: Extract -> Transform -> Load STG -> Load DWH -> Validasi
-Inilah satu-satunya skrip yang perlu dijalankan (manual, atau nanti oleh Airflow).
+Inilah satu-satunya skrip yang perlu dijalankan (manual, atau oleh Windows Task Scheduler lewat scheduler/run_job.ps1).
 
     python etl/run_etl.py                       # dijalankan manual
-    python etl/run_etl.py --triggered-by airflow
+    python etl/run_etl.py --triggered-by scheduler
 
 Kode keluar (exit code): 0 = SUKSES, 1 = GAGAL  -> dipakai scheduler untuk retry/notifikasi.
 Setiap batch tercatat di meta.etl_run, meta.etl_step_log, meta.data_lineage,
@@ -94,6 +94,6 @@ def main(triggered_by: str) -> int:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Pipeline ETL Cyber Security DWH")
-    parser.add_argument("--triggered-by", default="manual", help="manual / airflow")
+    parser.add_argument("--triggered-by", default="manual", help="manual / scheduler")
     args = parser.parse_args()
     sys.exit(main(args.triggered_by))
